@@ -9,7 +9,7 @@ cat > "$out/blueprint.json" <<J
 {"login": true, "steps": [
   {"step": "defineWpConfigConsts", "consts": {"WP_DEBUG": true, "WP_DEBUG_DISPLAY": true}},
   {"step": "activatePlugin", "pluginPath": "$slug/$main"},
-  {"step": "runPHP", "code": {"resource": "literal", "name": "setup.php", "contents": $(jq -Rs . < "$setup")}}
+  {"step": "runPHP", "code": $(jq -Rs . < "$setup")}
 ]}
 J
 wp-playground-cli server --port 9474 --wp "${WP:-latest}" --php "${PHPV:-8.3}" --workers 6 \
