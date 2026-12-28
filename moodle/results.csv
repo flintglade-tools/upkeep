@@ -1,5 +1,5 @@
 Plugin,Name,Sites,Newest listed version,Result on Moodle 5.3,Detail,Commit,Repository
-mod_hvp,Interactive Content – H5P,27907,5.2,"installs, a file fails",Fatal: Cannot redeclare hvp_supports() (previously declared in mod/hvp/lib.php:49) at mod/hvp/lib.php:49,a21ab39 2026-11-02,https://github.com/h5p/h5p-moodle-plugin
+mod_hvp,Interactive Content – H5P,27907,5.2,loads,,a21ab39 2026-11-02,https://github.com/h5p/h5p-moodle-plugin
 format_onetopic,Onetopic format,10746,5.1,loads,,44054b8 2026-12-16,https://github.com/davidherney/moodle-format_onetopic
 booktool_wordimport,Microsoft Word File Import/Export (Book),8364,5.0,loads,,d1805ab 2025-04-30,https://github.com/ecampbell/moodle-booktool_wordimport
 report_benchmark,Moodle Benchmark,7261,5.1,loads,,6bccdd5 2026-07-30,https://github.com/mikasmart/moodle-report_benchmark
@@ -84,7 +84,7 @@ block_messageteacher,Message My Teacher,1320,5.0,loads,,79858bf 2025-04-14,https
 tiny_wordimport,Microsoft Word File Import (TinyMCE),1288,5.1,loads,,ad91810 2026-05-06,https://codeberg.org/linos/moodle-tiny_wordimport
 block_ranking,Ranking block,1284,4.4,loads,,1f01970 2024-09-20,https://github.com/willianmano/moodle-block_ranking
 mod_dialogue,Dialogue,1272,4.5,"loads, old calls","May call cron_setup_user() in cli/processopenrules.php:89, cron_trace_time_and_memory() in cli/processopenrules.php:95",275f4b3 2026-11-09,https://github.com/danmarsden/moodle-mod_dialogue
-mod_studentquiz,StudentQuiz,1256,5.1,"installs, a file fails",Fatal: Access level to mod_studentquiz\question\bank\studentquiz_bank_view_pre_43::$pagevars must be protected (as in class core_question\local\bank\view) or weaker at mod/studentquiz/classes/question/bank/studentquiz_ba,a65c498 2026-12-07,https://github.com/studentquiz/moodle-mod_studentquiz
+mod_studentquiz,StudentQuiz,1256,5.1,loads,One file is only for versions before Moodle 4.3,a65c498 2026-12-07,https://github.com/studentquiz/moodle-mod_studentquiz
 local_autogroup,Auto Group,1253,5.2,loads,,ec32c54 2026-09-16,https://github.com/emmarichardson/local_autogroup
 report_lpmonitoring,Monitoring of learning plans,1249,5.1,loads,,ca48caa 2026-10-06,https://github.com/StudiUM/moodle-report_lpmonitoring
 quizaccess_onesession,Block concurrent sessions quiz access rule,1246,5.0,loads,,2fb11c5 2024-03-24,https://github.com/vadimonus/moodle-quizaccess_onesession
@@ -109,7 +109,7 @@ local_learning_analytics,Learning Analytics,1053,5.0,loads,,82b7d44 2025-05-26,h
 tool_clearbackupfiles,Clear Backup Files,1046,5.2,loads,,04608bb 2026-11-23,https://github.com/doiphode/moodle-tool_clearbackupfiles
 mod_jclic,JClic,1029,4.5,loads,,4051a09 2025-05-28,https://github.com/projectestac/moodle-mod_jclic
 block_readspeaker_embhl,ReadSpeaker for Moodle,990,5.2,loads,,2f15bc4 2026-05-27,https://github.com/andstenberg-rs/ReadSpeaker-for-Moodle
-block_autoattend,Auto Attendance Block,986,4.5,fails to install,Exception - Failed opening required '[dirroot]/blocks/autoattend/jbxl/jbxl_tools.php' (include_path='[dirroot]/lib/pear:.:/usr/share/php'),04f1c3d 2026-09-02,https://github.com/moodle-fumihax/block_autoattend
+block_autoattend,Auto Attendance Block,986,4.5,not checked,The repository leaves out some files,04f1c3d 2026-09-02,https://github.com/moodle-fumihax/block_autoattend
 block_game,Block Game,958,5.1,"loads, old calls","May call block_game_update_game() in game.php:81, download_as_dataformat() in download.php:60",cd538eb 2025-10-22,https://github.com/JotaDF/moodle-block_game
 gradereport_rubrics,Rubrics report,949,5.2,loads,,24f5e93 2026-07-20,https://github.com/brickfield/moodle-gradereport_rubrics
 qtype_mtf,MTF (ETH),946,5.2,loads,,d23e436 2026-11-09,https://github.com/ethz-let/qtype_mtf
@@ -226,7 +226,7 @@ availability_mobileapp,Moodle Mobile app section and activity availability restr
 mod_helixmedia,MEDIAL Video Streaming Activity,396,5.2,fails to install,The FEATURE_GROUPMEMBERSONLY feature has been deprecated and is no longer supported. It should no longer be declared in the plugin.,10d7915 2026-05-20,https://github.com/streamingltd/MEDIAL-Moodle-Activity
 qformat_printout,Print out for review,395,5.0,loads,,63e5898 2025-07-15,https://github.com/webers-technikum-wien/moodle-qformat_printout
 mod_checkmark,Checkmark,390,5.2,loads,,134e5ce 2026-10-05,https://github.com/academic-moodle-cooperation/moodle-mod_checkmark
-mod_openmeetings,OpenMeetings,388,5.2,fails to install,Missing $plugin-&gt;version number in version.php.,148d361 2026-04-06,https://github.com/openmeetings/openmeetings-moodle-plugin
+mod_openmeetings,OpenMeetings,388,5.2,not checked,The repository has no finished version.php,148d361 2026-04-06,https://github.com/openmeetings/openmeetings-moodle-plugin
 mod_ouwiki,OU wiki,384,4.4,"loads, old calls",May call rtf_from_html() in entirewiki.php:189,0a853d4 2026-11-16,https://github.com/moodleou/moodle-mod_ouwiki
 local_metadata,Metadata,384,4.0,loads,,3c89c58 2022-04-21,https://github.com/PoetOS/moodle-local_metadata
 tool_registrationrules,Registration Rules,381,5.0,loads,,fc1e358 2025-05-07,https://github.com/daledavies/moodle-tool_registrationrules
@@ -234,7 +234,7 @@ auth_loginlogoutredir,Login/Logout user redirection,381,4.4,loads,,02bec22 2024-
 antivirus_mimeblocker,Mime Blocker antivirus,378,4.1,loads,,c1b2b21 2023-02-20,https://github.com/eummena/moodle-antivirus_mimeblocker
 quizaccess_failgrade,Fail Grade,377,5.2,loads,,8905635 2026-07-29,https://github.com/rigao-alexandre/moodle-quizaccess_failgrade
 availability_quizquestion,Restriction by single quiz question,376,3.11,loads,,6c0244c 2023-06-21,https://github.com/timhunt/moodle-availability_quizquestion
-webservice_xmlrpc,XML-RPC protocol,373,4.4,fails to install,== Environment == !! php_extension xmlrpc !! [Webservice protocol / XML-RPC protocol] must be installed and enabled -,12e8661 2024-04-22,https://github.com/moodlehq/moodle-webservice_xmlrpc
+webservice_xmlrpc,XML-RPC protocol,373,4.4,not checked,Needs the PHP extension xmlrpc,12e8661 2024-04-22,https://github.com/moodlehq/moodle-webservice_xmlrpc
 tiny_stash,Tiny stash,369,5.2,needs another plugin,,6dccfe3 2026-06-08,https://github.com/abgreeve/tiny_stash
 report_modstats,Module Usage Statistics,357,4.1,loads,,ab8bd02 2020-07-09,https://github.com/dired-ufla/moodle-report_modstats
 qtype_varnumunit,Variable numeric set with units,357,5.0,loads,,8482008 2025-07-09,https://github.com/moodleou/moodle-qtype_varnumunit
@@ -298,7 +298,7 @@ local_deleteoldquizattempts,Old quiz and question attempts deletion,273,5.0,load
 gradingform_rubric_ranges,Ranged rubric,273,4.5,loads,,70dfdcc 2026-11-26,https://github.com/catalyst/moodle-gradingform_rubric_ranges
 availability_dedicationtime,Restriction by dedication time,273,5.1,needs another plugin,,cec2785 2025-11-27,https://github.com/santoshndev/moodle-availability_dedicationtime
 tool_updatepluginscli,Update Plugins CLI,270,5.1,loads,,645910b 2025-12-30,https://github.com/ponlawat-w/moodle-tool_updatepluginscli
-local_moofactory_notification,moofactory Notifications,269,5.1,fails to install,Exception - Failed opening required '[dirroot]/course/format/moofactory/lib.php' (include_path='[dirroot]/lib/pear:.:/usr/share/php'),8e3ab9d 2025-06-17,https://github.com/LMSFACTORY/local_moofactory_notification
+local_moofactory_notification,moofactory Notifications,269,5.1,needs another plugin,format_moofactory,8e3ab9d 2025-06-17,https://github.com/LMSFACTORY/local_moofactory_notification
 local_page,Custom Page by RoseaThemes,266,5.2,loads,,3ef7faf 2026-12-04,https://github.com/mczaja/moodle-local_page
 local_easycustmenu,Easy Custom Menu,266,5.2,loads,,57e19c9 2026-06-30,https://github.com/santoshtmp/moodle-local_easycustmenu
 tool_speedtest,Speed Test,265,5.2,loads,,ace54a9 2026-12-11,https://github.com/catalyst/moodle-tool_speedtest
@@ -328,7 +328,7 @@ local_wsmanagesections,Webservice manage sections,241,4.2,loads,,f60927f 2023-08
 block_my_grades,My Grades block,239,5.2,loads,,0b82f1b 2026-07-20,https://github.com/learningtechnologyservices/moodle-block_my_grades
 tool_lockstats,Cron lock statistics,239,3.11,loads,,8fbeb5c 2025-04-16,https://github.com/catalyst/moodle-tool_lockstats
 availability_enrolmentmethod,Restriction by enrolment method,238,5.0,loads,,0ea4a9d 2024-10-14,https://github.com/jcorel/moodle-availability_enrolmentmethod
-assignsubmission_helixassign,MEDIAL Video Assignment Submission Plugin,235,5.2,fails to install,The FEATURE_GROUPMEMBERSONLY feature has been deprecated and is no longer supported. It should no longer be declared in the plugin.,4ac7ff0 2026-05-20,https://github.com/streamingltd/MEDIAL-Moodle-Submission
+assignsubmission_helixassign,MEDIAL Video Assignment Submission Plugin,235,5.2,needs another plugin,"mod_helixmedia, which fails to install",4ac7ff0 2026-05-20,https://github.com/streamingltd/MEDIAL-Moodle-Submission
 theme_boosted,Boosted,235,4.3,"loads, old calls",May call user_preference_allow_ajax_update() in layout/frontpage.php:35,69ed4a1 2023-07-16,https://github.com/koditik/moodle-theme_boosted
 block_uicustomcss,UI Custom CSS,234,4.1,loads,,fe1bce7 2014-12-17,https://github.com/UIUCATLAS/moodle-block_uicustomcss
 block_openai_questions,OpenAI Question Generator,233,4.3,loads,,541ed95 2023-12-15,https://github.com/Limekiller/moodle-block_openai_questions
@@ -340,7 +340,7 @@ qtype_shortmath,ShortMath,230,3.11,fails to install,"Coding error detected, it m
 block_lpprogress,Learning Plans Progress,228,5.1,loads,,f02858e 2025-12-10,https://gitlab.com/adapta/moodle-block_lpprogress
 block_bulkactivity,Bulk Activity Creation,227,5.2,loads,,d786617 2026-10-31,https://github.com/doiphode/moodle-block_bulkactivity
 block_featured_courses,Featured Courses,226,4.1,loads,,978e4ee 2023-01-04,https://github.com/call-learning/moodle-block_featured_courses
-local_purgequestioncategory,Purge question categories (Legacy),223,5.0,fails to install,"Plugin ""qbank_purgecategory"" is installed in incorrect location ""$CFG-&gt;dirroot/local/purgequestioncategory"", expected location is ""$CFG-&gt;dirroot/question/bank/purgecategory""",af71729 2025-03-02,https://github.com/vadimonus/moodle-qbank_purgecategory
+local_purgequestioncategory,Purge question categories (Legacy),223,5.0,not checked,The repository now holds qbank_purgecategory,af71729 2025-03-02,https://github.com/vadimonus/moodle-qbank_purgecategory
 local_coursetocal,Courses to Calendar,221,5.0,loads,,a30b3b3 2025-08-28,https://github.com/andresmrg/local_coursetocal
 local_chunkupload,Chunkupload,219,5.2,loads,,3d63e66 2026-10-02,https://github.com/learnweb/moodle-local_chunkupload
 block_custom_course_menu,Custom Course Menu,218,5.2,loads,,87c7d7b 2026-05-20,https://github.com/UniversityofPortland/moodle-block_custom_course_menu
@@ -402,7 +402,7 @@ mod_courselinks,Courses links,150,4.5,loads,,31b5c64 2025-04-13,https://github.c
 qtype_tcsjudgment,Concordance of judgment,149,5.1,loads,,fd8e1f3 2026-09-11,https://github.com/StudiUM/moodle-qtype_tcsjudgment
 filter_opencast,Opencast Videos Filter,148,5.2,loads,,d64e1e9 2026-10-01,https://github.com/Opencast-Moodle/moodle-filter_opencast
 filter_sectionnames,Section names auto-linking,147,5.2,loads,,e2bbc0f 2025-07-03,https://github.com/Syxton/moodle-filter_sectionnames
-tool_imageoptimize,Image optimization,147,3.11,fails to install,Exception - Failed opening required '[dirroot]/admin/tool/imageoptimize/vendor/composer/platform_check.php' (include_path='[dirroot]/lib/pear:.:/usr/share/php'),2774bab 2022-02-19,https://github.com/tigusigalpa/moodle_admin_tool_imageoptimize
+tool_imageoptimize,Image optimization,147,3.11,not checked,The repository leaves out some files,2774bab 2022-02-19,https://github.com/tigusigalpa/moodle_admin_tool_imageoptimize
 local_whatsappgen,WhatsApp Generator,147,5.1,loads,,1c69985 2025-04-19,https://github.com/WaetzigS/local_whatsappgen
 mod_customlabel,Course element,146,4.2,not checked,clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled,,https://github.com/vfremaux/moodle-mod_customlabel
 block_ube_ta,Teaching Assistant Block,146,4.4,loads,,d6a10b9 2024-07-04,https://github.com/UnboundEducation/moodle-block_ube_ta
@@ -451,7 +451,7 @@ filter_html5avtomp4,HTML5 audio/video to MP4 filter,119,4.2,"loads, old calls",M
 block_forum_aggregator,Forum Aggregator,119,3.11,"loads, old calls","May call print_error() in block_forum_aggregator.php:105, get_all_user_name_fields() in block_forum_aggregator.php:111",6f5f735 2020-03-23,https://github.com/t6nis/moodle-block_forum_aggregator
 qtype_sc,Single choice (ETH),117,5.2,loads,,c2e7279 2026-12-04,https://github.com/ethz-let/moodle-qtype_sc
 block_importrubric,Import rubric from CSV,116,5.0,loads,,59700e6 2026-07-31,https://github.com/ingrichardrangel/moodle-block_importrubric
-assignfeedback_helixfeedback,MEDIAL Video Feedback Plugin,115,5.2,fails to install,The FEATURE_GROUPMEMBERSONLY feature has been deprecated and is no longer supported. It should no longer be declared in the plugin.,bd25ad0 2026-05-20,https://github.com/streamingltd/MEDIAL-Moodle-Feedback
+assignfeedback_helixfeedback,MEDIAL Video Feedback Plugin,115,5.2,needs another plugin,"mod_helixmedia, which fails to install",bd25ad0 2026-05-20,https://github.com/streamingltd/MEDIAL-Moodle-Feedback
 local_customcleanurl,Custom Clean URL,115,5.2,loads,,75ef048 2026-09-03,https://github.com/santoshtmp/moodle-local_customcleanurl
 mod_activitymap,Activitymap,114,4.0,loads,,74c9e8c 2022-06-04,https://github.com/bytebang/moodle-mod_activitymap
 atto_subtitle,Poodll Subtitle,114,5.1,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/justinhunt/moodle-atto_subtitle
