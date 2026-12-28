@@ -30,7 +30,7 @@ foreach (['lib.php', 'locallib.php'] as $f) { if (file_exists("$dir/$f")) { step
     global $CFG, $DB, $PAGE, $OUTPUT, $USER, $SITE, $COURSE, $SESSION;
     require_once("$dir/$f");
 }); } }
-$map = core_component::get_component_classes_in_namespace($argv[2], '') + array_filter(core_component::get_class_map() ?? [], fn($p) => str_starts_with((string) (is_array($p) ? '' : $p), $dir));
+$map = core_component::get_component_classes_in_namespace($argv[2], '');
 foreach (array_keys($map) as $class) {
     step("class $class", fn() => class_exists($class) || interface_exists($class) || trait_exists($class));
 }
