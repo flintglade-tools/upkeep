@@ -1,0 +1,61 @@
+name: Moodle plugins on a current Moodle
+
+on:
+  workflow_dispatch:
+    inputs:
+      moodle: {description: Moodle branch, default: MOODLE_503_STABLE}
+      php: {description: PHP version, default: '8.3'}
+      min_installs: {description: Fewest installations, default: '100'}
+      only: {description: 'Only these components, separated by spaces', default: ''}
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    services:
+      postgres:
+        image: postgres:17
+        env: {POSTGRES_USER: postgres, POSTGRES_HOST_AUTH_METHOD: trust}
+        ports: ['5432:5432']
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      PGHOST: 127.0.0.1
+      PGUSER: postgres
+      MOODLEDATA: /home/runner/moodledata
+      MIN_INSTALLS: ${{ inputs.min_installs }}
+      ONLY: ${{ inputs.only }}
+      BRANCH: ${{ inputs.moodle }}
+    steps:
+      - uses: actions/checkout@v6
+        with: {persist-credentials: false}
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ inputs.php }}
+          extensions: xsl, intl, soap, sodium, gd, pgsql, zip
+          ini-values: max_input_vars=5000, opcache.enable_cli=0
+          coverage: none
+      - name: Install Moodle
+        run: |
+          git clone -q --depth 1 -b "$BRANCH" https://github.com/moodle/moodle ~/moodle
+          cd ~/moodle && [ -d public ] && composer install -q --no-dev --no-interaction
+          mkdir -p "$MOODLEDATA"
+          createdb moodle
+          php admin/cli/install.php --non-interactive --agree-license --lang=en --wwwroot=http://127.0.0.1:8000 \
+            --dataroot="$MOODLEDATA" --dbtype=pgsql --dbhost=127.0.0.1 --dbname=moodle --dbuser=postgres --dbpass= \
+            --fullname=Check --shortname=check --adminuser=admin --adminpass='Check-2026' --adminemail=a@example.com | tail -3
+          psql -q -c "select pg_terminate_backend(pid) from pg_stat_activity where datname='moodle'" -d postgres > /dev/null
+          createdb -T moodle moodle_tpl
+      - name: Check each plugin
+        run: python3 moodle/check.py ~/moodle ${{ matrix.shard }} 10 results-${{ matrix.shard }}.jsonl
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: results-${{ matrix.shard }}
+          path: results-${{ matrix.shard }}.jsonl
