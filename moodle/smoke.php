@@ -42,7 +42,7 @@ if (in_array($type, ['mod', 'block', 'enrol', 'format', 'qtype', 'filter'])) {
         if ($type === 'enrol') { enrol_get_plugin($name)->get_name(); return; }
         if ($type === 'filter') { return; }
         $course = create_course((object) ['fullname' => 'T', 'shortname' => 'T' . time(), 'category' => 1, 'format' => $type === 'format' ? $name : 'topics', 'numsections' => 2]);
-        if ($type === 'format') { course_get_format($course)->get_view_name(); }
+        if ($type === 'format') { course_get_format($course)->get_format_options(); }
         if ($type === 'block') {
             require_once($CFG->libdir . '/blocklib.php');
             $page = new moodle_page(); $page->set_course($course); $page->set_pagelayout('course'); $page->set_url('/course/view.php', ['id' => $course->id]);

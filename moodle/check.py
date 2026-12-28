@@ -117,9 +117,14 @@ def check(p):
             row['install_notes'] = [b.replace(WEB + '/', '')[:300] for b in bad[:8]]
             code, out = sh(['php', HERE + '/smoke.php', MOODLE, p['component']], 300)
             row['smoke'] = [] if code == 0 and not out.strip() else out.replace(WEB + '/', '').replace(MOODLE + '/', '').strip()[-1800:].split('\n')[-14:]
-        broken = row['install'] != 'ok' or 'Parse error' in row['lint'] or row['missing']['functions'] or row['missing']['classes'] or \
-            any('ERROR' in s or 'Fatal' in s for s in row.get('smoke', []))
-        row['result'] = 'breaks' if broken else 'installs'
+        if 'Dependencies check failed' in row['install']:
+            row['result'] = 'needs another plugin'
+        elif row['install'] != 'ok' or 'Parse error' in row['lint'] or any('ERROR' in s or 'Fatal' in s for s in row.get('smoke', [])):
+            row['result'] = 'breaks'
+        elif row['missing']['functions'] or row['missing']['classes']:
+            row['result'] = 'loads, old calls'
+        else:
+            row['result'] = 'loads'
     except Exception as e:  # One bad repository must not stop the run.
         row['result'], row['detail'] = 'not checked', f'{type(e).__name__}: {e}'[:300]
     finally:
@@ -133,4 +138,4 @@ with open(OUT, 'a') as out:
         row = check(p)
         out.write(json.dumps(row, ensure_ascii=False) + '\n'); out.flush()
         why = row.get('detail') or (row.get('install') if row.get('install') != 'ok' else '') or row.get('missing') or ''
-        print(f"{n + 1}/{len(mine)} {row['result']:12} {p['component']} ({p['installs']}) {str(why)[-160:]!r}", flush=True)
+        print(f"{n + 1}/{len(mine)} {row['result']:20} {p['component']} ({p['installs']}) {str(why)[-160:]!r}", flush=True)
