@@ -7,6 +7,7 @@ on:
       php: {description: PHP version, default: '8.3'}
       min_installs: {description: Fewest installations, default: '100'}
       only: {description: 'Only these components, separated by spaces', default: ''}
+      fork: {description: 'With those, use the branch moodle-5.3 of the copies this owner has', default: ''}
 
 permissions:
   contents: read
@@ -31,6 +32,7 @@ jobs:
       MOODLEDATA: /home/runner/moodledata
       MIN_INSTALLS: ${{ inputs.min_installs }}
       ONLY: ${{ inputs.only }}
+      FORK: ${{ inputs.fork }}
       BRANCH: ${{ inputs.moodle }}
     steps:
       - uses: actions/checkout@v6

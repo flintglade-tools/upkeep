@@ -8,7 +8,7 @@ rows = [json.loads(line) for f in glob.glob(sys.argv[1] + '/**/*.jsonl', recursi
 out = csv.writer(sys.stdout, lineterminator='\n')
 out.writerow(['Plugin', 'Name', 'Sites', 'Newest listed version', 'Result on Moodle 5.3', 'Detail', 'Commit', 'Repository'])
 for r in sorted(rows, key=lambda r: -r['installs']):
-    if r['result'] == 'breaks':
+    if r['result'] in ('fails to install', 'installs, a file fails'):
         problems = [s for s in r.get('smoke') or [] if 'ERROR' in s or 'Fatal' in s] or [r['install'] if r['install'] != 'ok' else r['lint']]
         found = re.search(r'!!! (.+?) !!!', problems[0], re.S)
         detail = found[1] if found else problems[0]

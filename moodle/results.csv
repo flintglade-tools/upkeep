@@ -1,0 +1,487 @@
+Plugin,Name,Sites,Newest listed version,Result on Moodle 5.3,Detail,Commit,Repository
+mod_hvp,Interactive Content – H5P,27907,5.2,"installs, a file fails",Fatal: Cannot redeclare hvp_supports() (previously declared in mod/hvp/lib.php:49) at mod/hvp/lib.php:49,a21ab39 2026-11-02,https://github.com/h5p/h5p-moodle-plugin
+format_onetopic,Onetopic format,10746,5.1,loads,,44054b8 2026-12-16,https://github.com/davidherney/moodle-format_onetopic
+booktool_wordimport,Microsoft Word File Import/Export (Book),8364,5.0,loads,,d1805ab 2025-04-30,https://github.com/ecampbell/moodle-booktool_wordimport
+report_benchmark,Moodle Benchmark,7261,5.1,loads,,6bccdd5 2026-07-30,https://github.com/mikasmart/moodle-report_benchmark
+block_sharing_cart,Sharing Cart,6183,5.2,loads,,f5613c4 2026-12-10,https://github.com/praxisdigital/moodle-block_sharing_cart
+enrol_autoenrol,AutoEnrol,6029,4.5,loads,,6787ef8 2026-08-21,https://github.com/bobopinna/moodle-enrol_autoenrol
+mod_scheduler,Scheduler,5512,5.2,loads,,b025c96 2026-12-09,https://github.com/learnweb/moodle-mod_scheduler
+mod_simplecertificate,Simple Certificate,5132,5.1,loads,,55ecdef 2026-11-04,https://github.com/bozoh/moodle-mod_simplecertificate
+atto_morefontcolors,More font colours,5129,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/ndunand/moodle-atto_morefontcolors
+report_customsql,Ad-hoc database queries,4945,5.1,"loads, old calls",May call get_extra_user_fields() in classes/external/get_users.php:81,54e5b6b 2026-02-16,https://github.com/moodleou/moodle-report_customsql
+mod_reengagement,Reengagement,4526,4.5,loads,,170bb08 2026-12-10,https://github.com/catalyst/moodle-mod_reengagement
+qformat_wordtable,Microsoft Word File Import/Export (Question Format),4492,5.0,loads,,fe5a76d 2025-04-24,https://github.com/ecampbell/moodle-qformat_wordtable
+qbehaviour_adaptivemultipart,Adaptive mode (multi-part questions),4384,5.1,loads,,d4c26cf 2022-09-22,https://github.com/maths/moodle-qbehaviour_adaptivemultipart
+mod_subcourse,Subcourse,4159,5.1,loads,,8014e66 2026-10-16,https://github.com/catalyst/moodle-mod_subcourse
+qtype_multichoiceset,All-or-Nothing Multiple Choice,4114,4.0,loads,,844688c 2025-07-24,https://github.com/ecampbell/moodle-qtype_multichoiceset
+mod_googlemeet,Google Meet™ for Moodle,3769,4.2,loads,,80a50ea 2023-05-01,https://github.com/ronefel/moodle-mod_googlemeet
+atto_fullscreen,Full screen,3741,5.2,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/dthies/moodle-atto_fullscreen
+atto_fontsize,Font size,3668,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/andrewnicols/moodle-atto_fontsize
+tool_mergeusers,Merge user accounts,3642,5.2,loads,,61c13f0 2026-08-13,https://github.com/jpahullo/moodle-tool_mergeusers
+theme_fordson,Fordson,3630,3.11,"loads, old calls",May call user_preference_allow_ajax_update() in layout/course.php:27,ba04c6d 2021-07-21,https://github.com/dbnschools/moodle-theme_fordson
+block_grade_me,Grade Me,3522,4.5,loads,,a5d2547 2024-10-27,https://github.com/remotelearner/moodle-block_grade_me
+block_attendance,Attendance,3399,5.1,needs another plugin,,efb979b 2026-08-25,https://github.com/danmarsden/moodle-block_attendance
+qtype_ddmatch,Drag-and-Drop Matching,3396,5.2,loads,,ba3ba8b 2026-09-03,https://github.com/dualcube/moodle-qtype_ddmatch
+mod_videotime,Video Time,3316,5.2,"loads, old calls",May call block_dash_is_totara() in classes/local/block_dash/videotime_stats_data_source.php:164,6240ef4 2026-11-19,https://github.com/bdecentgmbh/moodle-mod_videotime
+local_reminders,Event Reminders,3307,5.0,"loads, old calls","May call get_context_instance() in contents/group_reminder.class.php:121, lesson_get_completion_state() in contents/activity_handlers.class.php:456, survey_get_completion_state() in contents/activity_handlers.class.php:5",1815fe6 2025-08-24,https://github.com/isuru89/moodle-local_reminders
+block_quickmail,Quickmail,3300,4.5,loads,,f668120 2026-01-07,https://github.com/lsuonline/lsuce-block_quickmail
+atto_wiris,MathType for Atto by WIRIS,3251,5.0,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/wiris/moodle-atto_wiris
+theme_klass,Klass,3210,4.2,"installs, a file fails",Fatal: Declaration of theme_klass\navigation\primary::get_primary_nav(): array must be compatible with core\navigation\output\primary::get_primary_nav($parent = null): array at theme/klass/classes/navigation/primary.php:,e27ce09 2022-06-29,https://github.com/lmsace/klass
+plagiarism_turnitin,Turnitin plagiarism plugin,3058,5.2,"loads, old calls",May call print_error() in lib.php:875,a6beb33 2026-12-18,https://github.com/turnitin/moodle-plagiarism_turnitin
+report_allbackups,All backups,3054,5.0,loads,,a5450a9 2026-12-02,https://github.com/catalyst/moodle-report_allbackups
+atto_wordimport,Microsoft Word File Import (Atto),3038,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/ecampbell/moodle-atto_wordimport
+atto_teamsmeeting,Teams Meeting (atto editor),2992,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/enovation/moodle-atto_teamsmeeting
+mod_bigbluebuttonbn,BigBlueButton BN,2986,3.11,not checked,already in Moodle core,,https://github.com/moodle/moodle
+mod_geogebra,GeoGebra,2926,5.2,"loads, old calls","May call add_field() in db/upgrade.php:88, drop_field() in db/upgrade.php:70, change_field_unsigned() in db/upgrade.php:75",044caea 2026-09-22,https://github.com/projectestac/moodle-mod_geogebra
+atto_styles,Styles,2777,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/moodle-an-hochschulen/moodle-atto_styles
+block_openai_chat,AI Chat Block,2761,5.2,loads,,4a4c348 2026-05-19,https://github.com/Limekiller/moodle-block_openai_chat
+report_coursestats,CourseStats,2732,4.3,loads,,82b4ee9 2020-07-09,https://github.com/dired-ufla/coursestats
+auth_userkey,User key authentication,2702,5.0,loads,,afb1020 2026-12-10,https://github.com/catalyst/moodle-auth_userkey
+qbehaviour_dfcbmexplicitvaildate,Deferred feedback with CBM and explicit validation,2670,5.1,loads,,3a482c1 2025-01-24,https://github.com/maths/moodle-qbehaviour_dfcbmexplicitvaildate
+mod_pdfannotator,PDF Annotation,2669,5.0,"loads, old calls",May call get_all_user_name_fields() in lib.php:640,f9c0bc1 2025-12-15,https://github.com/rwthmoodle/moodle-mod_pdfannotator
+qbehaviour_dfexplicitvaildate,Deferred feedback with explicit validation,2665,5.1,loads,,0624e8c 2025-01-24,https://github.com/maths/moodle-qbehaviour_dfexplicitvaildate
+filter_generico,Poodll Generico Filter,2622,5.2,loads,,0366aaf 2026-10-28,https://github.com/justinhunt/moodle-filter_generico
+mod_publication,Student folder,2610,5.2,loads,,5392ffb 2026-11-18,https://github.com/academic-moodle-cooperation/moodle-mod_publication
+atto_morebackcolors,More background colours,2527,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/ndunand/moodle-atto_morebackcolors
+enrol_apply,Enrolment upon approval,2398,4.1,loads,,867e248 2024-04-16,https://github.com/emeneo/moodle-enrol_apply
+quizaccess_proctoring,Proctoring for Moodle,2346,5.2,loads,,81f10d4 2025-07-18,https://github.com/eLearning-BS23/moodle-quizaccess_proctoring
+block_massaction,Mass Actions block,2335,5.2,loads,,f584795 2026-12-01,https://github.com/Syxton/moodle-block_massaction
+mod_offlinequiz,Offline Quiz,2138,5.2,"loads, old calls","May call cron_execute_plugin_type() in lib.php:841, offlinequiz_attempt_state() in accessmanager.php:526, question_send_questiontext_file() in report/statistics/lib.php:58",2ce71d4 2026-12-18,https://github.com/academic-moodle-cooperation/moodle-mod_offlinequiz
+block_stash,Stash,2055,5.2,loads,,dfc440d 2026-10-21,https://github.com/abgreeve/moodle-block_stash
+filter_fontawesome,FontAwesome icons,2023,5.2,loads,,8c46165 2026-06-17,https://github.com/ffhs/moodle-filter_fontawesome
+availability_othercompleted,Restriction by other course completion,1991,4.2,loads,,7f9bd32 2024-04-08,https://github.com/MUDOTMY/moodle-availability_othercompleted
+mod_mindmap,Mindmap,1945,5.0,"loads, old calls",May call print_error() in unlock.php:41,c70b857 2026-10-20,https://github.com/t6nis/moodle-mod_mindmap
+local_boostnavigation,Boost navigation fumbling,1935,3.11,"loads, old calls",May call user_preference_allow_ajax_update() in lib.php:952,4d0626d 2024-01-06,https://github.com/moodle-an-hochschulen/moodle-local_boostnavigation
+local_aws,Amazon's SDK for PHP,1899,4.3,"loads, old calls","May call guzzlehttp\promise\iter_for() in sdk/GuzzleHttp/Pool.php:54, guzzlehttp\promise\rejection_for() in sdk/GuzzleHttp/RetryMiddleware.php:113, guzzlehttp\psr7\get_message_body_summary() in sdk/GuzzleHttp/Exception/R",f159e50 2024-05-08,https://github.com/catalyst/moodle-local_aws
+mod_attendanceregister,Attendance Register,1875,4.5,loads,,bd2d6ec 2025-04-08,https://github.com/CinecaElearning/moodle-mod_attendanceregister
+tool_migratehvp2h5p,Migrate content from mod_hvp to mod_h5pactivity,1825,5.1,loads,,12af4c5 2025-09-30,https://github.com/moodlehq/moodle-tool_migratehvp2h5p
+qtype_essayautograde,Essay (auto-grade),1818,5.1,"loads, old calls","May call quiz_update_all_attempt_sumgrades() in questiontype.php:513, quiz_update_all_final_grades() in questiontype.php:514",8e3a018 2025-10-30,https://github.com/gbateson/moodle-qtype_essayautograde
+atto_justify,Justify align,1741,5.2,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/kelsoncm/moodle-atto_justify
+qtype_oumultiresponse,OU multiple response,1723,5.0,loads,,af53ba6 2025-07-15,https://github.com/moodleou/moodle-qtype_oumultiresponse
+theme_snap,Snap,1723,5.1,"loads, old calls","May call mr_on() in classes/task/refresh_deadline_caches_task.php:94, hsuforum_anonymize_user() in classes/local.php:2071, mr_off() in classes/output/core_renderer.php:1725",ac87ee6 2026-12-23,https://github.com/open-lms-open-source/moodle-theme_snap
+local_mass_enroll,Mass enrolments,1720,5.1,loads,,6f1a1df 2026-07-09,https://github.com/rogiervandongen/moodle-local_mass_enroll
+mod_msteams,MS Teams Meeting,1710,5.0,needs another plugin,,3d693c6 2025-10-07,https://github.com/center-for-learning-management/moodle-mod_msteams
+local_welcome,Moodle welcome,1690,5.1,loads,,6df311e 2026-02-17,https://github.com/bmbrands/moodle-local_welcome
+qtype_pmatch,Pattern match,1666,5.0,loads,,265ce05 2025-07-17,https://github.com/moodleou/moodle-qtype_pmatch
+theme_learnr,LearnR,1665,5.1,needs another plugin,,5c62941 2024-02-13,https://github.com/dbnschools/moodle-theme_learnr
+report_editdates,Dates,1651,5.0,"loads, old calls","May call zoom_update_instance() in mod/zoomdates.php:88, chat_update_instance() in mod/chatdates.php:73",96fc7e8 2025-07-28,https://github.com/moodleou/moodle-report_editdates
+local_cohortrole,Cohort role synchronization,1637,5.1,loads,,6231d30 2025-10-16,https://github.com/paulholden/moodle-local_cohortrole
+gradereport_quizanalytics,Quiz Analytics,1562,5.2,loads,,6edda05 2026-09-03,https://github.com/dualcube/moodle-gradereport_quizanalytics
+format_trail,Trail format,1558,5.2,"loads, old calls",May call generate_image() in upgrade/convert_legacy_image.php:163,f151e3b 2026-04-22,https://github.com/JotaDF/moodle-format_trail
+local_course_templates,Course templates,1518,4.2,loads,,d02d781 2024-04-02,https://github.com/emeneo/moodle-local_course_templates
+mod_quizgame,Quizventure,1489,4.2,loads,,bc6ddfa 2024-10-07,https://github.com/xow/moodle-mod_quizgame
+mod_groupselect,Group self-selection,1469,4.1,loads,,e8671f3 2026-02-02,https://github.com/rogerbaba/moodle-mod_groupselect
+qtype_combined,Combined,1457,5.0,loads,,06015a9 2025-07-11,https://github.com/moodleou/moodle-qtype_combined
+webservice_restful,RESTful protocol,1435,4.5,loads,,87566e5 2026-12-08,https://github.com/catalyst/moodle-webservice_restful
+block_advnotifications,Advanced Notifications,1417,3.11,loads,,356848d 2022-02-14,https://github.com/zpottie/moodle-block_advnotifications
+mod_organizer,Organizer,1412,5.2,loads,,463be66 2026-08-17,https://github.com/academic-moodle-cooperation/moodle-mod_organizer
+mod_facetoface,Facetoface,1402,4.5,loads,,7371ee6 2026-12-11,https://github.com/catalyst/moodle-mod_facetoface
+block_admin_presets,Admin presets,1363,5.1,"loads, old calls",May call print_error() in lib/admin_presets_export.class.php:163,59e8834 2022-12-12,https://github.com/DigiDago/moodle-block_admin_presets
+qtype_recordrtc,Record audio/video question type,1349,5.0,loads,,14cc0d5 2026-12-22,https://github.com/moodleou/moodle-qtype_recordrtc
+logstore_lanalytics,Learning Analytics Log,1349,4.3,loads,,898a2b6 2022-08-18,https://github.com/rwthanalytics/moodle-logstore_lanalytics
+theme_enlightlite,Enlightlite,1345,4.2,"loads, old calls","May call theme_enlightlite_get_team_user() in lib.php:725, user_preference_allow_ajax_update() in layout/frontpage.php:38",8457fc4 2022-07-26,https://github.com/lmsace/enlightlite
+block_messageteacher,Message My Teacher,1320,5.0,loads,,79858bf 2025-04-14,https://github.com/marxjohnson/moodle-block_messageteacher
+tiny_wordimport,Microsoft Word File Import (TinyMCE),1288,5.1,loads,,ad91810 2026-05-06,https://codeberg.org/linos/moodle-tiny_wordimport
+block_ranking,Ranking block,1284,4.4,loads,,1f01970 2024-09-20,https://github.com/willianmano/moodle-block_ranking
+mod_dialogue,Dialogue,1272,4.5,"loads, old calls","May call cron_setup_user() in cli/processopenrules.php:89, cron_trace_time_and_memory() in cli/processopenrules.php:95",275f4b3 2026-11-09,https://github.com/danmarsden/moodle-mod_dialogue
+mod_studentquiz,StudentQuiz,1256,5.1,"installs, a file fails",Fatal: Access level to mod_studentquiz\question\bank\studentquiz_bank_view_pre_43::$pagevars must be protected (as in class core_question\local\bank\view) or weaker at mod/studentquiz/classes/question/bank/studentquiz_ba,a65c498 2026-12-07,https://github.com/studentquiz/moodle-mod_studentquiz
+local_autogroup,Auto Group,1253,5.2,loads,,ec32c54 2026-09-16,https://github.com/emmarichardson/local_autogroup
+report_lpmonitoring,Monitoring of learning plans,1249,5.1,loads,,ca48caa 2026-10-06,https://github.com/StudiUM/moodle-report_lpmonitoring
+quizaccess_onesession,Block concurrent sessions quiz access rule,1246,5.0,loads,,2fb11c5 2024-03-24,https://github.com/vadimonus/moodle-quizaccess_onesession
+plagiarism_turnitinsim,Turnitin Integrity Plugin,1244,5.2,"loads, old calls",May call print_error() in classes/submission.class.php:961,b5874df 2026-12-22,https://github.com/turnitin/moodle-plagiarism_turnitinsim
+mod_hsuforum,Open Forum,1237,5.1,loads,,c7c1705 2026-11-30,https://github.com/open-lms-open-source/moodle-mod_hsuforum
+tool_brcli,Backup and Restore Command-Line Interface,1205,4.1,loads,,b0de926 2019-03-15,https://github.com/dired-ufla/brcli
+atto_multilang2,Multi-Language Content,1204,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/KepaUrzelai/moodle-atto_multilang2
+qbehaviour_selfassess,Self-assessment,1197,5.1,loads,,1df5b22 2026-12-22,https://github.com/moodleou/moodle-qbehaviour_selfassess
+mod_stickynotes,Sticky Notes,1171,5.1,loads,,bb80048 2026-03-17,https://github.com/oliviervalentin/moodle-mod_stickynotes
+qbehaviour_regexpadaptivewithhelp,RegExp Adaptive mode with Help,1125,5.0,loads,,528be96 2026-12-11,https://github.com/rezeau/moodle-qbehaviour_regexpadaptivewithhelp
+report_extendedlog,Extended log search,1115,5.0,"loads, old calls",May call get_all_user_name_fields() in classes/logtable.php:168,b21c0e4 2024-02-25,https://github.com/vadimonus/moodle-report_extendedlog
+qbehaviour_regexpadaptivewithhelpnopenalty,RegExp Adaptive mode with Help (no penalties),1114,5.0,loads,,a213e34 2026-12-11,https://github.com/rezeau/moodle-qbehaviour_regexpadaptivewithhelpnopenalty
+qtype_poodllrecording,Poodll Recording,1110,5.2,needs another plugin,,7c17436 2026-11-30,https://github.com/justinhunt/moodle-qtype_poodllrecording
+format_cards,Cards format,1091,5.0,loads,,f63c62c 2025-04-22,https://github.com/Vidalia/moodle-format_cards
+local_sitenotice,Site Notice,1087,4.5,loads,,e30b6c3 2026-12-01,https://github.com/catalyst/moodle-local_sitenotice
+quiz_answersheets,Export quiz attempts,1086,5.2,loads,,8bb3b4a 2026-12-10,https://github.com/moodleou/moodle-quiz_answersheets
+block_multiblock,Multiblock,1080,5.1,loads,,cdafc8d 2026-12-04,https://github.com/Arantor/moodle-block_multiblock
+tool_tcpdffonts,TCPDF Fonts,1078,5.1,loads,,9ac7e64 2025-12-08,https://github.com/sebsoftnl/moodle-tool_tcpdffonts
+qtype_regexp,Regular expression short answer,1078,5.0,loads,,49459a0 2026-12-11,https://github.com/rezeau/moodle-qtype_regexp
+qtype_ordering,Ordering,1062,4.2,not checked,already in Moodle core,,https://github.com/gbateson/moodle-qtype_ordering
+local_learning_analytics,Learning Analytics,1053,5.0,loads,,82b7d44 2025-05-26,https://github.com/rwthanalytics/moodle-local_learning_analytics
+tool_clearbackupfiles,Clear Backup Files,1046,5.2,loads,,04608bb 2026-11-23,https://github.com/doiphode/moodle-tool_clearbackupfiles
+mod_jclic,JClic,1029,4.5,loads,,4051a09 2025-05-28,https://github.com/projectestac/moodle-mod_jclic
+block_readspeaker_embhl,ReadSpeaker for Moodle,990,5.2,loads,,2f15bc4 2026-05-27,https://github.com/andstenberg-rs/ReadSpeaker-for-Moodle
+block_autoattend,Auto Attendance Block,986,4.5,fails to install,Exception - Failed opening required '[dirroot]/blocks/autoattend/jbxl/jbxl_tools.php' (include_path='[dirroot]/lib/pear:.:/usr/share/php'),04f1c3d 2026-09-02,https://github.com/moodle-fumihax/block_autoattend
+block_game,Block Game,958,5.1,"loads, old calls","May call block_game_update_game() in game.php:81, download_as_dataformat() in download.php:60",cd538eb 2025-10-22,https://github.com/JotaDF/moodle-block_game
+gradereport_rubrics,Rubrics report,949,5.2,loads,,24f5e93 2026-07-20,https://github.com/brickfield/moodle-gradereport_rubrics
+qtype_mtf,MTF (ETH),946,5.2,loads,,d23e436 2026-11-09,https://github.com/ethz-let/qtype_mtf
+tool_coursearchiver,Course Archiver,944,5.2,loads,,b3250c0 2026-05-07,https://github.com/Syxton/moodle-tool_coursearchiver
+qtype_kprime,Kprime(ETH),939,5.2,loads,,f717fb6 2026-11-09,https://github.com/ethz-let/moodle-qtype_kprime
+format_menutopic,Menutopic format,936,5.0,loads,,4286834 2026-11-25,https://github.com/davidherney/moodle-format_menutopic
+enrol_groupsync,Cohort members to group,916,5.0,loads,,01657a3 2020-11-04,https://github.com/moodlehq/moodle-enrol_groupsync
+profilefield_conditional,Conditional field,914,5.0,loads,,34a1639 2025-06-21,https://github.com/rezaies/moodle-profilefield_conditional
+atto_c4l,Components for Learning (C4L),912,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/rogersegu/moodle-atto_c4l
+qtype_varnumericset,Variable numeric set,884,5.0,loads,,01383c5 2025-06-19,https://github.com/moodleou/moodle-qtype_varnumericset
+qformat_hotpot,HotPot question import for Moodle 2.x,876,4.0,needs another plugin,,aa3f0cd 2024-02-15,https://github.com/gbateson/moodle-qformat_hotpot
+atto_generico,Generico Icon,867,5.1,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/justinhunt/moodle-atto_generico
+mod_securepdf,Secure PDF,862,4.5,loads,,0d79658 2026-12-19,https://github.com/yedidiaklein/moodle-mod_securepdf
+assignsubmission_onlinepoodll,Poodll Assignment Submission - audio and video recording,852,5.2,needs another plugin,,af023e4 2026-11-30,https://github.com/justinhunt/moodle-assign_submission_onlinepoodll
+atto_preview,Toggle preview,841,5.2,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/dthies/moodle-atto_preview
+mod_reservation,Reservation,835,4.5,fails to install,The FEATURE_GROUPMEMBERSONLY feature has been deprecated and is no longer supported. It should no longer be declared in the plugin.,760a2b3 2025-03-14,https://github.com/bobopinna/moodle-mod_reservation
+tool_uploadenrolmentmethods,Upload enrolment methods,835,5.0,"loads, old calls",May call get_system_context() in index.php:57,bf0fadf 2025-05-16,https://github.com/ecampbell/moodle-tool_uploadenrolmentmethods
+customfield_picture,Picture custom field,818,5.1,loads,,08510e7 2025-10-14,https://github.com/paulholden/moodle-customfield_picture
+tool_htmlbootstrapeditor,HTML Bootstrap Editor (Tool),817,5.1,loads,,e1db652ad 2026-12-15,https://github.com/cssbe-distance-learning/moodle-tool_htmlbootstrapeditor
+mod_wooclap,Wooclap Plugin Companion,809,5.2,loads,,c27e871 2026-09-07,https://github.com/wooclap/moodle-mod_wooclap
+quizaccess_honestycheck,Acknowledge plagiarism statement access rule,799,5.0,loads,,3593e61 2025-07-14,https://github.com/moodleou/moodle-quizaccess_honestycheck
+filter_syntaxhighlighter,Syntax Highlighter,797,4.5,loads,,808b2bb 2025-01-09,https://github.com/sharpchi/moodle-filter_syntaxhighlighter
+qtype_drawing,Freehand drawing,795,5.1,loads,,8e444f1 2026-08-31,https://github.com/tuwien-llt/moodle-qtype_drawing
+tool_editrolesbycap,Edit roles by capability,793,5.0,loads,,ef05f44 2025-10-03,https://github.com/moodleou/moodle-tool_editrolesbycap
+local_pages,Local Pages,779,3.11,loads,,47b34b8 2021-11-04,https://github.com/learningworks/moodle-local_pages
+qtype_varnumeric,Variable numeric,761,5.0,loads,,6ae2ca0 2025-06-30,https://github.com/moodleou/moodle-qtype_varnumeric
+block_simple_clock,Simple Clock,760,3.11,"loads, old calls",May call check_browser_version() in block_simple_clock.php:145,629ebe3 2018-02-18,https://github.com/deraadt/moodle-block_simple_clock
+profilefield_file,File upload,756,4.3,loads,,29a4afa 2024-04-08,https://github.com/rezaies/moodle-profilefield_file
+mod_ratingallocate,Fair Allocation,755,5.1,"loads, old calls","May call cron_setup_user() in classes/ratingallocate.php:1828, print_erro() in solver/export_lp_solve.php:238",ec3ed08 2026-10-17,https://github.com/learnweb/moodle-mod_ratingallocate
+filter_h5p,H5P Filter,750,3.11,loads,,64ede7e 2026-08-20,https://github.com/rschrenk/moodle-filter_h5p
+mod_flashcard,Flash Card Set,738,4.2,"loads, old calls","May call print_error() in view.php:74, page_print_page_format_navigation() in view.php:289",ee55c2f 2026-08-09,https://github.com/vfremaux/moodle-mod_flashcard
+local_userenrols,CSV Enrolls & Groups plugin,729,4.2,fails to install,"Coding error detected, it must be fixed by a programmer: This file should not be manually included by any component.",f6847c3 2023-07-02,https://github.com/woolardfa/moodle-local_userenrols
+tool_health,Health center,725,5.0,loads,,04eb47f 2025-04-16,https://github.com/cli-ish/moodle-tool_health
+atto_wordcount,Atto Word Count,711,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/SysBind/moodle-atto_wordcount
+enrol_invitation,Invitation,708,4.5,"loads, old calls",May call get_extra_user_fields() in invitation_form.php:398,be36f3d 2024-10-14,https://github.com/michael-milette/moodle-enrol_invitation
+block_dash,Dash,708,5.1,"loads, old calls","May call course_get_image() in classes/local/widget/mylearning/mylearning_widget.php:146, get_course_custom_fields() in classes/local/widget/mylearning/mylearning_widget.php:273",eaea4d0 2026-12-09,https://github.com/bdecentgmbh/moodle-block_dash
+block_mycertificates,My Certificates,701,4.4,loads,,d361acf 2024-09-19,https://github.com/willianmano/moodle-block_mycertificates
+atto_sketch,Sketch,697,4.4,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/Syxton/moodle-atto_sketch
+qformat_csv,CSV format,695,5.2,loads,,6de7cc5 2025-05-09,https://github.com/GopalSharma/moodle-qformat_csv
+theme_stream,Stream,684,5.2,loads,,4f8920f 2026-06-27,https://github.com/hribeir0/moodle-theme_stream
+assignfeedback_poodll,Poodll Assignment Feedback - audio and video recording,676,5.2,needs another plugin,,09a6c06 2026-11-30,https://github.com/justinhunt/moodle-assignfeedback_poodll
+atto_poodll,Poodll Anywhere (Atto),671,5.1,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/justinhunt/moodle-atto_poodll
+tinymce_clozeeditor,Cloze Editor,664,4.1,not checked,"no plugin type ""tinymce"" on this Moodle",,https://github.com/germanvaleroelizondo/moodle-tinymce_clozeeditor
+local_modcustomfields,Custom fields for activity modules,661,5.1,loads,,62b5ca0 2024-07-03,https://gitlab.com/adapta/moodle-local_modcustomfields
+mod_skype,Skype,661,5.0,"loads, old calls",May call update_module_button() in view.php:80,4a12cb2 2026-10-07,https://github.com/drachels/moodle-mod_skype
+tool_bulkemail,Bulk Email,658,4.5,loads,,56663d6 2025-02-20,https://github.com/darbycostello/moodle-tool_bulkemail
+block_quiz_results,Quiz results,656,4.0,loads,,09792c3 2021-11-03,https://github.com/moodlehq/moodle-block_quiz_results
+aiprovider_gemini,Gemini API provider,646,5.1,not checked,already in Moodle core,,https://github.com/Universita-di-Ferrara/moodle-aiprovider_gemini
+format_collapsibletopics,Collapsible Topics format,640,3.11,fails to install,"Exception - Class ""format_base"" not found",63e15c4 2022-03-15,https://github.com/cellule-tice/moodle-format_collapsibletopics
+tinymce_tiny_mce_wiris,MathType for TinyMCE (legacy) by WIRIS,640,4.3,not checked,"no plugin type ""tinymce"" on this Moodle",,https://github.com/wiris/moodle-tinymce_tiny_mce_wiris
+mod_custommailing,Custom Mailing,638,5.1,"loads, old calls",May call print_error() in index.php:41,00405ac 2026-04-16,https://github.com/cbluesprl/moodle-mod_custommailing
+qbank_purgecategory,Purge question categories,633,5.0,loads,,af71729 2025-03-02,https://github.com/vadimonus/moodle-qbank_purgecategory
+atto_embedquestion,Embed question atto button,623,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/moodleou/moodle-atto_embedquestion
+local_lesson_wordimport,Microsoft Word file Import/Export (Lesson),619,5.0,"installs, a file fails","Fatal: Trait ""local_lesson_wordimport\privacy\core_privacy\local\legacy_polyfill"" not found at local/lesson_wordimport/classes/privacy/provider.php:33",ea0d515 2025-04-25,https://github.com/ecampbell/moodle-local_lesson_wordimport
+quizaccess_delayed,Delayed attempts in quizzes,618,5.1,loads,,f2bd8ea 2026-12-10,https://github.com/juacas/quizaccess_delayed
+mod_oublog,OU blog,612,4.4,"loads, old calls","May call oualerts_generate_alert_form_url() in renderer.php:1159, oualerts_enabled() in locallib.php:5405",d7cbffe 2026-11-16,https://github.com/moodleou/moodle-mod_oublog
+mod_autoattendmod,Auto Attendance Module,606,4.5,"loads, old calls","May call jbxl_get_course_context() in lib.php:281, autoattend_get_user_summary() in lib.php:186, jbxl_is_student() in lib.php:218",58e3bf6 2026-09-02,https://github.com/moodle-fumihax/mod_autoattendmod
+mod_grouptool,Grouptool,606,5.2,loads,,64cf0e1 2026-09-11,https://github.com/academic-moodle-cooperation/moodle-mod_grouptool
+atto_templates4u,Templates4U,593,4.1,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/sharpchi/moodle-atto_templates4u
+report_assign,Assignment submission and export report,591,4.3,loads,,49f15df 2024-11-05,https://github.com/thepurpleblob/moodle-report_assign
+repository_poodll,Poodll Repository,589,3.11,needs another plugin,,9e31307 2026-10-28,https://github.com/justinhunt/moodle-repository_poodll
+auth_uniquelogin,Unique Login,589,4.1,"loads, old calls","May call get_recordset() in auth.php:139, rs_fetch_next_record() in auth.php:141, adodb_unserialize() in auth.php:142",0900bf8 2022-09-29,https://github.com/ed-rom/moodle-auth_uniquelogin
+mod_wordcloud,Wordcloud,587,5.2,loads,,cdd8523 2026-09-30,https://github.com/elearning-univie/moodle-mod_wordcloud
+availability_paypal,PayPal,585,5.1,"loads, old calls",May call print_error() in view.php:53,01e9ec0 2026-02-02,https://github.com/danielneis/moodle-availability_paypal
+filter_videoeasy,Video Easy Filter,584,5.2,loads,,9f349c0 2024-10-07,https://github.com/justinhunt/moodle-filter_videoeasy
+enrol_waitlist,Waitlist enrolment,576,4.5,"loads, old calls","May call textlib_get_instance() in locallib.php:155, print_error() in profile/lib.php:62, get_context_instance() in profile/lib.php:306",1bfd5b5 2026-05-12,https://github.com/emeneo/moodle-enrol_waitlist
+local_openlms,Open LMS utilities,576,4.5,loads,,d402cb0 2026-03-20,https://github.com/open-lms-open-source/moodle-local_openlms
+availability_courseprogress,Restriction by course progress,568,4.1,loads,,b7de1d2 2020-08-09,https://github.com/willianmano/moodle-availability_courseprogress
+format_etask,eTask topics format,563,4.5,loads,,33ecf54 2024-10-09,https://gitlab.com/drlikm/format_etask
+fileconverter_librelambda,LibreLambda document converter,562,4.5,loads,,8cad504 2026-07-20,https://github.com/catalyst/moodle-fileconverter_librelambda
+tool_resendnewaccountemail,Bulk resend new account email,560,5.1,loads,,6dfdf75 2024-04-12,https://gitlab.com/adapta/moodle-tool_resendnewaccountemail
+datafield_poodll,Poodll Database Field,551,5.2,needs another plugin,,5bbd03b 2022-12-02,https://github.com/justinhunt/moodle-mod_data_field_poodll
+theme_boost_campus,Boost Campus,551,3.11,"loads, old calls",May call user_preference_allow_ajax_update() in layout/columns2.php:33,d850902 2024-01-06,https://github.com/moodle-an-hochschulen/moodle-theme_boost_campus
+tiny_sketch,Sketch,533,5.2,loads,,99d68f5 2026-05-12,https://github.com/Syxton/moodle-tiny_sketch
+mod_tincanlaunch,xAPI Launch Link,529,4.1,loads,,b12a807 2026-12-07,https://github.com/davidpesce/moodle-mod_tincanlaunch
+report_myfeedback,My Feedback,527,4.5,needs another plugin,,f9900f0 2026-11-27,https://github.com/uclmoodle/moodle-report_myfeedback
+gradereport_gradedist,Grade distribution,524,5.2,loads,,28c3621 2026-05-13,https://github.com/academic-moodle-cooperation/moodle-gradereport_gradedist
+plagiarism_urkund,[DEPRECATED] Ouriginal plagiarism plugin,523,4.1,"loads, old calls","May call hsuforum_get_user_posts() in lib.php:2076, get_all_user_name_fields() in urkund_debug.php:172",84d8535 2023-10-13,https://github.com/jprietolopez/moodle-plagiarism_urkund
+format_topicsactivitycards,Topics activity cards format,521,5.0,not checked,no version.php in the repository,,https://github.com/andrewhancox/format_topicsactivitycards
+report_coursemanager,Course Manager,513,5.1,loads,,332f7e6 2026-06-16,https://github.com/oliviervalentin/moodle-report_coursemanager
+block_coursesearch,Basic course search,513,4.5,loads,,42987a9 2025-02-03,https://github.com/sharpchi/moodle-block_coursesearch
+availability_enroldate,Restriction by Enrolment date,512,4.1,loads,,354fd13 2021-03-13,https://github.com/soorajsingh/moodle-availability_enroldate
+enrol_programs,Programs,511,4.5,needs another plugin,,d8440ae 2026-07-17,https://github.com/open-lms-open-source/moodle-enrol_programs
+local_glossary_wordimport,Microsoft Word file Import/Export (Glossary),496,5.0,loads,,c032848 2025-04-23,https://github.com/ecampbell/moodle-local_glossary_wordimport
+mod_peerwork,Peer Work,494,4.5,loads,,53d1f83 2026-06-04,https://github.com/amandadoughty/moodle-mod_peerwork
+qtype_multinumerical,Multinumerical,493,4.5,loads,,aad55da 2026-01-29,https://github.com/ndunand/moodle-qtype_multinumerical
+filter_censor,Word censorship,485,4.0,loads,,4910e4c 2021-05-12,https://github.com/moodlehq/moodle-filter_censor
+qformat_giftmedia,Gift with medias format,482,4.0,loads,,969d4d8 2022-07-17,https://github.com/jmvedrine/moodle-qformat_giftmedia
+block_studentstracker,Students Tracker,480,5.2,loads,,b7c721f 2026-07-06,https://github.com/Hipjea/moodle-block_studentstracker
+report_modulecompletion,Module completion tracker,480,5.0,loads,,5541664 2025-06-11,https://github.com/institut-agro-ead/moodle_report_modulecompletion
+local_login,Login splash page,478,4.5,loads,,d7e8c59 2026-12-08,https://github.com/catalyst/moodle-local_login
+filter_translations,Content translations,477,5.0,loads,,9c0203b 2025-07-08,https://github.com/andrewhancox/moodle-filter_translations
+local_metagroups,Meta-course group synchronization,474,5.1,loads,,b1ace93 2025-10-16,https://github.com/paulholden/moodle-local_metagroups
+filter_tabs,Tabs,474,5.2,loads,,97021ff 2026-06-02,https://github.com/josePFs/moodle-filter_tabs
+quiz_export,QuizExport,474,5.2,loads,,526f7db 2026-09-10,https://github.com/cbluesprl/moodle-quiz_export
+atto_corrections,Corrections,471,3.11,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/ndunand/moodle-atto_corrections
+block_featuredcourses,Featured Courses,466,5.1,loads,,35be865 2025-12-10,https://gitlab.com/adapta/moodle-block_featuredcourses
+local_catdup,Category Duplicate,457,3.11,loads,,a25f17d 2021-06-29,https://github.com/yedidiaklein/moodle-local_catdup
+block_workflow,Workflow block,456,5.2,loads,,df3ce0c 2026-07-15,https://github.com/moodleou/moodle-block_workflow
+atto_mathslate,Mathslate for  Atto,453,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/dthies/moodle-atto_mathslate
+report_securityaudit,NIS2 and GDPR Security Audit Report,452,5.0,loads,,6e29c6b 2025-08-11,https://github.com/lmswithai/moodle-report_securityaudit
+mod_jazzquiz,JazzQuiz,449,4.4,loads,,fc445dd 2025-11-01,https://github.com/KQMATH/moodle-mod_jazzquiz
+filter_jsxgraph,JSXGraph,446,5.2,loads,,1a74017 2026-09-08,https://github.com/jsxgraph/moodle-filter_jsxgraph
+atto_reciteditor,HTML Bootstrap Editor (deprecated version),432,4.1,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/SN-RECIT-formation-a-distance/moodle-atto_reciteditor
+atto_recittakepicture,Take Picture RÉCIT,425,4.1,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/SN-RECIT-formation-a-distance/moodle-atto-recittakepicture
+local_aiquestions,AI Text to questions generator,421,4.2,loads,,bde2524 2025-05-04,https://github.com/yedidiaklein/moodle-local_aiquestions
+atto_snippet,Poodll Snippet,419,5.1,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/justinhunt/moodle-atto_snippet
+local_aigrade,AI Grade,413,5.1,loads,,26d8473 2026-09-10,https://github.com/bapool/moodle_local-aigrade
+mod_debate,Debate,410,4.1,loads,,235354c 2023-01-31,https://github.com/safatshahin-dev/moodle-mod_debate
+availability_badge,Restriction by badge,407,5.1,loads,,212be8e 2026-09-10,https://github.com/bapool/moodle-availability_badge
+tool_deletemessage,Delete Messages,405,5.1,loads,,ac77da7 2025-12-08,https://github.com/EsdrasCaleb/tool_deletemessage
+tool_mfa,Multi-factor authentication,397,4.2,not checked,already in Moodle core,,https://github.com/catalyst/moodle-tool_mfa
+availability_mobileapp,Moodle Mobile app section and activity availability restrictions,396,4.5,loads,,4abf2df 2024-12-16,https://github.com/jleyva/moodle-availability_mobileapp
+mod_helixmedia,MEDIAL Video Streaming Activity,396,5.2,fails to install,The FEATURE_GROUPMEMBERSONLY feature has been deprecated and is no longer supported. It should no longer be declared in the plugin.,10d7915 2026-05-20,https://github.com/streamingltd/MEDIAL-Moodle-Activity
+qformat_printout,Print out for review,395,5.0,loads,,63e5898 2025-07-15,https://github.com/webers-technikum-wien/moodle-qformat_printout
+mod_checkmark,Checkmark,390,5.2,loads,,134e5ce 2026-10-05,https://github.com/academic-moodle-cooperation/moodle-mod_checkmark
+mod_openmeetings,OpenMeetings,388,5.2,fails to install,Missing $plugin-&gt;version number in version.php.,148d361 2026-04-06,https://github.com/openmeetings/openmeetings-moodle-plugin
+mod_ouwiki,OU wiki,384,4.4,"loads, old calls",May call rtf_from_html() in entirewiki.php:189,0a853d4 2026-11-16,https://github.com/moodleou/moodle-mod_ouwiki
+local_metadata,Metadata,384,4.0,loads,,3c89c58 2022-04-21,https://github.com/PoetOS/moodle-local_metadata
+tool_registrationrules,Registration Rules,381,5.0,loads,,fc1e358 2025-05-07,https://github.com/daledavies/moodle-tool_registrationrules
+auth_loginlogoutredir,Login/Logout user redirection,381,4.4,loads,,02bec22 2024-09-17,https://github.com/hrimhari/moodle-auth_loginlogoutredir
+antivirus_mimeblocker,Mime Blocker antivirus,378,4.1,loads,,c1b2b21 2023-02-20,https://github.com/eummena/moodle-antivirus_mimeblocker
+quizaccess_failgrade,Fail Grade,377,5.2,loads,,8905635 2026-07-29,https://github.com/rigao-alexandre/moodle-quizaccess_failgrade
+availability_quizquestion,Restriction by single quiz question,376,3.11,loads,,6c0244c 2023-06-21,https://github.com/timhunt/moodle-availability_quizquestion
+webservice_xmlrpc,XML-RPC protocol,373,4.4,fails to install,== Environment == !! php_extension xmlrpc !! [Webservice protocol / XML-RPC protocol] must be installed and enabled -,12e8661 2024-04-22,https://github.com/moodlehq/moodle-webservice_xmlrpc
+tiny_stash,Tiny stash,369,5.2,needs another plugin,,6dccfe3 2026-06-08,https://github.com/abgreeve/tiny_stash
+report_modstats,Module Usage Statistics,357,4.1,loads,,ab8bd02 2020-07-09,https://github.com/dired-ufla/moodle-report_modstats
+qtype_varnumunit,Variable numeric set with units,357,5.0,loads,,8482008 2025-07-09,https://github.com/moodleou/moodle-qtype_varnumunit
+mod_groupmembers,Group Members,354,5.2,loads,,2edb253 2026-07-29,https://github.com/learnweb/moodle-mod_groupmembers
+block_myprograms,My programs block,353,4.5,needs another plugin,,e76d736 2026-02-20,https://github.com/open-lms-open-source/moodle-block_myprograms
+report_componentgrades,Export Component Grades,353,3.11,loads,,019185f 2024-02-20,https://github.com/pauln/moodle-report_componentgrades
+fileconverter_flasksoffice,Flask soffice,352,5.1,loads,,e220699 2026-01-24,https://github.com/miotto/moodle-fileconverter_flasksoffice
+tool_userrestore,User Restore,351,5.1,loads,,548e1be 2025-12-09,https://github.com/sebsoftnl/moodle-tool_userrestore
+message_jabber,Jabber,350,4.0,loads,,c64e43b 2022-03-23,https://github.com/moodlehq/moodle-message-jabber
+availability_time,Restriction by time,349,5.2,loads,,c2112b5 2026-10-07,https://github.com/sh-csg/moodle-availability_time
+assignsubmission_snap,Snap! submissions,347,5.1,loads,,cc89c61 2023-03-22,https://github.com/jguille2/moodle-assignsubmission_snap
+format_ludilearn,Ludilearn,346,5.1,loads,,4628dc3 2026-12-15,https://github.com/DigiDago/moodle-format_ludilearn
+local_wordimport,Microsoft Word File Import/Export (Set),343,5.0,loads,,8e8eea9 2025-04-25,https://github.com/ecampbell/moodle-local_wordimport
+atto_htmlbootstrapeditor,HTML Bootstrap Editor (Atto Button),342,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/SN-RECIT-formation-a-distance/moodle-atto_htmlbootstrapeditor
+tool_opencast,Opencast API,341,5.2,"loads, old calls",May call get_all_user_name_fields() in classes/local/upload_helper.php:116,625b48a 2026-12-15,https://github.com/Opencast-Moodle/moodle-tool_opencast
+portfolio_blogexport,Blog Export Portfolio,339,4.1,"loads, old calls",May call add_to_log() in lib.php:210,302dbe2 2019-05-31,https://github.com/justinhunt/moodle-portfolio_blogexport
+tinymce_mathslate,Mathslate for TinyMCE,337,4.1,not checked,"no plugin type ""tinymce"" on this Moodle",,https://github.com/dthies/moodle-editor_tinymce-mathslate
+lifecyclestep_adminapprove,Admin Approve Step,337,4.2,not checked,"no plugin type ""lifecyclestep"" on this Moodle",,https://github.com/learnweb/moodle-lifecyclestep_adminapprove
+local_notificationsagent,Notifications Agent,336,5.0,loads,,6bccb7b 2026-12-10,https://github.com/UNIMOODLE/moodle-local_notificationsagent
+block_quickcourselist,Quick Course List,335,4.5,loads,,a9da62e 2025-06-20,https://github.com/Lesterhuis-Training-en-Consultancy/moodle-block_quickcourselist
+tiny_htmlbootstrapeditor,HTML Bootstrap Editor TinyMCE,334,5.1,"loads, old calls","May call tool_htmlbootstrapeditor_init_settings() in classes/plugininfo.php:127, tool_htmlbootstrapeditor_inject_js() in classes/plugininfo.php:128, tool_htmlbootstrapeditor_strings_for_js() in classes/plugininfo.php:129",e1db652ad 2026-12-15,https://github.com/cssbe-distance-learning/moodle-tiny_htmlbootstrapeditor
+mod_collaborate,Collaborate,331,5.1,loads,,b0149d7 2026-12-10,https://github.com/open-lms-open-source/moodle-mod_collaborate
+mod_onlyoffice,ONLYOFFICE document,330,5.2,loads,,3f95b10 2026-06-23,https://github.com/logicexpertise/moodle-mod_onlyoffice
+quiz_markspersection,Marks per section (Only for 4.3 and below),328,4.3,loads,,0e8ca71 2024-09-13,https://github.com/StudiUM/moodle-quiz_markspersection
+qtype_crossword,Crossword question type,328,5.2,"loads, old calls",May call moodle_exception() in db/upgrade.php:164,5d8f081 2026-07-17,https://github.com/moodleou/moodle-qtype_crossword
+quizaccess_hidecorrect,Hide Correctly Answered Questions on Re-Attempt,324,5.0,"loads, old calls",May call quiz_save_best_grade() in rule.php:600,5240e03 2025-05-30,https://github.com/lmsace/moodle-quizaccess_hidecorrect
+media_ottflix,OttFlix Filter Player,321,5.2,needs another plugin,,2e24ba7 2026-09-25,https://github.com/OttFlix/moodle-media_ottflix
+local_custompage,Custom pages,320,5.1,loads,,1832e54 2026-06-21,https://github.com/bitasciidev/moodle-local_custompage
+mod_aulaplaneta,AulaPlaneta,320,3.11,not checked,clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled,,https://github.com/psoplaneta/moodle-mod_aulaplaneta
+customfield_file,File,320,4.3,loads,,db38dcc 2026-04-21,https://github.com/andrewhancox/moodle-customfield_file
+block_aulaplanetarepo,aulaPlaneta Repository,319,3.11,not checked,clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled,,https://github.com/psoplaneta/moodle-block_aulaplanetarepo
+mod_apply,Application Form,318,4.5,"loads, old calls","May call apply_delete_all_submit() in lib.php:211, jbxl_print_error() in view.php:64, jbxl_add_to_log() in view.php:102",0fea211 2026-09-02,https://github.com/moodle-fumihax/mod_apply
+block_aulaplaneta_contentbank,aulaPlaneta content bank,318,3.11,not checked,clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled,,https://github.com/psoplaneta/moodle-block_aulaplaneta_contentbank
+repository_boxnet,Box repository,316,4.0,loads,,c438045 2022-03-24,https://github.com/moodlehq/moodle-repository_boxnet
+repository_txttoimg,AI Text to Image,316,5.2,loads,,1f6afbc 2023-11-15,https://github.com/yedidiaklein/moodle-repository_txttoimg
+local_notifyemailsignup,Notify site administrators about new Email Signups,313,4.5,loads,,c426aa4 2023-11-28,https://github.com/iarenaza/moodle-local-notifyemailsignup
+assignfeedback_solutionsheet,Solution sheet,313,4.0,loads,,d64352f 2022-07-15,https://github.com/bostelm/moodle-assignfeedback_solutionsheet
+block_evalcomix,EvalCOMIX-FLOASS,312,5.1,loads,,a043f69 2026-09-15,https://github.com/evalfor/moodle-block_evalcomix
+qtype_pmatchjme,Pattern match with molecular editor,312,5.0,loads,,e300f6a 2025-08-22,https://github.com/moodleou/moodle-qtype_pmatchjme
+quiz_gradingstudents,Manual grading by student,312,4.0,loads,,c8033bf 2026-12-24,https://github.com/moodleou/moodle-quiz_gradingstudents
+mod_aulaplanetastudynot,AulaPlaneta - Learning Notebook,310,3.11,not checked,clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled,,https://github.com/psoplaneta/moodle-mod_aulaplanetastudynot
+mod_exagames,Exabis Games,309,4.0,"loads, old calls","May call record_exists() in lib.php:223, print_error() in lib.php:299, add_field() in db/upgrade.php:31",98c7d52 2024-10-29,https://github.com/gtn/exagames
+report_lmsace_reports,LMSACE reports,307,5.1,"installs, a file fails",Fatal: Class report_lmsace_reports\local\table\siteresourceofmorecourse_table contains 1 abstract method and must therefore be declared abstract or implement the remaining methods (core_table\dynamic::has_capability) at ,a971bcd 2026-05-27,https://github.com/lmsace/moodle-lmsace_reports
+repository_ottflix,OttFlix Repository,302,5.2,needs another plugin,,7f8ffc1 2026-09-25,https://github.com/OttFlix/moodle-repository_ottflix
+block_grade_overview,Grade overview,301,4.1,"loads, old calls",May call download_as_dataformat() in download.php:192,10ff9ca 2023-02-03,https://github.com/JotaDF/moodle-block_grade_overview
+local_assignsubmission_download,Assign Submission Download,294,5.2,loads,,b76aa24 2026-07-23,https://github.com/academic-moodle-cooperation/moodle-local_assignsubmission_download
+assignsubmission_turtlestitch,TurtleStitch submissions,293,4.0,not checked,no version.php in the repository,,https://github.com/jguille2/SnapInMoodle
+local_mr,Open LMS Framework,292,5.1,loads,,5db4f10 2026-12-14,https://github.com/open-lms-open-source/moodle-local_mr
+block_opencast,Opencast Videos,291,5.2,loads,,b807801 2026-09-30,https://github.com/Opencast-Moodle/moodle-block_opencast
+local_cnw_smartcohort,Smart Cohort,289,4.2,loads,,a6556c8 2023-08-19,https://github.com/cnw-co/moodle-local_cnw_smartcohort
+local_ganalytics,Google Analytics,288,3.11,loads,,fd0eadd 2022-01-11,https://github.com/appalachianstate/moodle-local_ganalytics
+mod_cardbox,Card Box,288,5.1,loads,,2a7dee6 2026-10-01,https://github.com/rwthmoodle/moodle-mod_cardbox
+customfield_semester,Semesterfield,287,5.2,loads,,94b7824 2026-07-30,https://github.com/learnweb/moodle-customfield_semester
+block_quick_user,Quick User Search,284,4.3,loads,,d7d0972 2025-05-02,https://github.com/cwarwicker/moodle-block_quick_user
+portfolio_boxnet,Box portfolio,284,4.0,loads,,765787b 2022-03-24,https://github.com/moodlehq/moodle-portfolio_boxnet
+auth_antihammer,Anti-hammering / Login blocker,283,5.1,"loads, old calls",May call generate_email_supportuser() in classes/messaging.php:57,4ebad29 2022-09-29,https://github.com/sebsoftnl/moodle-auth_antihammer
+qbehaviour_deferredfeedbackexplain,Deferred feedback with explanation,280,4.0,loads,,c53b01b 2022-03-20,https://github.com/timhunt/moodle-qbehaviour_deferredfeedbackexplain
+block_groups,Groups and Groupings,274,5.2,loads,,c90ab17 2026-07-15,https://github.com/learnweb/moodle-block_groups
+block_quickfindlist,Quickfind List,274,5.0,loads,,2b56e4e 2025-04-11,https://github.com/marxjohnson/moodle-block_quickfindlist
+local_deleteoldquizattempts,Old quiz and question attempts deletion,273,5.0,loads,,c62bdef 2025-02-16,https://github.com/vadimonus/moodle-local_deleteoldquizattempts
+gradingform_rubric_ranges,Ranged rubric,273,4.5,loads,,70dfdcc 2026-11-26,https://github.com/catalyst/moodle-gradingform_rubric_ranges
+availability_dedicationtime,Restriction by dedication time,273,5.1,needs another plugin,,cec2785 2025-11-27,https://github.com/santoshndev/moodle-availability_dedicationtime
+tool_updatepluginscli,Update Plugins CLI,270,5.1,loads,,645910b 2025-12-30,https://github.com/ponlawat-w/moodle-tool_updatepluginscli
+local_moofactory_notification,moofactory Notifications,269,5.1,fails to install,Exception - Failed opening required '[dirroot]/course/format/moofactory/lib.php' (include_path='[dirroot]/lib/pear:.:/usr/share/php'),8e3ab9d 2025-06-17,https://github.com/LMSFACTORY/local_moofactory_notification
+local_page,Custom Page by RoseaThemes,266,5.2,loads,,3ef7faf 2026-12-04,https://github.com/mczaja/moodle-local_page
+local_easycustmenu,Easy Custom Menu,266,5.2,loads,,57e19c9 2026-06-30,https://github.com/santoshtmp/moodle-local_easycustmenu
+tool_speedtest,Speed Test,265,5.2,loads,,ace54a9 2026-12-11,https://github.com/catalyst/moodle-tool_speedtest
+quizaccess_ipaddresslist,IP address list quiz access rule,265,5.0,loads,,8264c96 2024-02-25,https://github.com/vadimonus/moodle-quizaccess_ipaddresslist
+report_upgradelog,Upgrade log,265,5.1,loads,,b58c2b9 2026-10-13,https://github.com/paulholden/moodle-report_upgradelog
+block_powerbi,Power BI,264,5.1,loads,,4d816e2 2025-11-25,https://gitlab.com/adapta/moodle-block_powerbi
+atto_panoptobutton,Panopto button - Atto,264,4.4,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/Panopto/Panopto-Button-for-Atto
+local_preventcopy,Prevent Copy,263,5.2,loads,,7fb7a09 2026-05-28,https://github.com/vinit-prajapati/preventcopy
+block_vitrina,Showcase,263,5.1,loads,,1edd857 2026-12-22,https://github.com/bambuco/moodle-block_vitrina
+report_editgroups,Groups,261,5.0,loads,,261ce5b 2025-07-23,https://github.com/moodleou/moodle-report_editgroups
+local_listcoursefiles,List course files,260,4.5,loads,,17e5c03 2026-03-09,https://github.com/innocampus/moodle-local_listcoursefiles
+qbehaviour_deferred_for_aitext,Deferred feedback for AI grading,259,5.2,loads,,2a9b43e 2026-10-28,https://github.com/marcusgreen/moodle-qbehaviour_deferred_for_aitext
+mod_scormremote,SCORM Remote,259,4.4,loads,,530e643 2026-11-26,https://github.com/catalyst/moodle-mod_scormremote
+qtype_answersselect,Random select answers,257,5.0,loads,,00d59eb 2025-04-19,https://github.com/rezeau/moodle-qtype_answersselect
+mod_aulaplanetateacher,AulaPlaneta - Didactic Sequence,257,3.11,not checked,clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled,,https://github.com/psoplaneta/moodle-mod_aulaplanetateacher
+mod_congrea,Congrea,256,3.11,fails to install,The FEATURE_GROUPMEMBERSONLY feature has been deprecated and is no longer supported. It should no longer be declared in the plugin.,c18276e 2021-10-07,https://github.com/vidyamantra/moodle-mod_congrea
+qbehaviour_immediate_for_aitext,immediate feedback for AI grading,256,5.2,loads,,c18e46d 2026-09-20,https://github.com/marcusgreen/moodle-qbehaviour_immediate_for_aitext
+availability_maxviews,Max Views,253,5.1,loads,,ede9151 2026-04-30,https://github.com/danielneis/moodle-availability_maxviews
+report_offlinequizcron,Offlinequiz Cronjob,252,5.2,loads,,7fc1cc9 2026-07-31,https://github.com/academic-moodle-cooperation/moodle-report_offlinequizcron
+tool_syncgroups,Synchronize groups,251,5.1,"loads, old calls",May call print_error() in lib.php:72,aeaf1bd 2026-10-14,https://github.com/danielneis/moodle-tool_syncgroups
+filter_ace_inline,Ace inline CodeRunner extension,247,4.5,needs another plugin,,c607167 2026-12-10,https://github.com/trampgeek/moodle-filter_ace_inline
+format_timeline,Format Timeline,246,4.3,fails to install,"Exception - Undefined constant ""MESSAGE_DEFAULT_LOGGEDIN""",ae78fed 2023-10-29,https://github.com/willianmano/moodle-format_timeline
+mod_gcanvas,HTML5 canvas sketch game,245,5.0,loads,,c5c4888 2026-08-14,https://github.com/Lesterhuis-Training-en-Consultancy/moodle-mod_gcanvas
+lifecycletrigger_customfieldsemester,Customfield semester trigger,243,5.1,not checked,"no plugin type ""lifecycletrigger"" on this Moodle",,https://github.com/moodle-an-hochschulen/moodle-lifecycletrigger_customfieldsemester
+media_jwplayer,JW Player,242,5.2,loads,,c0444f1 2026-08-27,https://github.com/kabalin/moodle-media_jwplayer
+local_wsmanagesections,Webservice manage sections,241,4.2,loads,,f60927f 2023-08-20,https://github.com/corvus-albus/moodle-local_wsmanagesections
+block_my_grades,My Grades block,239,5.2,loads,,0b82f1b 2026-07-20,https://github.com/learningtechnologyservices/moodle-block_my_grades
+tool_lockstats,Cron lock statistics,239,3.11,loads,,8fbeb5c 2025-04-16,https://github.com/catalyst/moodle-tool_lockstats
+availability_enrolmentmethod,Restriction by enrolment method,238,5.0,loads,,0ea4a9d 2024-10-14,https://github.com/jcorel/moodle-availability_enrolmentmethod
+assignsubmission_helixassign,MEDIAL Video Assignment Submission Plugin,235,5.2,fails to install,The FEATURE_GROUPMEMBERSONLY feature has been deprecated and is no longer supported. It should no longer be declared in the plugin.,4ac7ff0 2026-05-20,https://github.com/streamingltd/MEDIAL-Moodle-Submission
+theme_boosted,Boosted,235,4.3,"loads, old calls",May call user_preference_allow_ajax_update() in layout/frontpage.php:35,69ed4a1 2023-07-16,https://github.com/koditik/moodle-theme_boosted
+block_uicustomcss,UI Custom CSS,234,4.1,loads,,fe1bce7 2014-12-17,https://github.com/UIUCATLAS/moodle-block_uicustomcss
+block_openai_questions,OpenAI Question Generator,233,4.3,loads,,541ed95 2023-12-15,https://github.com/Limekiller/moodle-block_openai_questions
+tiny_styles,TinyMCE Styles,231,5.2,loads,,54afa7b 2026-12-04,https://github.com/academic-moodle-cooperation/moodle-tiny_styles
+local_ai_connector,AI Connector,231,4.5,loads,,a7dafbf 2025-02-04,https://github.com/enovation/moodle-local_ai_connector
+mod_ispring,iSpring Module,231,5.2,loads,,2437cb1 2026-04-07,https://github.com/ispringsolutions/moodle-mod_ispring
+report_questionnairestats,Questionnaire statistics,230,4.1,needs another plugin,,f32d112 2019-04-25,https://github.com/dired-ufla/questionnairestats
+qtype_shortmath,ShortMath,230,3.11,fails to install,"Coding error detected, it must be fixed by a programmer: out_as_local_url called on a non-local URL",b2397a3 2021-08-04,https://github.com/KQMATH/moodle-qtype_shortmath
+block_lpprogress,Learning Plans Progress,228,5.1,loads,,f02858e 2025-12-10,https://gitlab.com/adapta/moodle-block_lpprogress
+block_bulkactivity,Bulk Activity Creation,227,5.2,loads,,d786617 2026-10-31,https://github.com/doiphode/moodle-block_bulkactivity
+block_featured_courses,Featured Courses,226,4.1,loads,,978e4ee 2023-01-04,https://github.com/call-learning/moodle-block_featured_courses
+local_purgequestioncategory,Purge question categories (Legacy),223,5.0,fails to install,"Plugin ""qbank_purgecategory"" is installed in incorrect location ""$CFG-&gt;dirroot/local/purgequestioncategory"", expected location is ""$CFG-&gt;dirroot/question/bank/purgecategory""",af71729 2025-03-02,https://github.com/vadimonus/moodle-qbank_purgecategory
+local_coursetocal,Courses to Calendar,221,5.0,loads,,a30b3b3 2025-08-28,https://github.com/andresmrg/local_coursetocal
+local_chunkupload,Chunkupload,219,5.2,loads,,3d63e66 2026-10-02,https://github.com/learnweb/moodle-local_chunkupload
+block_custom_course_menu,Custom Course Menu,218,5.2,loads,,87c7d7b 2026-05-20,https://github.com/UniversityofPortland/moodle-block_custom_course_menu
+local_moodlecheck,Moodle PHPdoc check,218,4.4,"loads, old calls",May call get_tags() in file.php:1133,77eea9d 2024-05-18,https://github.com/moodlehq/moodle-local_moodlecheck
+qtype_tcs,Concordance of reasoning,215,5.1,loads,,e85e943 2026-09-11,https://github.com/StudiUM/moodle-qtype_tcs
+mod_opencast,Opencast Video Provider,215,5.2,loads,,71f4f60 2026-10-01,https://github.com/Opencast-Moodle/moodle-mod_opencast
+qbank_questiongen,AI questions generator,213,5.2,needs another plugin,,5a434bd 2026-10-26,https://github.com/bycs-lp/moodle-qbank_questiongen
+repository_pixabay,Pixabay Media,211,4.1,"loads, old calls",May call print_error() in lib.php:86,1e00bfd 2021-01-27,https://github.com/yedidiaklein/moodle-repository_pixabay
+filter_recitactivity,RECIT Autolink,208,5.1,loads,,e1db652ad 2026-12-15,https://github.com/cssbe-distance-learning/moodle-filter_recitautolink
+mod_externalcontent,External content,208,4.1,loads,,4a86d4f 2023-07-24,https://github.com/lushonline/moodle-mod_externalcontent
+mod_linkedincert,LinkedIn certificates Activity,207,3.11,"loads, old calls","May call get_extra_user_fields() in classes/certificate.php:269, get_user_field_name() in classes/report_table.php:87, get_all_user_name_fields() in verify_certificate.php:99",24e2a4a 2021-03-24,https://github.com/cbluesprl/moodle-mod_linkedincert
+mod_forumng,ForumNG,204,4.4,"loads, old calls","May call oualerts_generate_alert_form_url() in mod_forumng_utils.php:712, oualerts_enabled() in mod_forumng.php:5374",89aa016 2026-11-30,https://github.com/moodleou/moodle-mod_forumng
+datafield_jsignature,JSignature,204,4.5,loads,,b1711e2 2026-09-27,https://github.com/abautu/moodle-datafield_jsignature
+plagiarism_originality,Originality - Plagiarism Detection,201,5.0,"installs, a file fails",Fatal: Class plagiarism_originality\privacy\provider contains 3 abstract methods and must therefore be declared abstract or implement the remaining methods (core_privacy\local\request\core_user_data_provider::export_user,6920a3c 2026-11-04,https://github.com/mattan-d/moodle-plagiarism_originality
+mod_collabwordcloud,WordCloud,199,4.5,not checked,clone failed: fatal: could not read Username for 'https://gitlab.com': terminal prompts disabled,,https://gitlab.com/dne-elearning/moodle-magistere
+report_sphorphanedfiles,Report Orphaned files,197,5.0,loads,,82ac019 2025-08-13,https://github.com/schulportalhessen/moodle-report_sphorphanedfiles
+enrol_signup,Signup,193,5.2,loads,,091c95e 2026-08-30,https://github.com/aduranterres/enrol_signup
+block_onlinesurvey,Evaluations (evasys),193,4.5,loads,,3228e03 2026-12-10,https://github.com/evasys-community/moodle-block_onlinesurvey
+tiny_molstructure,Chemical substance,191,5.1,loads,,cae9072 2026-01-08,https://github.com/Laboratoire-de-Chemoinformatique/moodle-tiny_molstructure
+report_completionall,Course and Activity Completion Reports (all users),191,5.2,"installs, a file fails",Fatal: Declaration of report_completionall\completion_info::get_criteria($criteriatype = null) must be compatible with completion_info::get_criteria(?int $criteriatype = null): array at report/completionall/classes/compl,60d9d7f 2026-12-23,https://github.com/fmido88/moodle-report_completionall
+local_checkmarkreport,Checkmark report,190,5.2,"loads, old calls",May call checkmark_get_attendance_symbol() in classes/overview.php:740,975335b 2026-07-31,https://github.com/academic-moodle-cooperation/moodle-local_checkmarkreport
+block_glossary_export_to_quiz,Export Glossary to Quiz,190,5.0,loads,,945fcf9 2025-05-18,https://github.com/rezeau/moodle-block_glossary_export_to_quiz
+assignsubmission_maharaws,Mahara submissions,190,5.1,loads,,fa4e46b 2026-09-08,https://github.com/catalyst/assignsubmission-maharaws
+mod_taskchain,TaskChain,187,5.0,"loads, old calls","May call get_context_instance() in locallib.php:2907, textlib_get_instance() in locallib.php:2944, coursemodule_visible_for_user() in locallib/get.php:151",7603516 2026-11-15,https://github.com/gbateson/moodle-mod_taskchain
+report_failedemails,Failed emails,186,4.1,loads,,b12511b 2023-04-03,https://github.com/kmp8072/report_failedemails
+mod_description,Course description label,186,4.4,fails to install,The FEATURE_GROUPMEMBERSONLY feature has been deprecated and is no longer supported. It should no longer be declared in the plugin.,a883b92 2024-08-28,https://github.com/emeneo/moodle-mod_description
+local_wsgetroles,Webservice get roles,186,4.2,loads,,8a8824a 2023-08-20,https://github.com/corvus-albus/moodle-local_wsgetroles
+quiz_liveviewgrid,Live Report,184,4.2,"installs, a file fails",PHP Parse error: Unclosed '[' does not match ')' in qidhash.php on line 36 Parse error: Unclosed '[' does not match ')' in qidhash.php on line 36 Errors parsing qidhash.php xargs: php: exited with status 255; aborting,1938191 2026-03-19,https://github.com/wjunkin/moodle-quiz_liveviewgrid
+profilefield_masked,Masked field,183,4.1,loads,,b74bd0e 2020-08-09,https://github.com/willianmano/moodle-profilefield_masked
+tiny_orphanedfiles,Tiny orphaned files,182,5.0,loads,,ff6449e 2025-08-29,https://github.com/schulportalhessen/moodle-tiny_orphanedfiles
+local_culcourse_visibility,CUL Course Visibility Update,182,4.0,loads,,a8a080a 2022-06-25,https://github.com/amandadoughty/moodle-local_culcourse_visibility
+block_site_stats,Site Statistics,180,5.1,loads,,5617f3e 2025-10-25,https://github.com/santoshndev/moodle-block_site_stats
+block_counter,Visitor Counter,179,4.5,loads,,83b0e14 2025-04-09,https://github.com/davidherney/moodle-block_counter
+block_coursefeedback,Course feedback,178,4.4,loads,,ac9b7e0 2026-11-11,https://github.com/moodle-course-evaluations/moodle-block_coursefeedback
+mod_pdfjsfolder,PDF.js Folder,176,5.1,fails to install,The FEATURE_GROUPMEMBERSONLY feature has been deprecated and is no longer supported. It should no longer be declared in the plugin.,c1b424f 2026-01-21,https://github.com/a-camacho/moodle-mod_pdfjsfolder
+tool_attestoodle,Attestoodle,175,4.3,"loads, old calls","May call lnk_load() in classes/utils/plugins_accessor.php:55, btn_save() in classes/utils/plugins_accessor.php:77, task_link() in classes/utils/plugins_accessor.php:111",9f55aa6 2025-02-05,https://github.com/grp-attestoodle/attestoodle
+quizaccess_quiztimer,Quiztimer (access rule),175,5.0,loads,,be393c8 2026-10-20,https://github.com/UNIMOODLE/moodle-quizaccess_quiztimer
+editor_ousupsub,Superscript/subscript editor,175,5.0,loads,,c3ae2e0 2025-06-19,https://github.com/moodleou/moodle-editor_ousupsub
+tiny_corrections,Tiny corrections,174,4.5,loads,,144018f 2025-01-31,https://github.com/ndunand/moodle-tiny_corrections
+repository_opencast,Opencast Videos Repository,173,5.2,loads,,889bab3 2026-10-07,https://github.com/Opencast-Moodle/moodle-repository_opencast
+local_ws_enrolcohort,Webservice functions for cohort enrolment,170,4.0,loads,,9b7b410 2022-04-14,https://github.com/learningworks/moodle-local_ws_enrolcohort
+atto_cloudpoodll,Cloud Poodll for Atto - audio and video recording,169,5.1,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/justinhunt/moodle-atto_cloudpoodll
+atto_helixatto,MEDIAL Atto Editor,167,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/streamingltd/MEDIAL-Moodle-ATTO
+customfield_duration,Duration,166,4.0,loads,,42be6ea 2022-06-28,https://github.com/andrewhancox/moodle-customfield_duration
+tool_gdpr_plus,GDPR Policies plus,164,3.11,loads,,c9c18ce 2024-12-07,https://github.com/call-learning/moodle-tool_gdpr_plus
+mod_reader,Reader,164,4.5,"loads, old calls","May call textlib_get_instance() in lib.php:2004, get_context_instance() in lib.php:2035, session_is_loggedinas() in view.php:327",7d68385 2025-06-29,https://github.com/gbateson/moodle-mod_reader
+filter_cincopa,"Cincopa Video, Audio and Images Filter",164,4.0,loads,,5ba3e91 2021-09-13,https://github.com/moodlecincopa/moodle-filter_cincopa
+theme_simplest,Simplest,164,4.4,needs another plugin,,faa0017 2024-04-16,https://github.com/lmswithai/moodle-theme_simplest
+availability_weekday,Restriction by weekday,160,5.2,loads,,18872f1 2026-10-07,https://github.com/sh-csg/moodle-availability_weekday
+enrol_credit,Credit enrolment,160,5.0,loads,,a5682c6 2026-12-17,https://github.com/bdecentgmbh/moodle-enrol_credit
+search_postgresfulltext,Postgres Full Text Search,158,5.0,loads,,7539971 2026-12-21,https://github.com/catalyst/moodle-search_postgresfulltext
+profilefield_autocomplete,Autocomplete input,157,3.11,loads,,fa1a9fc 2025-02-05,https://github.com/codedgafp/moodle-profilefield_autocomplete
+gradereport_markingguide,Marking Guide report,156,5.2,loads,,2237997 2026-09-25,https://github.com/brickfield/moodle-gradereport_markingguide
+repository_personalyoutube,Personal YouTube,153,5.0,loads,,589e992 2026-07-06,https://github.com/bobopinna/moodle-repository_personalyoutube
+ltisource_message_handler,LTI Message Handler,153,3.11,loads,,9b9e36c 2022-01-10,https://github.com/wcln/moodle-ltisource_message_handler
+mod_concordance,Learning by concordance management,152,5.1,loads,,f4c3aac 2026-11-16,https://github.com/StudiUM/moodle-mod_concordance
+mod_subjectattendance,Subject attendance,151,5.2,loads,,459515d 2026-04-15,https://github.com/Snickser/moodle-mod_subjectattendance
+mod_courselinks,Courses links,150,4.5,loads,,31b5c64 2025-04-13,https://github.com/andurif/moodle-mod_courselinks
+qtype_tcsjudgment,Concordance of judgment,149,5.1,loads,,fd8e1f3 2026-09-11,https://github.com/StudiUM/moodle-qtype_tcsjudgment
+filter_opencast,Opencast Videos Filter,148,5.2,loads,,d64e1e9 2026-10-01,https://github.com/Opencast-Moodle/moodle-filter_opencast
+filter_sectionnames,Section names auto-linking,147,5.2,loads,,e2bbc0f 2025-07-03,https://github.com/Syxton/moodle-filter_sectionnames
+tool_imageoptimize,Image optimization,147,3.11,fails to install,Exception - Failed opening required '[dirroot]/admin/tool/imageoptimize/vendor/composer/platform_check.php' (include_path='[dirroot]/lib/pear:.:/usr/share/php'),2774bab 2022-02-19,https://github.com/tigusigalpa/moodle_admin_tool_imageoptimize
+local_whatsappgen,WhatsApp Generator,147,5.1,loads,,1c69985 2025-04-19,https://github.com/WaetzigS/local_whatsappgen
+mod_customlabel,Course element,146,4.2,not checked,clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled,,https://github.com/vfremaux/moodle-mod_customlabel
+block_ube_ta,Teaching Assistant Block,146,4.4,loads,,d6a10b9 2024-07-04,https://github.com/UnboundEducation/moodle-block_ube_ta
+local_whatsapp,WhatsApp Chat,146,5.0,loads,,adb4292 2025-10-02,https://github.com/datacurso/moodle-local_whatsapp
+block_newsslider,News Slider,142,5.2,loads,,30724e5 2026-12-11,https://github.com/Learnymag/moodle-block_newsslider
+qbank_filtername,Filter questions with name,140,4.5,loads,,8d6d5c8 2024-11-14,https://github.com/TUL-ELC/qbank_filtername
+assignsubmission_estream,Planet eStream Video Assignment Submission Plugin,139,4.5,loads,,7ed1fc7 2026-12-17,https://github.com/PlaneteStream/moodle-assignsubmission_estream
+mod_easycertificate,Easy Certificate,138,5.2,loads,,029dce1 2026-06-08,https://github.com/m-jr-dev/moodle-mod_easycertificate
+tool_cohortsync,Cohort synchronization,138,5.1,loads,,17d18a4 2026-09-11,https://github.com/StudiUM/moodle-tool_cohortsync
+atto_linkadv,LinkAdv,136,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/sharpchi/moodle-atto_linkadv
+mod_wooflash,Wooflash,136,5.2,loads,,4f95bc8 2026-07-23,https://github.com/wooclap/moodle-mod_wooflash
+mod_tracker,User support - Work Tracker,136,4.1,not checked,clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled,,https://github.com/vfremaux/moodle-mod_tracker
+block_enroleasy,Easy Enrollments block,136,3.11,needs another plugin,,c3215eb 2022-03-23,https://github.com/lukascelinak/moodle-block_enroleasy
+profilefield_cpf,CPF input,136,4.1,loads,,0c0a509 2023-02-06,https://github.com/willianmano/moodle-profilefield_cpf
+mod_simplelesson,Simple lesson,135,4.4,"installs, a file fails",Fatal: Namespace declaration statement has to be the very first statement or after any declare call in the script at mod/simplelesson/classes/local/attempts.php:28,71d9550 2021-09-29,https://github.com/richardjonesnz/moodle_mod_simplelesson
+tool_resetpasswords,Bulk Reset Password,135,5.1,loads,,7095644 2026-03-05,https://github.com/wafaahamdy/Moodle-Bulkresetpassword
+local_clickview,ClickView Integration (Local),134,4.5,loads,,33dca87 2025-01-31,https://github.com/clickviewapp/moodle-local_clickview
+auth_ip,Authentication by IP,134,5.1,loads,,4a52834 2022-02-17,https://github.com/SREd-URV/moodle-auth_ip
+block_exalib,Exabis Library,133,4.0,"installs, a file fails","PHP Parse error: syntax error, unexpected token ""}"" in video_embedded.php on line 33 Parse error: syntax error, unexpected token ""}"" in video_embedded.php on line 33 Errors parsing video_embedded.php xargs: php: exited w",f5923b4 2024-07-04,https://github.com/gtn/exalib
+local_custom_registration,Custom registration form,133,4.3,loads,,6125a21 2021-03-05,https://github.com/cbluesprl/moodle-local_custom_registration
+block_site_announcements,Site announcements,132,5.2,loads,,1d350df 2026-07-26,https://github.com/sarathp06/moodle-block_site_announcements
+plagiarism_unicheck,Unicheck Plagiarism Checker Plugin,132,4.1,loads,,6313a29 2024-09-18,https://github.com/unicheck/moodle-plagiarism_unicheckcorp
+tool_cohortdatabase,Cohort external database,131,4.3,loads,,26c06e6 2024-09-30,https://github.com/catalyst/moodle-tool_cohortdatabase
+tiny_qrcode,QR code,131,4.5,loads,,53f5a61 2025-01-11,https://github.com/eLearning-BS23/moodle-tiny_qrcode
+block_demostudent,DemoStudent block,131,4.1,not checked,clone failed: timed out,,https://github.com/ualberta-eclass/moodle-block_demostudent
+enrol_elediacohortgreeting,Cohort greeting,131,4.0,not checked,no version.php in the repository,,https://github.com/eledia/eledia_cohortgreeting
+tool_browse_users_classic,Browse list of users (classic mode),131,5.1,loads,,9a2d85a 2026-01-10,https://github.com/abautu/moodle-tool_browse_users_classic
+format_wplist,Workplace list course format,130,4.2,loads,,776237e 2023-10-11,https://github.com/moodleworkplace/moodle-format_wplist
+block_accessibility_overview,Accessibility Overview,129,5.1,loads,,20e5af5 2026-07-23,https://github.com/brickfield/moodle-block_accessibility_overview
+block_horario,Course schedules,128,4.0,loads,,5c0d01e 2022-04-10,https://github.com/JosePFs/moodle-block_horario
+local_customgradingform_renderer,Rubric Importer Core,128,5.0,loads,,5184fb2 2025-10-10,https://github.com/ingrichardrangel/customgradingform_renderer
+local_admindashboard,Admin dashboard,127,5.2,loads,,f0bcd44 2026-06-10,https://github.com/UzainAliSiddiqui/moodle-local_admindashboard
+gradingform_multigraders,Multiple graders,127,4.2,loads,,8382857 2026-09-15,https://github.com/newroco/moodle-multigraders
+profilefield_statictext,Static text,127,5.2,loads,,4282fb6 2026-04-02,https://gitlab.com/adapta/moodle-profilefield_statictext
+local_qbehaviour_interactiveexplain,Interactive with explanation question behaviour config,126,5.2,loads,,25411d9 2026-04-19,https://github.com/marcusgreen/moodle-local_qbehaviour_interactiveexplain
+enrol_arlo,"Arlo for Moodle | Sell Courses, Registrations, Payments, CRM",126,5.2,"loads, old calls",May call cron_setup_user() in cli/processemailqueue.php:80,b879dd3 2026-11-03,https://github.com/ArloSoftware/moodle-enrol_arlo
+dataformat_xml,XML data format,125,5.1,loads,,82640ac 2025-10-14,https://github.com/paulholden/moodle-dataformat_xml
+quiz_filedownloader,Quiz Filedownloader,125,5.2,loads,,cad35d9 2026-11-09,https://github.com/ethz-let/quiz-report_filedownloader
+paygw_razorpay,Razorpay,123,5.0,loads,,f300c16 2025-05-10,https://github.com/santoshndev/moodle-paygw_razorpay
+local_timetable,Timetable Digital (integration with timetable.digital),123,5.2,loads,,ff05b85 2026-04-18,https://github.com/samehnsaman/moodle-local_timetable
+filter_planetestream,Planet eStream iFrame Filter,121,4.5,loads,,60fe305 2026-12-10,https://github.com/PlaneteStream/moodle-filter_planetestream
+block_mylearning,My learning,120,4.4,needs another plugin,,fa7af99 2024-07-10,https://github.com/moodleworkplace/moodle-block_mylearning
+media_rutube,RuTube,120,5.2,loads,,b5bec53 2026-04-23,https://github.com/Snickser/moodle-media_rutube
+enrol_pagseguro,PagSeguro,119,3.11,"loads, old calls","May call print_error() in return.php:32, get_all_user_name_fields() in process.php:238",9e91a12 2021-02-15,https://github.com/danielneis/moodle-enrol_pagseguro
+filter_html5avtomp4,HTML5 audio/video to MP4 filter,119,4.2,"loads, old calls",May call print_error() in filter.php:111,4a7f8c9 2021-06-18,https://github.com/ndunand/moodle-filter_html5avtomp4
+block_forum_aggregator,Forum Aggregator,119,3.11,"loads, old calls","May call print_error() in block_forum_aggregator.php:105, get_all_user_name_fields() in block_forum_aggregator.php:111",6f5f735 2020-03-23,https://github.com/t6nis/moodle-block_forum_aggregator
+qtype_sc,Single choice (ETH),117,5.2,loads,,c2e7279 2026-12-04,https://github.com/ethz-let/moodle-qtype_sc
+block_importrubric,Import rubric from CSV,116,5.0,loads,,59700e6 2026-07-31,https://github.com/ingrichardrangel/moodle-block_importrubric
+assignfeedback_helixfeedback,MEDIAL Video Feedback Plugin,115,5.2,fails to install,The FEATURE_GROUPMEMBERSONLY feature has been deprecated and is no longer supported. It should no longer be declared in the plugin.,bd25ad0 2026-05-20,https://github.com/streamingltd/MEDIAL-Moodle-Feedback
+local_customcleanurl,Custom Clean URL,115,5.2,loads,,75ef048 2026-09-03,https://github.com/santoshtmp/moodle-local_customcleanurl
+mod_activitymap,Activitymap,114,4.0,loads,,74c9e8c 2022-06-04,https://github.com/bytebang/moodle-mod_activitymap
+atto_subtitle,Poodll Subtitle,114,5.1,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/justinhunt/moodle-atto_subtitle
+block_gps,Geolocation block,113,4.0,loads,,aba6653 2026-08-20,https://github.com/rschrenk/moodle-block_gps
+tool_bulkchangeprofilefields,Bulk Change User Profile Fields,113,5.1,loads,,2e7d6ff 2024-06-18,https://gitlab.com/adapta/moodle-tool_bulkchangeprofilefields
+block_verify_certs,Verify certificates,112,4.4,"loads, old calls",May call certificate_get_mod_grade() in classes/local/block_verify_certs/certificates/mod_certificate.php:243,910bf23 2025-10-16,https://github.com/dmitriim/moodle-block_verify_certs
+local_treestudyplan,Study plans,111,5.2,loads,,bdfb771 2026-10-07,https://codeberg.org/Miqra/moodle-local_treestudyplan
+tinymce_poodll,Poodll Anywhere (TinyMCE),111,4.1,not checked,"no plugin type ""tinymce"" on this Moodle",,https://github.com/justinhunt/moodle-tinymce_poodll
+local_courselist,Course list,111,4.5,not checked,clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled,,https://github.com/emeneo/moodle-local_courselist
+block_enhanced_myoverview,Enhanced Course overview,111,4.1,loads,,e02b146 2023-03-03,https://github.com/call-learning/moodle-block_enhanced_myoverview
+qbank_bulkupdate,Questions bulk update,110,5.0,loads,,aa4dd2f 2025-02-22,https://github.com/vadimonus/moodle-qbank_bulkupdate
+availability_otherenrolled,Restriction by other course enrollment,109,4.2,loads,,9d70a98 2023-11-09,https://github.com/andrewhancox/moodle-availability_otherenrolled
+qtype_numericalrecit,Formula with steps RÉCIT,109,5.1,"loads, old calls",May call print_error() in questiontype.php:146,e1db652ad 2026-12-15,https://github.com/cssbe-distance-learning/moodle-qtype_numericalrecit
+format_weeksrev,Weekly format reversed,108,5.1,loads,,b290c1d 2025-10-27,https://github.com/ak4t0sh/moodle-format_weeksrev
+atto_recitautolink,RÉCIT autolink,107,4.5,not checked,"no plugin type ""atto"" on this Moodle",,https://github.com/SN-RECIT-formation-a-distance/moodle-atto_autolink
+tool_cmcompetency,Course module competency rating,106,5.1,loads,,1a18f8b 2026-09-11,https://github.com/StudiUM/moodle-tool_cmcompetency
+block_znanium_com,Authentication on znanium.ru,106,5.0,loads,,64876e2 2024-12-15,https://github.com/vadimonus/moodle-block_znanium_com
+availability_examus2,Proctoring by Examus 2.0,105,5.0,"loads, old calls",May call get_all_user_name_fields() in classes/log.php:423,ceab354 2026-12-07,https://github.com/examus/moodle-availability_examus2
+local_resend_password_profile,Resend Password Profile,105,5.0,loads,,dabc607 2025-09-29,https://github.com/Kaloomc/moodle-local_resendpasswordprofile
+block_mystudents,My Students,105,5.1,"loads, old calls",May call user_get_participants_sql() in view.php:53,6f9fa0c 2019-05-28,https://github.com/cellule-tice/moodle-block_mystudents
+report_workflow,Workflow report,105,5.1,"loads, old calls",May call block_workflow_appliesto_list() in index.php:49,2de0743 2026-07-29,https://github.com/moodleou/moodle-report_workflow
+availability_game,Availability Block Game by level,104,5.0,"installs, a file fails",Fatal: Declaration of availability_game\privacy\provider::get_reason() must be compatible with core_privacy\local\metadata\null_provider::get_reason(): string at availability/condition/game/classes/privacy/provider.php:4,bf45b64 2022-04-27,https://github.com/JotaDF/moodle-availability_game
+block_mycourse,My Course,103,5.1,loads,,beb3189 2026-03-24,https://github.com/shivaneshlal/moodle-block_mycourse
+auth_samlidp,SAML Identity Provider,103,4.3,"installs, a file fails",Fatal: Array and string offset access syntax with curly braces is no longer supported at auth/samlidp/classes/privacy/provider.php:106,53a34db 2019-01-08,https://github.com/otatarintseva/moodle-auth_samlidp
+gradeexport_apogee,File for Apogée,103,3.11,loads,,bb772ae 2024-03-14,https://github.com/andurif/moodle-gradeexport_apogee
+mod_rocketchat,Rocket.Chat,103,4.5,loads,,4fc577f 2025-02-19,https://github.com/EsupPortail/esup-mod_rocketchat
+local_leeloolxpcontentapi,Leeloo LXP Content API Plugin,101,3.11,loads,,9028894 2025-03-31,https://github.com/anayleeloolxp/moodle-local_leeloolxpcontentapi
+mod_stream,STREAM All-in-One Video Platform Activity,101,5.1,"installs, a file fails",Fatal: Could not check compatibility between mod_stream\privacy\provider::get_metadata(mod_stream\privacy\collection $collection): mod_stream\privacy\collection and core_privacy\local\metadata\provider::get_metadata(core,e5a210d 2026-12-02,https://github.com/mattan-d/moodle-mod_stream
+local_vxg_menus,Flexible Menu 🤩,100,3.11,loads,,22913fd 2021-06-17,https://github.com/Veloxnet-LMS/moodle-local_vxg_menus
+local_smartnoticeslite,Smart Notices Lite,100,5.1,not checked,clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled,,https://github.com/antoniomexdf-boop/moodle-local_smartnoticeslite
+availability_gwpayments,Gateway Payments availability condition for paid access,100,5.1,loads,,96236eb 2025-12-15,https://github.com/sebsoftnl/moodle-availability_gwpayments
+auth_azureb2c,Azure AD B2C Connect,100,5.2,loads,,15dc6bd 2023-11-23,https://github.com/GopalSharma/moodle-auth_azureb2c
+local_lionai_reports,LionAI Reports,100,5.2,"loads, old calls","May call cr_unserialize() in locallib.php:881, cr_serialize() in locallib.php:888",739308d 2026-10-19,https://github.com/devlionco/moodle-local_lionai_reports

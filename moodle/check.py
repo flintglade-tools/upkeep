@@ -13,8 +13,11 @@ plugins = json.load(open(HERE + '/plugins.json'))
 known = {p['component']: p for p in plugins}
 mine = [p for p in plugins if (p['installs'] or 0) >= MIN][SHARD::SHARDS]
 only = [c for c in os.environ.get('ONLY', '').split() if c]
+fork = os.environ.get('FORK', '')
 if only:
     mine = [known[c] for c in only][SHARD::SHARDS]
+if fork:  # Try a fix: use this owner's copy, on the branch moodle-5.3.
+    mine = [dict(p, repo=f"https://github.com/{fork}/{p['repo'].rstrip('/').split('/')[-1]}", ref='moodle-5.3') for p in mine]
 
 
 def sh(cmd, timeout=300, cwd=None):
@@ -57,12 +60,13 @@ def place(plugin, placed, depth=0):
     dest = types[kind] + '/' + name
     if os.path.exists(dest):
         return None, 'already in Moodle core'
-    code, out = sh(['git', 'clone', '-q', '--depth', '1', '--recurse-submodules', '--shallow-submodules', plugin['repo'], dest], 180)
+    code, out = sh(['git', 'clone', '-q', '--depth', '1', '--recurse-submodules', '--shallow-submodules',
+                    *(['-b', plugin['ref']] if 'ref' in plugin else []), plugin['repo'], dest], 180)
     if code:
         shutil.rmtree(dest, ignore_errors=True)
         return None, 'clone failed: ' + out.strip()[-200:]
     # The default branch is sometimes years behind the release branch. Use whichever has the higher version.
-    heads = re.findall(r'refs/heads/(\S+)', sh(['git', 'ls-remote', '--heads', plugin['repo']], 60)[1])
+    heads = [] if 'ref' in plugin else re.findall(r'refs/heads/(\S+)', sh(['git', 'ls-remote', '--heads', plugin['repo']], 60)[1])
     stable = sorted((h for h in heads if re.fullmatch(r'MOODLE_\d+_STABLE', h)), key=release_number)[-1:]
     for branch in {b for b in stable + [plugin.get('branch')] if b in heads}:
         other = dest + '.other'
@@ -119,8 +123,10 @@ def check(p):
             row['smoke'] = [] if code == 0 and not out.strip() else out.replace(WEB + '/', '').replace(MOODLE + '/', '').strip()[-1800:].split('\n')[-14:]
         if 'Dependencies check failed' in row['install']:
             row['result'] = 'needs another plugin'
-        elif row['install'] != 'ok' or 'Parse error' in row['lint'] or any('ERROR' in s or 'Fatal' in s for s in row.get('smoke', [])):
-            row['result'] = 'breaks'
+        elif row['install'] != 'ok':
+            row['result'] = 'fails to install'
+        elif 'Parse error' in row['lint'] or any('ERROR' in s or 'Fatal' in s for s in row.get('smoke', [])):
+            row['result'] = 'installs, a file fails'
         elif row['missing']['functions'] or row['missing']['classes']:
             row['result'] = 'loads, old calls'
         else:

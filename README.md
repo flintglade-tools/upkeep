@@ -6,11 +6,12 @@ Installs plugins that have stopped being updated on the current version of the s
 
 - **loads**: it installs, and its settings and classes load without errors.
 - **loads, old calls**: the same, but some code names a function that Moodle 5.3 doesn't have. Often that code only runs on old versions, so it may be harmless.
-- **breaks**: it can't be installed, or loading it causes a fatal error.
+- **installs, a file fails**: it installs, but loading one of its files causes a fatal error. This can be harmless when the file is only for older versions.
+- **fails to install**: Moodle 5.3 stops with an error while installing it.
 - **needs another plugin**: it depends on something that couldn't be installed with it.
 - **not checked**: the repository is missing, or it's a type of plugin Moodle 5.3 no longer has.
 
-A plugin that loads may still have faults that only show in use.
+A plugin that loads may still have faults that only show in use. The check reads each plugin's repository, so a project that adds files only to its release zip can fail here and work for its users.
 
 **WordPress.** `wordpress/plugins.json` lists plugins with 2,000 or more installations that have not been updated for a year. The workflow activates each one on the current WordPress, opens the front page, the editor and the plugin's own admin pages, and records fatal errors. Problems in a plugin's JavaScript are not covered.
 
