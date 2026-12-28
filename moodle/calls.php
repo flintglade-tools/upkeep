@@ -54,7 +54,7 @@ $calls = [];
 foreach (phpfiles($argv[2]) as $f) {
     $s = scan($f);
     foreach ($s['def'] as $d) { $defs[$d] = 1; }
-    if (str_contains($f, '/vendor/')) { continue; }
+    if (str_contains($f, '/vendor/') || str_contains($f, '/tests/')) { continue; }
     foreach ($s['call'] as $c => $line) { $calls[$c][] = substr($f, strlen($argv[2]) + 1) . ':' . $line; }
 }
 $missing = [];

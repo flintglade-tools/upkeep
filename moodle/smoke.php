@@ -4,6 +4,14 @@ define('CLI_SCRIPT', true);
 require($argv[1] . '/config.php');
 require_once($CFG->libdir . '/adminlib.php');
 require_once($CFG->libdir . '/clilib.php');
+// Libraries that pages normally load before a plugin's own classes.
+foreach (['course/lib.php', 'course/moodleform_mod.php', 'group/lib.php', 'enrol/locallib.php', 'lib/formslib.php', 'lib/tablelib.php',
+        'lib/gradelib.php', 'lib/completionlib.php', 'lib/questionlib.php', 'lib/blocklib.php', 'lib/filelib.php', 'lib/csvlib.class.php',
+        'question/editlib.php', 'question/engine/lib.php', 'mod/quiz/locallib.php', 'grade/lib.php', 'grade/report/lib.php',
+        'mod/assign/locallib.php', 'user/lib.php', 'user/profile/lib.php', 'backup/util/includes/backup_includes.php',
+        'backup/util/includes/restore_includes.php', 'lib/portfoliolib.php', 'repository/lib.php', 'lib/authlib.php'] as $f) {
+    if (file_exists("$CFG->dirroot/$f")) { try { require_once("$CFG->dirroot/$f"); } catch (Throwable $e) { } }
+}
 [$type, $name] = explode('_', $argv[2], 2);
 $dir = core_component::get_component_directory($argv[2]);
 \core\session\manager::set_user(get_admin());
@@ -18,12 +26,14 @@ function step(string $what, callable $do): void {
 }
 register_shutdown_function(function () { $e = error_get_last(); if ($e && $e['type'] & (E_ERROR | E_PARSE | E_COMPILE_ERROR | E_CORE_ERROR)) { while (ob_get_level()) { ob_end_clean(); } echo "Fatal: {$e['message']} at {$e['file']}:{$e['line']}\n"; } });
 step('settings', function () { admin_get_root(true, true); });
-foreach (['lib.php', 'locallib.php'] as $f) { if (file_exists("$dir/$f")) { step($f, fn() => require_once("$dir/$f")); } }
-step('classes', function () use ($argv) {
-    foreach (array_keys(core_component::get_component_classes_in_namespace($argv[2], '')) as $class) {
-        if (!str_contains($class, '\\external\\mobile')) { class_exists($class) || interface_exists($class) || trait_exists($class); }
-    }
-});
+foreach (['lib.php', 'locallib.php'] as $f) { if (file_exists("$dir/$f")) { step($f, function () use ($dir, $f) {
+    global $CFG, $DB, $PAGE, $OUTPUT, $USER, $SITE, $COURSE, $SESSION;
+    require_once("$dir/$f");
+}); } }
+$map = core_component::get_component_classes_in_namespace($argv[2], '') + array_filter(core_component::get_class_map() ?? [], fn($p) => str_starts_with((string) (is_array($p) ? '' : $p), $dir));
+foreach (array_keys($map) as $class) {
+    step("class $class", fn() => class_exists($class) || interface_exists($class) || trait_exists($class));
+}
 if (in_array($type, ['mod', 'block', 'enrol', 'format', 'qtype', 'filter'])) {
     step('course', function () use ($type, $name, $CFG, $dir) {
         global $DB;

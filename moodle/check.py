@@ -36,6 +36,19 @@ def reset():
         shutil.rmtree(os.environ['MOODLEDATA'] + '/' + d, ignore_errors=True)
 
 
+def release_number(branch):
+    """Sort MOODLE_39_STABLE before MOODLE_310_STABLE and MOODLE_405_STABLE."""
+    n = re.search(r'\d+', branch)[0]
+    return int(n[0]) * 100 + int(n[1:])
+
+
+def number(path):
+    try:
+        return int(re.search(r'->version\s*=\s*(\d+)', open(path + '/version.php', errors='replace').read())[1])
+    except (OSError, TypeError):
+        return 0
+
+
 def place(plugin, placed, depth=0):
     """Clone a plugin and the plugins it depends on. Returns (version facts, problem)."""
     kind, name = plugin['component'].split('_', 1)
@@ -44,15 +57,18 @@ def place(plugin, placed, depth=0):
     dest = types[kind] + '/' + name
     if os.path.exists(dest):
         return None, 'already in Moodle core'
-    code, out = 1, ''
-    for branch in ([plugin['branch'], None] if plugin.get('branch') else [None]):
-        code, out = sh(['git', 'clone', '-q', '--depth', '1', '--recurse-submodules', '--shallow-submodules'] +
-                       (['-b', branch] if branch else []) + [plugin['repo'], dest], 180)
-        if code == 0:
-            break
-        shutil.rmtree(dest, ignore_errors=True)
+    code, out = sh(['git', 'clone', '-q', '--depth', '1', '--recurse-submodules', '--shallow-submodules', plugin['repo'], dest], 180)
     if code:
+        shutil.rmtree(dest, ignore_errors=True)
         return None, 'clone failed: ' + out.strip()[-200:]
+    # The default branch is sometimes years behind the release branch. Use whichever has the higher version.
+    heads = re.findall(r'refs/heads/(\S+)', sh(['git', 'ls-remote', '--heads', plugin['repo']], 60)[1])
+    stable = sorted((h for h in heads if re.fullmatch(r'MOODLE_\d+_STABLE', h)), key=release_number)[-1:]
+    for branch in {b for b in stable + [plugin.get('branch')] if b in heads}:
+        other = dest + '.other'
+        if sh(['git', 'clone', '-q', '--depth', '1', '-b', branch, plugin['repo'], other], 180)[0] == 0 and number(other) > number(dest):
+            shutil.rmtree(dest); shutil.move(other, dest)
+        shutil.rmtree(other, ignore_errors=True)
     placed.append(dest)
     # Some repositories keep the plugin in a subfolder.
     if not os.path.exists(dest + '/version.php'):
@@ -85,17 +101,19 @@ def check(p):
             row['result'], row['detail'] = 'not checked', problem
             return row
         dest = placed[0]
-        files = sh(['find', dest, '-name', '*.php', '-not', '-path', '*/vendor/*', '-not', '-path', '*/node_modules/*'])[1].split('\n')
-        lint = sh(['bash', '-c', 'find "$1" -name "*.php" -not -path "*/vendor/*" -print0 | xargs -0 -n 40 -P 4 '
+        files = sh(['find', dest, '-name', '*.php', '-not', '-path', '*/vendor/*', '-not', '-path', '*/node_modules/*', '-not', '-path', '*/tests/*'])[1].split('\n')
+        lint = sh(['bash', '-c', 'find "$1" -name "*.php" -not -path "*/vendor/*" -not -path "*/tests/*" -print0 | xargs -0 -n 40 -P 4 '
                    'php -d display_errors=1 -d error_reporting=-1 -l 2>&1 | grep -v "^No syntax errors" | grep -v "^$" | head -20', '_', dest])[1]
         row['lint'] = lint.replace(dest + '/', '').strip()[:1500]
         row['files'] = len(files)
+        row['branch'] = sh(['git', '-C', dest, 'branch', '--show-current'])[1].strip()
+        row['has_tests'] = os.path.isdir(dest + '/tests')
         row['missing'] = json.loads(sh(['php', '-d', 'memory_limit=2G', HERE + '/calls.php', MOODLE, dest])[1].strip().splitlines()[-1])
         reset()
         code, out = sh(['php', MOODLE + '/admin/cli/upgrade.php', '--non-interactive', '--allow-unstable'], 400)
         row['install'] = 'ok' if code == 0 else out.replace(WEB + '/', '').replace(MOODLE + '/', '').strip()[-1500:]
         if code == 0:
-            bad = re.findall(r'(?:PHP )?(?:Fatal error|Warning|Deprecated|Notice):[^\n]*|Exception - [^\n]*|\+\+ [^\n]*\+\+', out)
+            bad = [b for b in re.findall(r'(?:PHP )?(?:Fatal error|Warning|Deprecated|Notice):[^\n]*|Exception - [^\n]*|\+\+ [^\n]*\+\+', out) if 'Success' not in b]
             row['install_notes'] = [b.replace(WEB + '/', '')[:300] for b in bad[:8]]
             code, out = sh(['php', HERE + '/smoke.php', MOODLE, p['component']], 300)
             row['smoke'] = [] if code == 0 and not out.strip() else out.replace(WEB + '/', '').replace(MOODLE + '/', '').strip()[-1800:].split('\n')[-14:]
