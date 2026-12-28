@@ -1,0 +1,6606 @@
+[
+{
+"slug": "classic-widgets",
+"installs": 2000000,
+"updated": "2025-12-08",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "regenerate-thumbnails",
+"installs": 900000,
+"updated": "2025-08-20",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "hello-dolly",
+"installs": 500000,
+"updated": "2025-10-24",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "intuitive-custom-post-order",
+"installs": 300000,
+"updated": "2025-09-16",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "child-theme-configurator",
+"installs": 300000,
+"updated": "2025-06-10",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "amp",
+"installs": 300000,
+"updated": "2025-04-10",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "limit-login-attempts",
+"installs": 200000,
+"updated": "2023-04-04",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "health-check",
+"installs": 200000,
+"updated": "2024-07-25",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "layout-grid",
+"installs": 200000,
+"updated": "2023-07-11",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "fast-indexing-api",
+"installs": 100000,
+"updated": "2025-11-21",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "simple-custom-css",
+"installs": 100000,
+"updated": "2025-03-11",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "edit-author-slug",
+"installs": 100000,
+"updated": "2025-05-27",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "woosidebars",
+"installs": 100000,
+"updated": "2024-04-03",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "menu-image",
+"installs": 100000,
+"updated": "2025-07-20",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "xserver-typesquare-webfonts",
+"installs": 100000,
+"updated": "2025-12-04",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "userway-accessibility-widget",
+"installs": 80000,
+"updated": "2025-12-08",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "widget-css-classes",
+"installs": 70000,
+"updated": "2024-11-12",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "simple-css",
+"installs": 70000,
+"updated": "2025-09-15",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "display-posts-shortcode",
+"installs": 70000,
+"updated": "2024-10-14",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "yikes-inc-easy-custom-woocommerce-product-tabs",
+"installs": 70000,
+"updated": "2025-04-12",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "php-code-widget",
+"installs": 70000,
+"updated": "2022-03-30",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "q2w3-fixed-widget",
+"installs": 70000,
+"updated": "2023-03-30",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "title-remover",
+"installs": 60000,
+"updated": "2021-06-03",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "facebook-messenger-customer-chat",
+"installs": 60000,
+"updated": "2022-07-05",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "wp-show-posts",
+"installs": 60000,
+"updated": "2024-04-16",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "async-javascript",
+"installs": 60000,
+"updated": "2023-06-22",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "dynamicconditions",
+"installs": 60000,
+"updated": "2025-02-11",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "enhanced-media-library",
+"installs": 60000,
+"updated": "2024-07-15",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "easy-theme-and-plugin-upgrades",
+"installs": 60000,
+"updated": "2022-04-20",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "hotjar",
+"installs": 60000,
+"updated": "2023-10-25",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "column-shortcodes",
+"installs": 60000,
+"updated": "2022-10-11",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "disable-xml-rpc-pingback",
+"installs": 60000,
+"updated": "2025-11-24",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "a2-optimized-wp",
+"installs": 50000,
+"updated": "2025-02-10",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "wp-add-custom-css",
+"installs": 50000,
+"updated": "2025-08-14",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "navz-photo-gallery",
+"installs": 50000,
+"updated": "2025-12-26",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "postmark-approved-wordpress-plugin",
+"installs": 50000,
+"updated": "2024-11-18",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "web-stories",
+"installs": 50000,
+"updated": "2025-05-15",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "add-from-server",
+"installs": 50000,
+"updated": "2020-12-11",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "all-in-one-favicon",
+"installs": 50000,
+"updated": "2023-08-08",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "blogger-importer",
+"installs": 50000,
+"updated": "2024-10-21",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "sakura-rs-wp-ssl",
+"installs": 50000,
+"updated": "2019-11-25",
+"tested": "5.3.28",
+"needs": []
+},
+{
+"slug": "contact-form-7-add-confirm",
+"installs": 50000,
+"updated": "2018-02-27",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "re-add-underline-justify",
+"installs": 50000,
+"updated": "2025-11-30",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "if-menu",
+"installs": 40000,
+"updated": "2024-12-05",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "wpcat2tag-importer",
+"installs": 40000,
+"updated": "2024-10-21",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "zapier",
+"installs": 40000,
+"updated": "2025-07-24",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "customizer-search",
+"installs": 40000,
+"updated": "2025-06-19",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-extra-file-types",
+"installs": 40000,
+"updated": "2023-10-28",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "wp-clone-by-wp-academy",
+"installs": 40000,
+"updated": "2025-10-30",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "adapta-rgpd",
+"installs": 40000,
+"updated": "2025-06-17",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-edit",
+"installs": 30000,
+"updated": "2018-10-15",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "login-logo",
+"installs": 30000,
+"updated": "2024-09-11",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "underconstruction",
+"installs": 30000,
+"updated": "2024-03-08",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "disable-google-fonts",
+"installs": 30000,
+"updated": "2019-02-24",
+"tested": "5.1.29",
+"needs": []
+},
+{
+"slug": "disable-search",
+"installs": 30000,
+"updated": "2025-04-14",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "upload-max-file-size",
+"installs": 30000,
+"updated": "2023-08-14",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "auxin-portfolio",
+"installs": 30000,
+"updated": "2025-11-03",
+"tested": "6.8.13",
+"needs": [
+"auxin-elements"
+]
+},
+{
+"slug": "revision-control",
+"installs": 30000,
+"updated": "2018-04-01",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "responsive-accordion-and-collapse",
+"installs": 30000,
+"updated": "2025-10-15",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "easy-watermark",
+"installs": 30000,
+"updated": "2025-08-25",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-404-auto-redirect-to-similar-post",
+"installs": 30000,
+"updated": "2025-11-21",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "hide-title",
+"installs": 30000,
+"updated": "2019-05-22",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "acf-gravityforms-add-on",
+"installs": 30000,
+"updated": "2025-12-02",
+"tested": "6.9.0",
+"needs": []
+},
+{
+"slug": "enhanced-text-widget",
+"installs": 30000,
+"updated": "2024-07-17",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "ts-webfonts-for-sakura",
+"installs": 30000,
+"updated": "2024-02-14",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "acf-quickedit-fields",
+"installs": 30000,
+"updated": "2025-01-11",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "blossomthemes-toolkit",
+"installs": 30000,
+"updated": "2025-05-26",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "scripts-n-styles",
+"installs": 20000,
+"updated": "2023-06-06",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "elementor-beta",
+"installs": 20000,
+"updated": "2025-03-04",
+"tested": "6.7.12",
+"needs": [
+"elementor"
+]
+},
+{
+"slug": "social-media-widget",
+"installs": 20000,
+"updated": "2024-06-10",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "snazzy-maps",
+"installs": 20000,
+"updated": "2025-05-07",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-admin-ui-customize",
+"installs": 20000,
+"updated": "2024-11-20",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "selfhost-google-fonts",
+"installs": 20000,
+"updated": "2018-06-15",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "exclude-pages",
+"installs": 20000,
+"updated": "2017-11-28",
+"tested": "3.4.2",
+"needs": []
+},
+{
+"slug": "lightweight-social-icons",
+"installs": 20000,
+"updated": "2020-03-18",
+"tested": "5.4.26",
+"needs": []
+},
+{
+"slug": "rss-importer",
+"installs": 20000,
+"updated": "2024-10-17",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "structured-content",
+"installs": 20000,
+"updated": "2025-07-26",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "link-manager",
+"installs": 20000,
+"updated": "2017-11-28",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "any-mobile-theme-switcher",
+"installs": 20000,
+"updated": "2024-09-03",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "site-offline",
+"installs": 20000,
+"updated": "2024-03-20",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "jetsticky-for-elementor",
+"installs": 20000,
+"updated": "2023-08-24",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "radio-buttons-for-taxonomies",
+"installs": 20000,
+"updated": "2025-01-28",
+"tested": "6.7.0",
+"needs": []
+},
+{
+"slug": "woocommerce-correios",
+"installs": 20000,
+"updated": "2025-01-25",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "styler-for-wpforms",
+"installs": 20000,
+"updated": "2025-09-16",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "automatic-updater",
+"installs": 20000,
+"updated": "2021-06-04",
+"tested": "5.0.32",
+"needs": []
+},
+{
+"slug": "forget-about-shortcode-buttons",
+"installs": 20000,
+"updated": "2024-11-04",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "basic-user-avatars",
+"installs": 20000,
+"updated": "2024-11-15",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "transients-manager",
+"installs": 20000,
+"updated": "2024-10-18",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "rss-for-yandex-turbo",
+"installs": 20000,
+"updated": "2025-05-19",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "hide-admin-notices",
+"installs": 20000,
+"updated": "2024-02-18",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "change-login-logo",
+"installs": 20000,
+"updated": "2024-07-31",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "cf7-phone-mask-field",
+"installs": 20000,
+"updated": "2021-01-07",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "cb-change-mail-sender",
+"installs": 20000,
+"updated": "2025-04-02",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "fv-top-level-cats",
+"installs": 20000,
+"updated": "2025-09-03",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "material-design-icons-for-elementor",
+"installs": 20000,
+"updated": "2024-03-20",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "rife-elementor-extensions",
+"installs": 20000,
+"updated": "2025-09-29",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "audit-trail",
+"installs": 20000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "soumettre-fr",
+"installs": 20000,
+"updated": "2025-09-30",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "pushpress",
+"installs": 20000,
+"updated": "2022-03-04",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "pwa",
+"installs": 20000,
+"updated": "2025-04-10",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "external-thumbnail",
+"installs": 20000,
+"updated": "2016-06-17",
+"tested": "4.5.33",
+"needs": []
+},
+{
+"slug": "nd-shortcodes",
+"installs": 10000,
+"updated": "2025-03-18",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "widgets-on-pages",
+"installs": 10000,
+"updated": "2024-11-13",
+"tested": "6.7.0",
+"needs": []
+},
+{
+"slug": "comet-cache",
+"installs": 10000,
+"updated": "2025-07-02",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "multiple-post-thumbnails",
+"installs": 10000,
+"updated": "2018-11-26",
+"tested": "5.0.32",
+"needs": []
+},
+{
+"slug": "add-category-to-pages",
+"installs": 10000,
+"updated": "2019-10-19",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "simple-page-sidebars",
+"installs": 10000,
+"updated": "2025-02-23",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "wp-test-email",
+"installs": 10000,
+"updated": "2024-07-31",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "simple-taxonomy-ordering",
+"installs": 10000,
+"updated": "2023-03-22",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "meks-simple-flickr-widget",
+"installs": 10000,
+"updated": "2024-07-29",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "dash-notifier",
+"installs": 10000,
+"updated": "2021-03-26",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "spiderblocker",
+"installs": 10000,
+"updated": "2024-05-07",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "gravity-forms-google-analytics-event-tracking",
+"installs": 10000,
+"updated": "2024-11-03",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "zoho-salesiq",
+"installs": 10000,
+"updated": "2025-12-05",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "seo-image",
+"installs": 10000,
+"updated": "2017-11-28",
+"tested": "4.1.42",
+"needs": []
+},
+{
+"slug": "bulk-page-creator",
+"installs": 10000,
+"updated": "2022-05-07",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "granular-controls-for-elementor",
+"installs": 10000,
+"updated": "2018-03-29",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "social-warfare",
+"installs": 10000,
+"updated": "2025-03-18",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "shareaholic",
+"installs": 10000,
+"updated": "2024-11-05",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "disable-right-click-for-wp",
+"installs": 10000,
+"updated": "2023-11-26",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "kt-tinymce-color-grid",
+"installs": 10000,
+"updated": "2023-08-16",
+"tested": "5.3.28",
+"needs": []
+},
+{
+"slug": "visual-term-description-editor",
+"installs": 10000,
+"updated": "2024-08-17",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "meks-easy-instagram-widget",
+"installs": 10000,
+"updated": "2023-09-11",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "seo-ultimate",
+"installs": 10000,
+"updated": "2016-11-03",
+"tested": "4.6.30",
+"needs": []
+},
+{
+"slug": "cookies-for-comments",
+"installs": 10000,
+"updated": "2019-06-04",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "options-framework",
+"installs": 10000,
+"updated": "2017-11-01",
+"tested": "4.8.35",
+"needs": []
+},
+{
+"slug": "lazy-load",
+"installs": 10000,
+"updated": "2018-11-22",
+"tested": "5.0.32",
+"needs": []
+},
+{
+"slug": "raw-html",
+"installs": 10000,
+"updated": "2024-11-11",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "trustpulse-api",
+"installs": 10000,
+"updated": "2025-08-11",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "hide-featured-image",
+"installs": 10000,
+"updated": "2018-05-28",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "accordion-blocks",
+"installs": 10000,
+"updated": "2022-02-07",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "grow-for-wp",
+"installs": 10000,
+"updated": "2025-04-09",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "meks-smart-social-widget",
+"installs": 10000,
+"updated": "2024-07-29",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "term-management-tools",
+"installs": 10000,
+"updated": "2025-12-11",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "wp-native-php-sessions",
+"installs": 10000,
+"updated": "2025-12-04",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "simple-image-widget",
+"installs": 10000,
+"updated": "2025-07-20",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "duplicate-post-page-menu-custom-post-type",
+"installs": 10000,
+"updated": "2025-01-11",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "jonradio-multiple-themes",
+"installs": 10000,
+"updated": "2025-03-06",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "elastic-email-sender",
+"installs": 10000,
+"updated": "2025-12-03",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "meks-flexible-shortcodes",
+"installs": 10000,
+"updated": "2025-06-10",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "remove-yoast-seo-comments",
+"installs": 10000,
+"updated": "2018-09-25",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "shortcode-for-current-date",
+"installs": 10000,
+"updated": "2025-12-22",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "tabby-responsive-tabs",
+"installs": 10000,
+"updated": "2025-08-17",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wpsite-show-ids",
+"installs": 10000,
+"updated": "2025-05-06",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "jquery-pin-it-button-for-images",
+"installs": 10000,
+"updated": "2020-10-01",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "admin-css-mu",
+"installs": 10000,
+"updated": "2024-12-09",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "wp-no-base-permalink",
+"installs": 10000,
+"updated": "2020-05-06",
+"tested": "4.8.35",
+"needs": []
+},
+{
+"slug": "media-library-helper",
+"installs": 10000,
+"updated": "2025-12-03",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "breadcrumb",
+"installs": 10000,
+"updated": "2025-12-17",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "tinymce-clear-buttons",
+"installs": 10000,
+"updated": "2018-08-01",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "meks-smart-author-widget",
+"installs": 10000,
+"updated": "2024-07-23",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "orbisius-child-theme-creator",
+"installs": 10000,
+"updated": "2024-12-10",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "milesweb-tools",
+"installs": 10000,
+"updated": "2025-07-25",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "animated-typing-effect",
+"installs": 10000,
+"updated": "2023-10-26",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "wp-jalali",
+"installs": 10000,
+"updated": "2017-11-28",
+"tested": "4.6.30",
+"needs": []
+},
+{
+"slug": "custom-icons-for-elementor",
+"installs": 10000,
+"updated": "2024-10-28",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "adjust-admin-categories",
+"installs": 10000,
+"updated": "2022-06-27",
+"tested": "6.0.0",
+"needs": []
+},
+{
+"slug": "sticky-side-buttons",
+"installs": 10000,
+"updated": "2025-07-02",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "breadcrumb-trail",
+"installs": 10000,
+"updated": "2017-11-28",
+"tested": "4.8.35",
+"needs": []
+},
+{
+"slug": "search-meter",
+"installs": 10000,
+"updated": "2025-12-03",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "yet-another-stars-rating",
+"installs": 10000,
+"updated": "2025-04-10",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-favicon-remover",
+"installs": 10000,
+"updated": "2025-11-22",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "nd-elements",
+"installs": 10000,
+"updated": "2024-12-04",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "meks-easy-social-share",
+"installs": 10000,
+"updated": "2024-07-29",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "pantheon-advanced-page-cache",
+"installs": 10000,
+"updated": "2025-12-16",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "meks-easy-ads-widget",
+"installs": 10000,
+"updated": "2024-07-25",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "counter-number-showcase",
+"installs": 10000,
+"updated": "2024-12-26",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "advanced-tinymce-configuration",
+"installs": 10000,
+"updated": "2023-04-10",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "posts-in-page",
+"installs": 10000,
+"updated": "2019-05-13",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "lightweight-grid-columns",
+"installs": 10000,
+"updated": "2019-03-14",
+"tested": "5.1.29",
+"needs": []
+},
+{
+"slug": "add-admin-css",
+"installs": 10000,
+"updated": "2025-12-08",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "uber-login-logo",
+"installs": 10000,
+"updated": "2017-11-28",
+"tested": "4.0.38",
+"needs": []
+},
+{
+"slug": "simple-map",
+"installs": 10000,
+"updated": "2018-03-11",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "wp-notification-bars",
+"installs": 10000,
+"updated": "2022-02-28",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "wp-tab-widget",
+"installs": 10000,
+"updated": "2022-01-26",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "disable-theme-and-plugin-auto-update-emails",
+"installs": 10000,
+"updated": "2023-10-24",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "lockdown-wp-admin",
+"installs": 10000,
+"updated": "2017-11-28",
+"tested": "4.3.34",
+"needs": []
+},
+{
+"slug": "wp-less",
+"installs": 10000,
+"updated": "2025-05-14",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "tag-pages",
+"installs": 10000,
+"updated": "2022-06-24",
+"tested": "6.0.0",
+"needs": []
+},
+{
+"slug": "robots-txt-editor",
+"installs": 10000,
+"updated": "2021-01-16",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "bulk-post-update-date",
+"installs": 10000,
+"updated": "2024-08-02",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "typekit-fonts-for-wordpress",
+"installs": 10000,
+"updated": "2024-07-17",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "no-page-comment",
+"installs": 10000,
+"updated": "2025-11-17",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "parent-category-toggler",
+"installs": 10000,
+"updated": "2017-11-28",
+"tested": "4.8.35",
+"needs": []
+},
+{
+"slug": "show-hidecollapse-expand",
+"installs": 10000,
+"updated": "2023-03-19",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "public-post-preview-configurator",
+"installs": 10000,
+"updated": "2021-09-23",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "zopim-live-chat",
+"installs": 10000,
+"updated": "2020-08-20",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "blog-designer",
+"installs": 10000,
+"updated": "2024-08-12",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "g-meta-keywords",
+"installs": 10000,
+"updated": "2019-06-19",
+"tested": "5.1.29",
+"needs": []
+},
+{
+"slug": "redirect-404-error-page-to-homepage-or-custom-page",
+"installs": 10000,
+"updated": "2025-03-18",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "video-user-manuals",
+"installs": 10000,
+"updated": "2019-06-02",
+"tested": "5.1.29",
+"needs": []
+},
+{
+"slug": "sticky-header-oceanwp",
+"installs": 10000,
+"updated": "2021-10-22",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "yandex-metrika",
+"installs": 10000,
+"updated": "2017-11-28",
+"tested": "4.6.30",
+"needs": []
+},
+{
+"slug": "wc-password-strength-settings",
+"installs": 10000,
+"updated": "2023-10-11",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "wp-security-hardening",
+"installs": 10000,
+"updated": "2024-09-13",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "shortcode-ui",
+"installs": 10000,
+"updated": "2019-01-16",
+"tested": "5.0.32",
+"needs": []
+},
+{
+"slug": "wp-content-copy-protection",
+"installs": 10000,
+"updated": "2023-06-27",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "responsive-lightbox-lite",
+"installs": 10000,
+"updated": "2025-08-08",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "reftagger",
+"installs": 10000,
+"updated": "2025-12-22",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "woocommerce-pagseguro",
+"installs": 10000,
+"updated": "2020-08-10",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "auth0",
+"installs": 10000,
+"updated": "2024-07-12",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "meks-themeforest-smart-widget",
+"installs": 10000,
+"updated": "2024-07-23",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "bootstrap-for-contact-form-7",
+"installs": 10000,
+"updated": "2018-05-24",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "disable-cart-fragments",
+"installs": 10000,
+"updated": "2025-09-01",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "cresta-whatsapp-chat",
+"installs": 10000,
+"updated": "2025-12-12",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "use-google-libraries",
+"installs": 10000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "multiple-domain",
+"installs": 10000,
+"updated": "2021-04-11",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "related-posts-flatsome",
+"installs": 10000,
+"updated": "2022-08-22",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "wp-font-awesome",
+"installs": 10000,
+"updated": "2024-07-09",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "search-by-sku-for-woocommerce",
+"installs": 10000,
+"updated": "2021-07-16",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "social-icons",
+"installs": 10000,
+"updated": "2021-02-08",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "popup-trigger-url-for-elementor-pro",
+"installs": 10000,
+"updated": "2020-06-16",
+"tested": "5.4.26",
+"needs": []
+},
+{
+"slug": "dashboard-notepad",
+"installs": 9000,
+"updated": "2017-07-30",
+"tested": "4.1.42",
+"needs": []
+},
+{
+"slug": "meks-time-ago",
+"installs": 9000,
+"updated": "2025-12-04",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "ultimate-posts-widget",
+"installs": 9000,
+"updated": "2024-07-17",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "ot-flatsome-vertical-menu",
+"installs": 9000,
+"updated": "2020-06-17",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "fathom-analytics",
+"installs": 9000,
+"updated": "2025-11-18",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "bb-header-footer",
+"installs": 9000,
+"updated": "2025-06-19",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "tc-custom-javascript",
+"installs": 9000,
+"updated": "2023-02-24",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "woocommerce-colors",
+"installs": 9000,
+"updated": "2020-08-27",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "simple-full-screen-background-image",
+"installs": 9000,
+"updated": "2023-03-29",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "gravity-forms-no-captcha-recaptcha",
+"installs": 9000,
+"updated": "2017-11-28",
+"tested": "4.0.0",
+"needs": []
+},
+{
+"slug": "genesis-columns-advanced",
+"installs": 9000,
+"updated": "2024-06-23",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "crelly-slider",
+"installs": 9000,
+"updated": "2025-01-02",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "acf-theme-code",
+"installs": 9000,
+"updated": "2023-11-28",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "contact-form-7-success-page-redirects",
+"installs": 9000,
+"updated": "2017-11-28",
+"tested": "4.2.39",
+"needs": []
+},
+{
+"slug": "cyclone-demo-importer",
+"installs": 9000,
+"updated": "2024-06-18",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "create-and-assign-categories-for-pages",
+"installs": 9000,
+"updated": "2024-01-19",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "disable-real-mime-check",
+"installs": 9000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "woocommerce-grid-list-toggle",
+"installs": 9000,
+"updated": "2018-05-11",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "scroll-back-to-top",
+"installs": 9000,
+"updated": "2017-11-28",
+"tested": "4.2.39",
+"needs": []
+},
+{
+"slug": "custom-post-template",
+"installs": 9000,
+"updated": "2017-11-28",
+"tested": "3.4.2",
+"needs": []
+},
+{
+"slug": "rest-api",
+"installs": 9000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "wp-fingerprint",
+"installs": 9000,
+"updated": "2025-09-03",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "the-paste",
+"installs": 9000,
+"updated": "2025-12-05",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "youtube-embed",
+"installs": 9000,
+"updated": "2025-04-18",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "allow-multiple-accounts",
+"installs": 9000,
+"updated": "2017-11-28",
+"tested": "4.2.39",
+"needs": []
+},
+{
+"slug": "advanced-image-styles",
+"installs": 9000,
+"updated": "2018-02-10",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "coupon-generator-for-woocommerce",
+"installs": 9000,
+"updated": "2025-04-03",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "toggle-wpautop",
+"installs": 9000,
+"updated": "2021-04-07",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "wp-change-default-from-email",
+"installs": 8000,
+"updated": "2024-06-23",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "events-tracker-for-elementor",
+"installs": 8000,
+"updated": "2025-04-18",
+"tested": "6.8.13",
+"needs": [
+"elementor"
+]
+},
+{
+"slug": "block-builder",
+"installs": 8000,
+"updated": "2024-11-26",
+"tested": "6.7.12",
+"needs": [
+"elementor"
+]
+},
+{
+"slug": "woocommerce-shortcodes",
+"installs": 8000,
+"updated": "2020-08-27",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "wp-recaptcha-integration",
+"installs": 8000,
+"updated": "2025-10-29",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wpsimpletools-disable-comments",
+"installs": 8000,
+"updated": "2021-04-14",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "yourchannel",
+"installs": 8000,
+"updated": "2024-08-23",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "cachify",
+"installs": 8000,
+"updated": "2025-06-20",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-realtime-sitemap",
+"installs": 8000,
+"updated": "2017-11-28",
+"tested": "4.8.35",
+"needs": []
+},
+{
+"slug": "addonskit-for-elementor",
+"installs": 8000,
+"updated": "2025-11-27",
+"tested": "6.8.13",
+"needs": [
+"directorist",
+"elementor"
+]
+},
+{
+"slug": "canonical-seo",
+"installs": 8000,
+"updated": "2025-02-11",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "homepage-control",
+"installs": 8000,
+"updated": "2020-08-27",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "qty-increment-buttons-for-woocommerce",
+"installs": 8000,
+"updated": "2020-08-21",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "wp-help",
+"installs": 8000,
+"updated": "2024-04-20",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "wp-redis",
+"installs": 8000,
+"updated": "2025-12-11",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "woo-custom-add-to-cart-button",
+"installs": 8000,
+"updated": "2025-03-24",
+"tested": "6.7.12",
+"needs": [
+"woocommerce"
+]
+},
+{
+"slug": "woo-advanced-discounts",
+"installs": 8000,
+"updated": "2025-03-27",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "wpml-widgets",
+"installs": 8000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "taxonomy-images",
+"installs": 8000,
+"updated": "2024-02-15",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "filenames-to-latin",
+"installs": 8000,
+"updated": "2020-08-09",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "video-background",
+"installs": 8000,
+"updated": "2024-05-07",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "image-carousel-divi",
+"installs": 8000,
+"updated": "2025-07-20",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "twitter",
+"installs": 8000,
+"updated": "2019-07-24",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "simple-post-type-permalinks",
+"installs": 8000,
+"updated": "2019-06-04",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "wp-editor-widget",
+"installs": 8000,
+"updated": "2020-11-07",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "timeline-express",
+"installs": 8000,
+"updated": "2023-03-22",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "semrush-seo-writing-assistant",
+"installs": 8000,
+"updated": "2025-12-22",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "autologin-links",
+"installs": 8000,
+"updated": "2021-02-24",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "bulk-move",
+"installs": 8000,
+"updated": "2024-01-28",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "weather-atlas",
+"installs": 8000,
+"updated": "2025-07-04",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "delete-pending-comments",
+"installs": 7000,
+"updated": "2024-01-28",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "replace-image",
+"installs": 7000,
+"updated": "2024-08-12",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "ah-display-widgets",
+"installs": 7000,
+"updated": "2018-10-29",
+"tested": "5.0.32",
+"needs": []
+},
+{
+"slug": "sinatra-core",
+"installs": 7000,
+"updated": "2023-08-30",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "advanced-custom-fields-nav-menu-field",
+"installs": 7000,
+"updated": "2017-11-28",
+"tested": "4.0.38",
+"needs": []
+},
+{
+"slug": "max-upload-filesize",
+"installs": 7000,
+"updated": "2019-12-07",
+"tested": "5.3.28",
+"needs": []
+},
+{
+"slug": "categorytinymce",
+"installs": 7000,
+"updated": "2020-12-18",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "superb-helper",
+"installs": 7000,
+"updated": "2025-11-26",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "typepad-emoji-for-tinymce",
+"installs": 7000,
+"updated": "2017-11-28",
+"tested": "3.9.40",
+"needs": []
+},
+{
+"slug": "sold-out-badge-for-woocommerce",
+"installs": 7000,
+"updated": "2023-05-30",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "recaptcha-in-wp-comments-form",
+"installs": 7000,
+"updated": "2019-04-22",
+"tested": "5.1.29",
+"needs": []
+},
+{
+"slug": "rest-api-oauth1",
+"installs": 7000,
+"updated": "2024-08-05",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "exclude-pages-from-menu",
+"installs": 7000,
+"updated": "2021-03-14",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "exploit-scanner",
+"installs": 7000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "autoclear-autoptimize-cache",
+"installs": 7000,
+"updated": "2021-08-22",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "wp-megamenu",
+"installs": 7000,
+"updated": "2021-11-03",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "international-telephone-input-for-contact-form-7",
+"installs": 7000,
+"updated": "2022-02-21",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "theme-junkie-custom-css",
+"installs": 7000,
+"updated": "2022-10-26",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "post-date-randomizer",
+"installs": 7000,
+"updated": "2025-04-06",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "acf-qtranslate",
+"installs": 7000,
+"updated": "2018-10-26",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "longer-permalinks",
+"installs": 7000,
+"updated": "2025-09-21",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "template-kit-export",
+"installs": 7000,
+"updated": "2024-08-01",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "wp-fail2ban-redux",
+"installs": 7000,
+"updated": "2025-05-27",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "rich-contact-widget",
+"installs": 7000,
+"updated": "2017-11-28",
+"tested": "4.8.35",
+"needs": []
+},
+{
+"slug": "widgets-in-menu",
+"installs": 7000,
+"updated": "2018-06-27",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "wp-rest-api-controller",
+"installs": 7000,
+"updated": "2023-03-22",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "http-https-remover",
+"installs": 7000,
+"updated": "2024-07-17",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "wp-custom-cursors",
+"installs": 7000,
+"updated": "2024-03-03",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "hotline-phone-ring",
+"installs": 7000,
+"updated": "2021-06-02",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "hbagency",
+"installs": 7000,
+"updated": "2024-12-10",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "showid-for-postpagecategorytagcomment",
+"installs": 7000,
+"updated": "2023-09-26",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "flexible-posts-widget",
+"installs": 7000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "really-simple-click-to-call",
+"installs": 7000,
+"updated": "2019-05-31",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "remove-xmlrpc-pingback-ping",
+"installs": 7000,
+"updated": "2023-07-24",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "get-the-image",
+"installs": 7000,
+"updated": "2017-11-28",
+"tested": "4.8.35",
+"needs": []
+},
+{
+"slug": "classic-menu-block",
+"installs": 7000,
+"updated": "2024-04-24",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "flexslider-hg",
+"installs": 7000,
+"updated": "2021-03-30",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "wp-persian",
+"installs": 7000,
+"updated": "2020-09-11",
+"tested": "5.3.28",
+"needs": []
+},
+{
+"slug": "gtmetrix-for-wordpress",
+"installs": 7000,
+"updated": "2023-08-25",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "ip-geo-block",
+"installs": 7000,
+"updated": "2019-01-22",
+"tested": "5.0.32",
+"needs": []
+},
+{
+"slug": "ajax-cart-autoupdate-for-woocommerce",
+"installs": 7000,
+"updated": "2021-03-30",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "wp-mailto-links",
+"installs": 7000,
+"updated": "2023-09-22",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "chl-change-html-lang",
+"installs": 7000,
+"updated": "2024-05-17",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "formcraft-recaptcha",
+"installs": 7000,
+"updated": "2024-02-21",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "user-roles-and-capabilities",
+"installs": 7000,
+"updated": "2021-05-09",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "zippy",
+"installs": 7000,
+"updated": "2025-09-30",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "fix-another-update-in-progress",
+"installs": 7000,
+"updated": "2023-05-13",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "announce-from-the-dashboard",
+"installs": 7000,
+"updated": "2024-03-30",
+"tested": "4.3.34",
+"needs": []
+},
+{
+"slug": "alx-extensions",
+"installs": 7000,
+"updated": "2025-04-05",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "reorder-post-within-categories",
+"installs": 7000,
+"updated": "2023-12-08",
+"tested": "6.3.0",
+"needs": []
+},
+{
+"slug": "mouseflow-for-wordpress",
+"installs": 6000,
+"updated": "2023-09-26",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "algori-pdf-viewer",
+"installs": 6000,
+"updated": "2024-11-07",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "fully-background-manager",
+"installs": 6000,
+"updated": "2023-02-08",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "spice-post-slider",
+"installs": 6000,
+"updated": "2025-11-21",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "jquery-manager",
+"installs": 6000,
+"updated": "2020-07-20",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "qubely",
+"installs": 6000,
+"updated": "2025-03-10",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "custom-meta-widget",
+"installs": 6000,
+"updated": "2018-02-09",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "wp-subscribe",
+"installs": 6000,
+"updated": "2022-05-10",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "redirector",
+"installs": 6000,
+"updated": "2017-11-28",
+"tested": "3.6.1",
+"needs": []
+},
+{
+"slug": "multi-image-metabox",
+"installs": 6000,
+"updated": "2017-11-28",
+"tested": "3.5.2",
+"needs": []
+},
+{
+"slug": "menu-ordering-reservations",
+"installs": 6000,
+"updated": "2025-04-14",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "leira-letter-avatar",
+"installs": 6000,
+"updated": "2025-12-18",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "youtube-widget-responsive",
+"installs": 6000,
+"updated": "2024-07-02",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "delete-me",
+"installs": 6000,
+"updated": "2024-06-02",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "genesis-featured-page-advanced",
+"installs": 6000,
+"updated": "2024-06-23",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "bwp-minify",
+"installs": 6000,
+"updated": "2017-11-28",
+"tested": "4.0.38",
+"needs": []
+},
+{
+"slug": "js-composer-qtranslate-x",
+"installs": 6000,
+"updated": "2017-11-28",
+"tested": "4.1.42",
+"needs": []
+},
+{
+"slug": "mihdan-elementor-yandex-maps",
+"installs": 6000,
+"updated": "2025-10-16",
+"tested": "6.8.13",
+"needs": [
+"elementor"
+]
+},
+{
+"slug": "conditional-widgets",
+"installs": 6000,
+"updated": "2025-02-13",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "parsi-font",
+"installs": 6000,
+"updated": "2023-04-23",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "who-stole-the-text-justify-button",
+"installs": 6000,
+"updated": "2019-10-23",
+"tested": "5.3.28",
+"needs": []
+},
+{
+"slug": "wp-job-manager-locations",
+"installs": 6000,
+"updated": "2025-11-18",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "livejournal-importer",
+"installs": 6000,
+"updated": "2014-10-16",
+"tested": "4.1.42",
+"needs": []
+},
+{
+"slug": "easy-add-thumbnail",
+"installs": 6000,
+"updated": "2023-10-05",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "jetwoo-widgets-for-elementor",
+"installs": 6000,
+"updated": "2025-04-18",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "sns-count-cache",
+"installs": 6000,
+"updated": "2019-06-06",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "ga-germanized",
+"installs": 6000,
+"updated": "2025-11-06",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "booster-extension",
+"installs": 6000,
+"updated": "2024-04-26",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "remove-widget-titles",
+"installs": 6000,
+"updated": "2017-11-28",
+"tested": "4.8.35",
+"needs": []
+},
+{
+"slug": "easy-custom-auto-excerpt",
+"installs": 6000,
+"updated": "2024-04-16",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "addon-so-widgets-bundle",
+"installs": 6000,
+"updated": "2019-10-21",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "faq-schema-for-pages-and-posts",
+"installs": 6000,
+"updated": "2022-02-21",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "mechanic-visitor-counter",
+"installs": 6000,
+"updated": "2021-01-02",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "contentprotector",
+"installs": 6000,
+"updated": "2025-01-07",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "theme-test-drive",
+"installs": 6000,
+"updated": "2017-11-28",
+"tested": "4.3.34",
+"needs": []
+},
+{
+"slug": "child-themify",
+"installs": 6000,
+"updated": "2018-01-30",
+"tested": "4.8.35",
+"needs": []
+},
+{
+"slug": "last-modified-timestamp",
+"installs": 6000,
+"updated": "2025-08-16",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "add-logo-to-admin",
+"installs": 6000,
+"updated": "2017-11-28",
+"tested": "4.3.34",
+"needs": []
+},
+{
+"slug": "team-builder",
+"installs": 6000,
+"updated": "2025-10-15",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "maven-algolia",
+"installs": 6000,
+"updated": "2014-07-08",
+"tested": "3.9.40",
+"needs": []
+},
+{
+"slug": "events-addon-for-elementor",
+"installs": 6000,
+"updated": "2025-08-28",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "slate-admin-theme",
+"installs": 6000,
+"updated": "2022-01-31",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "boostify-header-footer-builder",
+"installs": 6000,
+"updated": "2025-03-04",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "options-importer",
+"installs": 6000,
+"updated": "2023-03-03",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "wp-theme-test",
+"installs": 6000,
+"updated": "2022-02-24",
+"tested": "5.9.0",
+"needs": []
+},
+{
+"slug": "admin-locale",
+"installs": 6000,
+"updated": "2012-10-21",
+"tested": "3.4.2",
+"needs": []
+},
+{
+"slug": "redirect-404-error-page-to-homepage",
+"installs": 6000,
+"updated": "2021-03-27",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "404-redirection",
+"installs": 6000,
+"updated": "2017-11-28",
+"tested": "4.3.34",
+"needs": []
+},
+{
+"slug": "wp-remove-category-base",
+"installs": 6000,
+"updated": "2017-11-28",
+"tested": "4.2.39",
+"needs": []
+},
+{
+"slug": "coming-soon-wp",
+"installs": 6000,
+"updated": "2024-03-19",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "ios-images-fixer",
+"installs": 6000,
+"updated": "2024-06-12",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "superb-recent-posts-with-thumbnail-images",
+"installs": 6000,
+"updated": "2025-11-26",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "acf-rgba-color-picker",
+"installs": 6000,
+"updated": "2024-12-22",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "xt-visitor-counter",
+"installs": 6000,
+"updated": "2023-01-31",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "smooth-scroll-up",
+"installs": 6000,
+"updated": "2019-01-18",
+"tested": "5.0.32",
+"needs": []
+},
+{
+"slug": "automatic-copyright-year",
+"installs": 6000,
+"updated": "2019-07-22",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "arconix-faq",
+"installs": 6000,
+"updated": "2025-06-10",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-snow-effect",
+"installs": 6000,
+"updated": "2025-12-05",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "givewp-donation-widgets-for-elementor",
+"installs": 6000,
+"updated": "2025-07-16",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "admin-bar-position",
+"installs": 6000,
+"updated": "2023-04-03",
+"tested": "6.2.0",
+"needs": []
+},
+{
+"slug": "prepare-new-version",
+"installs": 6000,
+"updated": "2014-09-09",
+"tested": "4.0.38",
+"needs": []
+},
+{
+"slug": "crazyegg-heatmap-tracking",
+"installs": 6000,
+"updated": "2024-11-08",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "primary-addon-for-elementor",
+"installs": 6000,
+"updated": "2025-04-02",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "simple-iframe",
+"installs": 6000,
+"updated": "2024-06-09",
+"tested": "6.6.0",
+"needs": []
+},
+{
+"slug": "woo-order-test",
+"installs": 5000,
+"updated": "2025-07-08",
+"tested": "6.8.13",
+"needs": [
+"woocommerce"
+]
+},
+{
+"slug": "editorplus",
+"installs": 5000,
+"updated": "2023-11-09",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "favhero-favicon-generator",
+"installs": 5000,
+"updated": "2022-05-16",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "logo-carousel-slider",
+"installs": 5000,
+"updated": "2021-10-19",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "rest-api-meta-support",
+"installs": 5000,
+"updated": "2020-05-29",
+"tested": "5.4.26",
+"needs": []
+},
+{
+"slug": "elements-plus",
+"installs": 5000,
+"updated": "2025-09-15",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "portfolio-wp",
+"installs": 5000,
+"updated": "2025-08-12",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-responsive-table",
+"installs": 5000,
+"updated": "2021-01-16",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "analytics-cat",
+"installs": 5000,
+"updated": "2024-12-05",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "sticky-posts-switch",
+"installs": 5000,
+"updated": "2022-07-29",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "sf-move-login",
+"installs": 5000,
+"updated": "2025-12-02",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "nav-menu-images",
+"installs": 5000,
+"updated": "2017-11-28",
+"tested": "4.6.30",
+"needs": []
+},
+{
+"slug": "version-control-for-jquery",
+"installs": 5000,
+"updated": "2024-12-01",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "simple-website-redirect",
+"installs": 5000,
+"updated": "2025-03-15",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "themezee-toolkit",
+"installs": 5000,
+"updated": "2021-06-06",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "super-simple-site-offline-beta",
+"installs": 5000,
+"updated": "2022-08-04",
+"tested": false,
+"needs": []
+},
+{
+"slug": "rebusted",
+"installs": 5000,
+"updated": "2024-10-10",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "configure-smtp",
+"installs": 5000,
+"updated": "2024-07-22",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "root-relative-urls",
+"installs": 5000,
+"updated": "2017-11-28",
+"tested": "3.5.2",
+"needs": []
+},
+{
+"slug": "magic-liquidizer-responsive-table",
+"installs": 5000,
+"updated": "2019-11-18",
+"tested": "5.3.28",
+"needs": []
+},
+{
+"slug": "polylang-theme-strings",
+"installs": 5000,
+"updated": "2018-08-15",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "widget-visibility-without-jetpack",
+"installs": 5000,
+"updated": "2017-11-28",
+"tested": "4.4.34",
+"needs": []
+},
+{
+"slug": "wp-paint",
+"installs": 5000,
+"updated": "2022-01-25",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "ambrosite-nextprevious-post-link-plus",
+"installs": 5000,
+"updated": "2017-11-28",
+"tested": "3.3.2",
+"needs": []
+},
+{
+"slug": "states-cities-and-places-for-woocommerce",
+"installs": 5000,
+"updated": "2022-02-21",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "disable-author-pages",
+"installs": 5000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "gateway-aqayepardakht-for-woocommerce",
+"installs": 5000,
+"updated": "2025-01-17",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "optimize-images-resizing",
+"installs": 5000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "sportspress-for-soccer",
+"installs": 5000,
+"updated": "2020-08-27",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "cestina-zalomeni-radku",
+"installs": 5000,
+"updated": "2023-03-27",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "wp-seo-html-sitemap",
+"installs": 5000,
+"updated": "2017-11-28",
+"tested": "4.4.34",
+"needs": []
+},
+{
+"slug": "email-before-download",
+"installs": 5000,
+"updated": "2024-06-17",
+"tested": false,
+"needs": []
+},
+{
+"slug": "link-juice-optimizer",
+"installs": 5000,
+"updated": "2024-01-16",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "embed-google-fonts",
+"installs": 5000,
+"updated": "2024-05-02",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "disable-cart-page-for-woocommerce",
+"installs": 5000,
+"updated": "2024-10-29",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "auto-image-alt",
+"installs": 5000,
+"updated": "2019-05-15",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "wp-google-search",
+"installs": 5000,
+"updated": "2022-08-03",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "front-page-category",
+"installs": 5000,
+"updated": "2024-01-30",
+"tested": "6.5.0",
+"needs": []
+},
+{
+"slug": "native-lazyload",
+"installs": 5000,
+"updated": "2019-12-06",
+"tested": "5.3.28",
+"needs": []
+},
+{
+"slug": "lead-call-buttons",
+"installs": 5000,
+"updated": "2021-01-05",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "lwscache",
+"installs": 5000,
+"updated": "2025-08-28",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "proofreading",
+"installs": 5000,
+"updated": "2025-01-16",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "allow-webp-image",
+"installs": 5000,
+"updated": "2022-01-31",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "toolkit-for-envato",
+"installs": 5000,
+"updated": "2021-04-26",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "bkash",
+"installs": 5000,
+"updated": "2024-10-17",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "wt-yandex-metrika",
+"installs": 5000,
+"updated": "2020-05-25",
+"tested": "5.4.26",
+"needs": []
+},
+{
+"slug": "luckywp-acf-menu-field",
+"installs": 5000,
+"updated": "2025-06-10",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "manage-xml-rpc",
+"installs": 5000,
+"updated": "2024-12-02",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "toolbar-publish-button",
+"installs": 5000,
+"updated": "2021-08-28",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "intercom",
+"installs": 5000,
+"updated": "2025-04-16",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "wp-magazine-modules-lite",
+"installs": 5000,
+"updated": "2025-04-21",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "userheat",
+"installs": 5000,
+"updated": "2024-04-01",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "vlibras-widget",
+"installs": 5000,
+"updated": "2020-04-07",
+"tested": "5.3.28",
+"needs": []
+},
+{
+"slug": "captcha-them-all",
+"installs": 5000,
+"updated": "2023-12-20",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "admin-taxonomy-filter",
+"installs": 5000,
+"updated": "2025-10-06",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "category-checklist-tree",
+"installs": 5000,
+"updated": "2017-11-28",
+"tested": "3.7.41",
+"needs": []
+},
+{
+"slug": "wp-job-manager-contact-listing",
+"installs": 5000,
+"updated": "2024-03-29",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "pearl-header-builder",
+"installs": 5000,
+"updated": "2025-08-19",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "import-html-pages",
+"installs": 5000,
+"updated": "2017-11-28",
+"tested": "4.6.30",
+"needs": []
+},
+{
+"slug": "wp-colorbox",
+"installs": 5000,
+"updated": "2025-08-16",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "soundcloud-shortcode",
+"installs": 5000,
+"updated": "2024-03-28",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "wp-comment-policy-checkbox",
+"installs": 5000,
+"updated": "2024-07-06",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "native-emoji",
+"installs": 5000,
+"updated": "2018-06-25",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "true-lazy-analytics",
+"installs": 4000,
+"updated": "2025-08-04",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-smart-preloader",
+"installs": 4000,
+"updated": "2024-10-27",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "custom-links-in-elementor-image-carousel",
+"installs": 4000,
+"updated": "2022-11-09",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "hide-updates",
+"installs": 4000,
+"updated": "2024-03-19",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "one-click-close-comments",
+"installs": 4000,
+"updated": "2025-04-17",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "multiple-featured-images",
+"installs": 4000,
+"updated": "2020-08-20",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "wp-mobile-detect",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "4.2.39",
+"needs": []
+},
+{
+"slug": "list-pages-shortcode",
+"installs": 4000,
+"updated": "2023-02-21",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "sparkle-demo-importer",
+"installs": 4000,
+"updated": "2024-06-20",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "convertbox-auto-embed",
+"installs": 4000,
+"updated": "2024-10-24",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "forms-3rdparty-integration",
+"installs": 4000,
+"updated": "2019-09-09",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "avatar-manager",
+"installs": 4000,
+"updated": "2021-02-02",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "call-now-and-chat-buttons",
+"installs": 4000,
+"updated": "2024-11-20",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "custom-related-products-for-woocommerce",
+"installs": 4000,
+"updated": "2025-09-04",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "shortcode-elementor",
+"installs": 4000,
+"updated": "2025-10-09",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "bst-dsgvo-cookie",
+"installs": 4000,
+"updated": "2021-09-19",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "youtube-channel",
+"installs": 4000,
+"updated": "2025-02-08",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "simple-redirect",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "turn-rank-math-faq-block-to-accordion",
+"installs": 4000,
+"updated": "2024-05-21",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "psn-pagespeed-ninja",
+"installs": 4000,
+"updated": "2024-09-26",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "wp-mailfrom-ii",
+"installs": 4000,
+"updated": "2020-12-19",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "child-pages-shortcode",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "4.2.39",
+"needs": []
+},
+{
+"slug": "wp-mail-returnpath",
+"installs": 4000,
+"updated": "2023-12-11",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "continue-shopping-for-woocommerce",
+"installs": 4000,
+"updated": "2025-09-05",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wordpress-reset",
+"installs": 4000,
+"updated": "2025-10-17",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-smartcrop",
+"installs": 4000,
+"updated": "2024-09-13",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "wp-google-analytics-events",
+"installs": 4000,
+"updated": "2024-04-02",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "custom-shortcodes",
+"installs": 4000,
+"updated": "2009-04-04",
+"tested": "2.7",
+"needs": []
+},
+{
+"slug": "chatbase",
+"installs": 4000,
+"updated": "2025-03-03",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "remove-taxonomy-base-slug",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "3.9.40",
+"needs": []
+},
+{
+"slug": "auto-copyright-year-updater",
+"installs": 4000,
+"updated": "2024-07-10",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "google-analytics-opt-out",
+"installs": 4000,
+"updated": "2023-06-30",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "sql-buddy",
+"installs": 4000,
+"updated": "2025-06-16",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "jquery-lightbox-for-native-galleries",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "3.4.2",
+"needs": []
+},
+{
+"slug": "podcast-subscribe-buttons",
+"installs": 4000,
+"updated": "2025-10-13",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "storefront-product-sharing",
+"installs": 4000,
+"updated": "2020-08-27",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "wppao-sitemap",
+"installs": 4000,
+"updated": "2020-05-26",
+"tested": "5.4.26",
+"needs": []
+},
+{
+"slug": "contact-form-7-modules",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "wp-post-branches",
+"installs": 4000,
+"updated": "2018-04-25",
+"tested": "4.6.30",
+"needs": []
+},
+{
+"slug": "cf7-polylang",
+"installs": 4000,
+"updated": "2023-12-13",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "google-drive-embedder",
+"installs": 4000,
+"updated": "2025-05-09",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "support-webp",
+"installs": 4000,
+"updated": "2025-10-19",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "hide-featured-image-on-all-single-pagepost",
+"installs": 4000,
+"updated": "2022-02-04",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "advanced-css-editor",
+"installs": 4000,
+"updated": "2019-05-12",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "custom-user-profile-photo",
+"installs": 4000,
+"updated": "2017-05-24",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "remove-ip",
+"installs": 4000,
+"updated": "2015-12-22",
+"tested": "4.4.34",
+"needs": []
+},
+{
+"slug": "hide-admin-toolbar",
+"installs": 4000,
+"updated": "2023-11-26",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "author-category",
+"installs": 4000,
+"updated": "2016-12-11",
+"tested": "4.7.0",
+"needs": []
+},
+{
+"slug": "acf-autosize",
+"installs": 4000,
+"updated": "2022-01-28",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "acf-columns",
+"installs": 4000,
+"updated": "2024-12-22",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "news-ticker-widget-for-elementor",
+"installs": 4000,
+"updated": "2025-12-10",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "marker-io",
+"installs": 4000,
+"updated": "2025-12-18",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "recent-posts-by-category-widget",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "4.2.39",
+"needs": []
+},
+{
+"slug": "fancy-elementor-flipbox",
+"installs": 4000,
+"updated": "2025-05-11",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "otf-regenerate-thumbnails",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "4.1.42",
+"needs": []
+},
+{
+"slug": "dco-insert-analytics-code",
+"installs": 4000,
+"updated": "2021-07-28",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "woo-instamojo",
+"installs": 4000,
+"updated": "2024-05-06",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "custom-share-buttons-with-floating-sidebar",
+"installs": 4000,
+"updated": "2023-09-27",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "rel-nofollow-checkbox",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "the-events-calendar-category-colors",
+"installs": 4000,
+"updated": "2025-09-16",
+"tested": "6.7.12",
+"needs": [
+"the-events-calendar"
+]
+},
+{
+"slug": "html-after-url",
+"installs": 4000,
+"updated": "2023-11-26",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "disable-site",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "4.1.42",
+"needs": []
+},
+{
+"slug": "change-quantity-on-checkout-for-woocommerce",
+"installs": 4000,
+"updated": "2025-12-21",
+"tested": "6.9.12",
+"needs": [
+"woocommerce"
+]
+},
+{
+"slug": "no-captcha-recaptcha",
+"installs": 4000,
+"updated": "2020-04-15",
+"tested": "5.4.26",
+"needs": []
+},
+{
+"slug": "query-filter",
+"installs": 4000,
+"updated": "2015-07-25",
+"tested": "4.3.34",
+"needs": []
+},
+{
+"slug": "taxonomy-metadata",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "4.3.34",
+"needs": []
+},
+{
+"slug": "facebook-button-plugin",
+"installs": 4000,
+"updated": "2025-06-12",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "chat-me-now",
+"installs": 4000,
+"updated": "2021-05-22",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "companion-revision-manager",
+"installs": 4000,
+"updated": "2025-09-23",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "spreaker-shortcode",
+"installs": 4000,
+"updated": "2024-09-16",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "embed-code",
+"installs": 4000,
+"updated": "2021-08-04",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "carousel-without-jetpack",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "4.3.34",
+"needs": []
+},
+{
+"slug": "download-theme",
+"installs": 4000,
+"updated": "2025-04-23",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "ultimate-tag-cloud-widget",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "3.9.40",
+"needs": []
+},
+{
+"slug": "reusable-content-blocks",
+"installs": 4000,
+"updated": "2023-01-30",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "admin-collapse-subpages",
+"installs": 4000,
+"updated": "2019-07-09",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "rss-for-yandex-zen",
+"installs": 4000,
+"updated": "2025-05-19",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "pix-por-piggly",
+"installs": 4000,
+"updated": "2024-06-23",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "disable-new-user-notifications",
+"installs": 4000,
+"updated": "2021-07-19",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "revisionize",
+"installs": 4000,
+"updated": "2021-03-28",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "icon-widget",
+"installs": 4000,
+"updated": "2024-04-10",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "easy-facebook-like-box",
+"installs": 4000,
+"updated": "2024-05-29",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "remove-add-to-cart-woocommerce",
+"installs": 4000,
+"updated": "2025-10-24",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "push-notifications-by-larapush",
+"installs": 4000,
+"updated": "2025-06-02",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wenprise-pinyin-slug",
+"installs": 4000,
+"updated": "2025-02-03",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "restrict-widgets",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "find-my-blocks",
+"installs": 4000,
+"updated": "2024-11-13",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "privy-crm-integration",
+"installs": 4000,
+"updated": "2025-04-16",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "multifile-upload-field-for-contact-form-7",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "multifile-upload-field-for-contact-form-7",
+"installs": 4000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "jetgridbuilder",
+"installs": 4000,
+"updated": "2024-11-29",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "spice-social-share",
+"installs": 4000,
+"updated": "2025-01-01",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "simple-mathjax",
+"installs": 4000,
+"updated": "2025-09-10",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "rocket-maintenance-mode",
+"installs": 3000,
+"updated": "2024-03-18",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "ltrrtl-admin-content",
+"installs": 3000,
+"updated": "2024-07-06",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "audio-album",
+"installs": 3000,
+"updated": "2025-06-23",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "link-widget-title",
+"installs": 3000,
+"updated": "2022-11-14",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "wp-social-widget",
+"installs": 3000,
+"updated": "2025-05-25",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "inazo-flamingo-automatically-delete-old-messages",
+"installs": 3000,
+"updated": "2024-07-26",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "wpredesigned-beautiful-custom-admin-theme",
+"installs": 3000,
+"updated": "2019-06-07",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "simple-login-lockdown",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "3.5.2",
+"needs": []
+},
+{
+"slug": "remember-me-controls",
+"installs": 3000,
+"updated": "2024-09-04",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "kadence-woocommerce-elementor",
+"installs": 3000,
+"updated": "2025-10-23",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "wpupper-share-buttons",
+"installs": 3000,
+"updated": "2025-03-27",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "gravity-forms-css-ready-selector",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "3.5.2",
+"needs": []
+},
+{
+"slug": "spreadshop",
+"installs": 3000,
+"updated": "2024-02-08",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "enhance-wp-rocket-loadcss",
+"installs": 3000,
+"updated": "2023-04-01",
+"tested": false,
+"needs": []
+},
+{
+"slug": "marvy-animation-addons-for-elementor-lite",
+"installs": 3000,
+"updated": "2025-12-02",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "single-post-template",
+"installs": 3000,
+"updated": "2013-04-19",
+"tested": "3.6.1",
+"needs": []
+},
+{
+"slug": "change-last-modified-date",
+"installs": 3000,
+"updated": "2025-09-11",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "admin-color-schemes",
+"installs": 3000,
+"updated": "2022-01-31",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "birds-custom-login",
+"installs": 3000,
+"updated": "2020-04-01",
+"tested": "5.4.26",
+"needs": []
+},
+{
+"slug": "oembed-plus",
+"installs": 3000,
+"updated": "2021-07-15",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "responsive-image-maps",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "4.1.42",
+"needs": []
+},
+{
+"slug": "leadster-marketing-conversacional",
+"installs": 3000,
+"updated": "2024-11-26",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "simple-header-footer-html",
+"installs": 3000,
+"updated": "2020-08-06",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "uptolike-share",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "easy-remove-item-menu",
+"installs": 3000,
+"updated": "2021-01-10",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "login-security-solution",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "4.4.34",
+"needs": []
+},
+{
+"slug": "fancy-box",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "3.5.2",
+"needs": []
+},
+{
+"slug": "visual-editor-custom-buttons",
+"installs": 3000,
+"updated": "2023-05-26",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "drop-shadow-boxes",
+"installs": 3000,
+"updated": "2024-11-29",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "editor-full-width",
+"installs": 3000,
+"updated": "2020-08-04",
+"tested": "5.5.0",
+"needs": []
+},
+{
+"slug": "jc-submenu",
+"installs": 3000,
+"updated": "2020-08-17",
+"tested": "5.3.28",
+"needs": []
+},
+{
+"slug": "woo-title-limit",
+"installs": 3000,
+"updated": "2025-10-21",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "nav-menu-collapse",
+"installs": 3000,
+"updated": "2024-12-10",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "twitter-tweets",
+"installs": 3000,
+"updated": "2025-07-12",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "cf7-advance-security",
+"installs": 3000,
+"updated": "2025-07-09",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-miniaudioplayer",
+"installs": 3000,
+"updated": "2021-11-13",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "woocommerce-simple-registration",
+"installs": 3000,
+"updated": "2025-10-23",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "user-avatar",
+"installs": 3000,
+"updated": "2023-11-20",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "perfecty-push-notifications",
+"installs": 3000,
+"updated": "2025-09-04",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "360-image",
+"installs": 3000,
+"updated": "2024-12-24",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "preserve-editor-scroll-position",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "3.9.40",
+"needs": []
+},
+{
+"slug": "wp-hyper-response",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "3.1.4",
+"needs": []
+},
+{
+"slug": "themeinwp-import-companion",
+"installs": 3000,
+"updated": "2022-12-22",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "wp-hide-show-featured-image",
+"installs": 3000,
+"updated": "2025-07-22",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "simple-universal-google-analytics",
+"installs": 3000,
+"updated": "2023-03-30",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "timologia-for-woocommerce",
+"installs": 3000,
+"updated": "2022-11-12",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "organic-customizer-widgets",
+"installs": 3000,
+"updated": "2022-07-06",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "ads-txt-manager",
+"installs": 3000,
+"updated": "2025-05-09",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "simple-keyword-to-link",
+"installs": 3000,
+"updated": "2024-08-21",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "automatic-nbsp",
+"installs": 3000,
+"updated": "2019-04-11",
+"tested": "5.1.29",
+"needs": []
+},
+{
+"slug": "different-menus-in-different-pages",
+"installs": 3000,
+"updated": "2025-10-19",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "lh-archived-post-status",
+"installs": 3000,
+"updated": "2024-10-16",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "display-categories-widget",
+"installs": 3000,
+"updated": "2019-11-03",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "scrollup-master",
+"installs": 3000,
+"updated": "2025-04-15",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-links-page",
+"installs": 3000,
+"updated": "2025-12-04",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "wunderground",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "4.5.33",
+"needs": []
+},
+{
+"slug": "gutena-testimonial",
+"installs": 3000,
+"updated": "2025-12-18",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "travel-agency-companion",
+"installs": 3000,
+"updated": "2024-11-21",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "themify-icons",
+"installs": 3000,
+"updated": "2025-08-18",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "disable-gutenberg-blocks",
+"installs": 3000,
+"updated": "2021-10-26",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "image-widget-rb",
+"installs": 3000,
+"updated": "2025-09-25",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "thumbnail-upscale",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "4.6.30",
+"needs": []
+},
+{
+"slug": "code-widget",
+"installs": 3000,
+"updated": "2022-06-11",
+"tested": "6.1.0",
+"needs": []
+},
+{
+"slug": "gravity-forms-wcag-20-form-fields",
+"installs": 3000,
+"updated": "2019-04-24",
+"tested": "5.1.29",
+"needs": []
+},
+{
+"slug": "security-headers",
+"installs": 3000,
+"updated": "2019-02-26",
+"tested": "5.1.29",
+"needs": []
+},
+{
+"slug": "animentor-lottie-bodymovin-elementor",
+"installs": 3000,
+"updated": "2021-01-29",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "vanilla-pdf-embed",
+"installs": 3000,
+"updated": "2016-11-08",
+"tested": "4.5.0",
+"needs": []
+},
+{
+"slug": "preserved-html-editor-markup-plus",
+"installs": 3000,
+"updated": "2019-12-11",
+"tested": "5.3.28",
+"needs": []
+},
+{
+"slug": "simple-google-analytics",
+"installs": 3000,
+"updated": "2025-11-06",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "opml-importer",
+"installs": 3000,
+"updated": "2024-10-21",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "advanced-custom-field-repeater-collapser",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "4.3.34",
+"needs": []
+},
+{
+"slug": "pages-in-widgets",
+"installs": 3000,
+"updated": "2020-03-05",
+"tested": "5.3.28",
+"needs": []
+},
+{
+"slug": "wp-visitors-widget",
+"installs": 3000,
+"updated": "2023-06-20",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "luckywp-scripts-control",
+"installs": 3000,
+"updated": "2025-06-09",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "duplicate-widgets",
+"installs": 3000,
+"updated": "2018-06-24",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "save-with-keyboard",
+"installs": 3000,
+"updated": "2018-11-03",
+"tested": "5.0.32",
+"needs": []
+},
+{
+"slug": "wp-aparat",
+"installs": 3000,
+"updated": "2025-01-03",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "wp-emmet",
+"installs": 3000,
+"updated": "2015-02-24",
+"tested": "4.1.42",
+"needs": []
+},
+{
+"slug": "admin-tools",
+"installs": 3000,
+"updated": "2021-09-30",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "wp-cycle",
+"installs": 3000,
+"updated": "2012-08-15",
+"tested": "3.4.2",
+"needs": []
+},
+{
+"slug": "shortcodes-to-show-or-hide-content",
+"installs": 3000,
+"updated": "2019-10-01",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "elfsight-blocks",
+"installs": 3000,
+"updated": "2025-09-24",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "storefront-title-toggle",
+"installs": 3000,
+"updated": "2024-10-01",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "shk-hide-title",
+"installs": 3000,
+"updated": "2023-03-23",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "shortcode-gallery-for-matterport-showcase",
+"installs": 3000,
+"updated": "2024-06-06",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "wp-php-version-display",
+"installs": 3000,
+"updated": "2025-04-25",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-basic-auth",
+"installs": 3000,
+"updated": "2022-11-22",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "wpcc-seo-meta-keywords",
+"installs": 3000,
+"updated": "2025-04-04",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "modal-for-elementor",
+"installs": 3000,
+"updated": "2018-02-20",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "language-icons-flags-switcher",
+"installs": 3000,
+"updated": "2022-04-10",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "feature-a-page-widget",
+"installs": 3000,
+"updated": "2020-08-12",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "acf-repeater-flexible-content-collapser",
+"installs": 3000,
+"updated": "2024-12-22",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "athemes-toolbox",
+"installs": 3000,
+"updated": "2021-01-12",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "advanced-posts-per-page",
+"installs": 3000,
+"updated": "2012-07-18",
+"tested": "3.5.2",
+"needs": []
+},
+{
+"slug": "user-photo",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "4.6.30",
+"needs": []
+},
+{
+"slug": "simple-pin-it-for-pinterest",
+"installs": 3000,
+"updated": "2025-12-06",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "wp-nonstop-smushit",
+"installs": 3000,
+"updated": "2025-10-27",
+"tested": "6.8.13",
+"needs": [
+"wp-smushit"
+]
+},
+{
+"slug": "image-optimizer-wd",
+"installs": 3000,
+"updated": "2024-11-13",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "custom-category-templates",
+"installs": 3000,
+"updated": "2016-03-03",
+"tested": "4.4.34",
+"needs": []
+},
+{
+"slug": "add-on-contact-form-7-mailpoet",
+"installs": 3000,
+"updated": "2025-01-30",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "sf-taxonomy-thumbnail",
+"installs": 3000,
+"updated": "2016-05-30",
+"tested": "4.5.33",
+"needs": []
+},
+{
+"slug": "cjdropshipping",
+"installs": 3000,
+"updated": "2022-03-02",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "attachment-importer",
+"installs": 3000,
+"updated": "2014-09-25",
+"tested": "4.0.38",
+"needs": []
+},
+{
+"slug": "slider-video",
+"installs": 3000,
+"updated": "2023-09-23",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "require-featured-image",
+"installs": 3000,
+"updated": "2019-12-17",
+"tested": "5.3.28",
+"needs": []
+},
+{
+"slug": "aweos-google-maps-iframe-load-per-click",
+"installs": 3000,
+"updated": "2025-07-15",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "cpo-content-types",
+"installs": 3000,
+"updated": "2025-12-02",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "acf-nav-menu-field",
+"installs": 3000,
+"updated": "2025-04-24",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "text-replace",
+"installs": 3000,
+"updated": "2021-07-12",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "woocommerce-product-image-flipper",
+"installs": 3000,
+"updated": "2018-11-26",
+"tested": "5.0.0",
+"needs": []
+},
+{
+"slug": "storefront-footer-bar",
+"installs": 3000,
+"updated": "2020-08-27",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "wp125",
+"installs": 3000,
+"updated": "2021-12-23",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "mmwd-remove-add-to-cart-for-woocommerce",
+"installs": 3000,
+"updated": "2025-11-08",
+"tested": "6.8.13",
+"needs": [
+"woocommerce"
+]
+},
+{
+"slug": "announcement-bar",
+"installs": 3000,
+"updated": "2015-04-23",
+"tested": "4.2.39",
+"needs": []
+},
+{
+"slug": "subtitles",
+"installs": 3000,
+"updated": "2017-08-29",
+"tested": "4.8.35",
+"needs": []
+},
+{
+"slug": "columns",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "4.6.30",
+"needs": []
+},
+{
+"slug": "all-in-one-contact-buttons-wpshare247",
+"installs": 3000,
+"updated": "2025-05-09",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "woocommerce-country-based-payments",
+"installs": 3000,
+"updated": "2024-01-26",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "customize-login-image",
+"installs": 3000,
+"updated": "2023-09-23",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "genesis-dambuster",
+"installs": 3000,
+"updated": "2019-03-28",
+"tested": "5.1.29",
+"needs": []
+},
+{
+"slug": "woocommerce-all-in-one-seo-pack",
+"installs": 3000,
+"updated": "2023-09-05",
+"tested": "5.0.32",
+"needs": []
+},
+{
+"slug": "before-after-images-for-divi",
+"installs": 3000,
+"updated": "2024-12-21",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "block-navigation",
+"installs": 3000,
+"updated": "2022-05-19",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "block-for-woo-product-table",
+"installs": 3000,
+"updated": "2024-11-13",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "category-sticky-post",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "4.4.34",
+"needs": []
+},
+{
+"slug": "advanced-woocommerce-product-gallery-slider",
+"installs": 3000,
+"updated": "2025-03-14",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "acf-unique-id-field",
+"installs": 3000,
+"updated": "2014-12-05",
+"tested": "4.0.38",
+"needs": []
+},
+{
+"slug": "restore-link-title-field",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "4.4.34",
+"needs": []
+},
+{
+"slug": "remove-jquery-migrate",
+"installs": 3000,
+"updated": "2023-01-25",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "cvw-pb-animation",
+"installs": 3000,
+"updated": "2022-04-11",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "fb-messenger-live-chat",
+"installs": 3000,
+"updated": "2025-04-14",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "woo-related-products-refresh-on-reload",
+"installs": 3000,
+"updated": "2025-10-02",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "woo-related-products-refresh-on-reload",
+"installs": 3000,
+"updated": "2025-10-02",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "protection-against-ddos",
+"installs": 3000,
+"updated": "2020-04-29",
+"tested": "5.4.26",
+"needs": []
+},
+{
+"slug": "pure-chat",
+"installs": 3000,
+"updated": "2025-02-24",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "acf-google-font-selector-field",
+"installs": 3000,
+"updated": "2015-04-28",
+"tested": "4.2.39",
+"needs": []
+},
+{
+"slug": "woo-easy-duplicate-product",
+"installs": 3000,
+"updated": "2025-07-03",
+"tested": "6.8.13",
+"needs": [
+"woocommerce"
+]
+},
+{
+"slug": "wc-product-subtitle",
+"installs": 3000,
+"updated": "2022-05-20",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "weather-map-widget",
+"installs": 3000,
+"updated": "2025-05-03",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "void-elementor-post-grid-addon-for-elementor-page-builder",
+"installs": 3000,
+"updated": "2024-07-24",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "image-hover-effects",
+"installs": 3000,
+"updated": "2025-07-07",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "appscenic",
+"installs": 3000,
+"updated": "2025-01-13",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "pj-news-ticker",
+"installs": 3000,
+"updated": "2025-04-30",
+"tested": "6.8.0",
+"needs": []
+},
+{
+"slug": "maintenance-page",
+"installs": 3000,
+"updated": "2024-02-19",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "redirect-url-to-post",
+"installs": 3000,
+"updated": "2025-06-08",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "math-captcha-for-elementor-forms",
+"installs": 3000,
+"updated": "2021-10-08",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "mango-buttons",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "4.6.30",
+"needs": []
+},
+{
+"slug": "contact-information-widget",
+"installs": 3000,
+"updated": "2024-04-13",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "adaptive-images",
+"installs": 3000,
+"updated": "2024-10-15",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "wpfavs",
+"installs": 3000,
+"updated": "2023-12-20",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "featured-galleries",
+"installs": 3000,
+"updated": "2018-08-02",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "block-slider",
+"installs": 3000,
+"updated": "2024-02-21",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "ultimate-noindex-nofollow-tool-ii",
+"installs": 3000,
+"updated": "2024-02-20",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "page-excerpt",
+"installs": 3000,
+"updated": "2017-11-28",
+"tested": "3.5.2",
+"needs": []
+},
+{
+"slug": "defend-wp-firewall",
+"installs": 3000,
+"updated": "2025-06-16",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "duo-wordpress",
+"installs": 3000,
+"updated": "2025-06-06",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "simple-icons",
+"installs": 3000,
+"updated": "2023-11-20",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "headspace2",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "3.4.2",
+"needs": []
+},
+{
+"slug": "classic-menu-in-navigation-block",
+"installs": 2000,
+"updated": "2025-12-13",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "blogger-to-wordpress-redirection",
+"installs": 2000,
+"updated": "2025-11-10",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "backlinks-saver",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.2.39",
+"needs": []
+},
+{
+"slug": "admin-bar-dashboard-control",
+"installs": 2000,
+"updated": "2025-12-04",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "lana-downloads-manager",
+"installs": 2000,
+"updated": "2025-12-15",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wowslider",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.0.38",
+"needs": []
+},
+{
+"slug": "slider-images",
+"installs": 2000,
+"updated": "2023-09-23",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "wc-variations-radio-buttons",
+"installs": 2000,
+"updated": "2024-12-14",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "wp-gatsby",
+"installs": 2000,
+"updated": "2022-05-04",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "skp-greeklish-slugs",
+"installs": 2000,
+"updated": "2022-02-13",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "wordpress-plugin-for-simple-google-adsense-insertion",
+"installs": 2000,
+"updated": "2024-07-04",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "katex",
+"installs": 2000,
+"updated": "2025-07-21",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-rest-api-v2-menus",
+"installs": 2000,
+"updated": "2022-11-09",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "sinbyte-indexer",
+"installs": 2000,
+"updated": "2022-03-10",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "quick-remove-menu-item",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "3.7.41",
+"needs": []
+},
+{
+"slug": "sitewide-notice-wp",
+"installs": 2000,
+"updated": "2025-12-03",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "image-hover-effects-visual-composer-extension",
+"installs": 2000,
+"updated": "2025-09-17",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wpsection",
+"installs": 2000,
+"updated": "2025-06-28",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "lazy-load-optimizer",
+"installs": 2000,
+"updated": "2021-01-16",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "sanitize-spanish-filenames",
+"installs": 2000,
+"updated": "2025-04-14",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "flat-preloader",
+"installs": 2000,
+"updated": "2023-05-02",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "wp-layouts",
+"installs": 2000,
+"updated": "2024-05-14",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "kboard-widget",
+"installs": 2000,
+"updated": "2021-12-02",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "instant-page",
+"installs": 2000,
+"updated": "2023-08-10",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "spotify-play-button-for-wordpress",
+"installs": 2000,
+"updated": "2024-11-18",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "browser-shots",
+"installs": 2000,
+"updated": "2024-01-30",
+"tested": "6.5.0",
+"needs": []
+},
+{
+"slug": "service-box",
+"installs": 2000,
+"updated": "2024-12-26",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "gravity-forms-constant-contact",
+"installs": 2000,
+"updated": "2021-03-16",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "send-images-rss",
+"installs": 2000,
+"updated": "2020-08-31",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "lessphp",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.1.42",
+"needs": []
+},
+{
+"slug": "force-default-variant-for-woocommerce",
+"installs": 2000,
+"updated": "2025-09-05",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "autopen-ai-writer",
+"installs": 2000,
+"updated": "2025-10-14",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "responsive-slider",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.5.33",
+"needs": []
+},
+{
+"slug": "simple-back-to-top",
+"installs": 2000,
+"updated": "2024-12-31",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "login-logout",
+"installs": 2000,
+"updated": "2020-09-05",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "user-blocker",
+"installs": 2000,
+"updated": "2024-08-09",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "faq-schema-block-to-accordion",
+"installs": 2000,
+"updated": "2024-05-21",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "gf-hcaptcha",
+"installs": 2000,
+"updated": "2022-07-15",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "heateor-open-graph-meta-tags",
+"installs": 2000,
+"updated": "2025-09-12",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "woo-products-widgets-for-elementor",
+"installs": 2000,
+"updated": "2024-10-14",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "responsive-select-menu",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.4.34",
+"needs": []
+},
+{
+"slug": "simply-show-ids",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "3.0.5",
+"needs": []
+},
+{
+"slug": "wp-simple-mail-sender",
+"installs": 2000,
+"updated": "2019-03-02",
+"tested": "5.1.29",
+"needs": []
+},
+{
+"slug": "disable-user-gravatar",
+"installs": 2000,
+"updated": "2022-11-01",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "publish-to-schedule",
+"installs": 2000,
+"updated": "2025-12-04",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "wp-image-size-limit",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "3.6.1",
+"needs": []
+},
+{
+"slug": "menu-swapper",
+"installs": 2000,
+"updated": "2025-02-26",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "gecka-submenu",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.4.34",
+"needs": []
+},
+{
+"slug": "disable-post-revision",
+"installs": 2000,
+"updated": "2025-12-09",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "instant-css",
+"installs": 2000,
+"updated": "2023-09-21",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "simple-spoiler",
+"installs": 2000,
+"updated": "2025-06-19",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "unfiltered-mu",
+"installs": 2000,
+"updated": "2018-12-20",
+"tested": "5.0.32",
+"needs": []
+},
+{
+"slug": "quantcast-choice",
+"installs": 2000,
+"updated": "2022-10-06",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "allow-epub-and-mobi-formats-upload",
+"installs": 2000,
+"updated": "2017-01-17",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "wpa-seo-auto-linker",
+"installs": 2000,
+"updated": "2024-12-17",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "fullestop-lock-down-admin",
+"installs": 2000,
+"updated": "2019-05-11",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "my-eyes-are-up-here",
+"installs": 2000,
+"updated": "2022-09-29",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "ozh-admin-drop-down-menu",
+"installs": 2000,
+"updated": "2020-06-09",
+"tested": "5.4.26",
+"needs": []
+},
+{
+"slug": "enable-standard-paypal-for-woocommerce",
+"installs": 2000,
+"updated": "2025-05-10",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "envothemes-demo-import",
+"installs": 2000,
+"updated": "2022-12-09",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "aqua-page-builder",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.3.34",
+"needs": []
+},
+{
+"slug": "fr-multi-bank-transfer-payment-gateways-for-woocommerce",
+"installs": 2000,
+"updated": "2025-09-13",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "styleguide",
+"installs": 2000,
+"updated": "2024-01-30",
+"tested": "6.5.0",
+"needs": []
+},
+{
+"slug": "elegant-custom-fonts",
+"installs": 2000,
+"updated": "2023-08-13",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "vk-ads-pixel",
+"installs": 2000,
+"updated": "2023-05-02",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "photography-portfolio",
+"installs": 2000,
+"updated": "2021-02-27",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "htaccess-ip-blocker",
+"installs": 2000,
+"updated": "2020-07-21",
+"tested": "5.4.26",
+"needs": []
+},
+{
+"slug": "responsive-coming-soon",
+"installs": 2000,
+"updated": "2024-12-27",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "acf-image-mapping-hotspots",
+"installs": 2000,
+"updated": "2017-02-23",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "hide-this",
+"installs": 2000,
+"updated": "2018-02-12",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "simple-google-sitemap-xml",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "3.5.2",
+"needs": []
+},
+{
+"slug": "easy-sidebar-menu-widget",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "podamibe-simple-footer-widget-area",
+"installs": 2000,
+"updated": "2019-05-22",
+"tested": false,
+"needs": []
+},
+{
+"slug": "wc-city-select",
+"installs": 2000,
+"updated": "2025-03-22",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "display-featured-image-in-post-list",
+"installs": 2000,
+"updated": "2024-08-06",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "styler-for-gravity-forms",
+"installs": 2000,
+"updated": "2022-03-04",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "classic-text-widget",
+"installs": 2000,
+"updated": "2019-04-29",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "page-loader",
+"installs": 2000,
+"updated": "2024-08-22",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "tf-numbers-number-counter-animaton",
+"installs": 2000,
+"updated": "2024-11-21",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "modal-block",
+"installs": 2000,
+"updated": "2023-10-03",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "ad-widget",
+"installs": 2000,
+"updated": "2025-09-25",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "simple-smtp",
+"installs": 2000,
+"updated": "2025-08-11",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wp-exporter",
+"installs": 2000,
+"updated": "2024-10-19",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "woo-align-buttons",
+"installs": 2000,
+"updated": "2025-11-12",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "ctw-ssl-for-cloudflare",
+"installs": 2000,
+"updated": "2019-01-08",
+"tested": "5.0.32",
+"needs": []
+},
+{
+"slug": "dashboard-sticky-notes",
+"installs": 2000,
+"updated": "2020-07-11",
+"tested": "5.4.26",
+"needs": []
+},
+{
+"slug": "wc-out-of-stock-message",
+"installs": 2000,
+"updated": "2025-06-23",
+"tested": "6.7.12",
+"needs": [
+"woocommerce"
+]
+},
+{
+"slug": "bp-verified-member",
+"installs": 2000,
+"updated": "2025-05-19",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "filter-page-by-template",
+"installs": 2000,
+"updated": "2024-05-23",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "lightning-advanced-unit",
+"installs": 2000,
+"updated": "2022-01-04",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "media-grid",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": false,
+"needs": []
+},
+{
+"slug": "bulk-change-media-author",
+"installs": 2000,
+"updated": "2023-08-31",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "log-out-shortcode",
+"installs": 2000,
+"updated": "2024-07-17",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "superb-tables",
+"installs": 2000,
+"updated": "2025-11-26",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "advanced-post-excerpt",
+"installs": 2000,
+"updated": "2023-12-18",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "fluentform-block",
+"installs": 2000,
+"updated": "2024-07-17",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "wp-twitter-feeds",
+"installs": 2000,
+"updated": "2019-06-18",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "select-multiselect-field-contact-form-7",
+"installs": 2000,
+"updated": "2019-12-07",
+"tested": "5.3.28",
+"needs": []
+},
+{
+"slug": "leira-cron-jobs",
+"installs": 2000,
+"updated": "2025-12-19",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "wp-admin-basic-auth",
+"installs": 2000,
+"updated": "2013-08-23",
+"tested": "3.5.2",
+"needs": []
+},
+{
+"slug": "quantity-field-on-shop-page-for-woocommerce",
+"installs": 2000,
+"updated": "2024-10-01",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "remove-author-pages",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.5.33",
+"needs": []
+},
+{
+"slug": "acf-rus-to-lat",
+"installs": 2000,
+"updated": "2018-11-19",
+"tested": "5.0.0",
+"needs": []
+},
+{
+"slug": "unveil-lazy-load",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.0.38",
+"needs": []
+},
+{
+"slug": "emoji-settings",
+"installs": 2000,
+"updated": "2025-05-05",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "better-rest-api-featured-images",
+"installs": 2000,
+"updated": "2016-07-30",
+"tested": "4.6.30",
+"needs": []
+},
+{
+"slug": "anything-popup",
+"installs": 2000,
+"updated": "2022-12-01",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "custom-classes",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.8.35",
+"needs": []
+},
+{
+"slug": "custom-archive-titles",
+"installs": 2000,
+"updated": "2021-06-06",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "leadlovers-for-elementor",
+"installs": 2000,
+"updated": "2024-01-23",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "edit-custom-fields",
+"installs": 2000,
+"updated": "2023-01-05",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "page-specific-menu-items",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.5.33",
+"needs": []
+},
+{
+"slug": "hide-all-notices",
+"installs": 2000,
+"updated": "2020-08-19",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "embed-iframe",
+"installs": 2000,
+"updated": "2022-06-01",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "duplicate-term",
+"installs": 2000,
+"updated": "2023-04-09",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "better-recent-comments",
+"installs": 2000,
+"updated": "2024-03-28",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "cpt-editor",
+"installs": 2000,
+"updated": "2024-07-17",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "current-menu-item-for-custom-post-types",
+"installs": 2000,
+"updated": "2024-11-26",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "serial-number-for-contact-form-7",
+"installs": 2000,
+"updated": "2023-06-20",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "wp-job-manager-companies",
+"installs": 2000,
+"updated": "2024-11-28",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "woocommerce-email-money-transfer-gateway",
+"installs": 2000,
+"updated": "2025-01-20",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "lemmony-companion",
+"installs": 2000,
+"updated": "2023-07-07",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "updater",
+"installs": 2000,
+"updated": "2025-12-03",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "beds24-online-booking",
+"installs": 2000,
+"updated": "2025-05-02",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "headless-mode",
+"installs": 2000,
+"updated": "2024-07-18",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "gravity-forms-placeholders",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "3.4.2",
+"needs": []
+},
+{
+"slug": "lasso",
+"installs": 2000,
+"updated": "2022-05-18",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "open-in-new-window-plugin",
+"installs": 2000,
+"updated": "2024-07-14",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "ajax-load-more-for-acf",
+"installs": 2000,
+"updated": "2025-11-13",
+"tested": "6.8.13",
+"needs": [
+"ajax-load-more"
+]
+},
+{
+"slug": "post-admin-word-count",
+"installs": 2000,
+"updated": "2025-05-22",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "video-backgrounds-for-siteorigin-page-builder",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "tinymce-spellcheck",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.0.38",
+"needs": []
+},
+{
+"slug": "wp-and-divi-icons",
+"installs": 2000,
+"updated": "2024-08-15",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "agent-image-news",
+"installs": 2000,
+"updated": "2014-08-15",
+"tested": "3.9.40",
+"needs": []
+},
+{
+"slug": "genesis-featured-widget-amplified",
+"installs": 2000,
+"updated": "2017-12-22",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "formcraft-form-builder",
+"installs": 2000,
+"updated": "2024-07-22",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "pro-mime-types",
+"installs": 2000,
+"updated": "2025-12-08",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "super-simple-google-analytics",
+"installs": 2000,
+"updated": "2018-02-09",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "disable-title",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.0.38",
+"needs": []
+},
+{
+"slug": "raw-html-snippets",
+"installs": 2000,
+"updated": "2023-07-31",
+"tested": false,
+"needs": []
+},
+{
+"slug": "nextgen-download-gallery",
+"installs": 2000,
+"updated": "2024-03-17",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "rss-featured-image",
+"installs": 2000,
+"updated": "2023-10-12",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "duplica",
+"installs": 2000,
+"updated": "2025-06-03",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "news-announcement-scroll",
+"installs": 2000,
+"updated": "2023-11-02",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "smart-passworded-pages",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.2.39",
+"needs": []
+},
+{
+"slug": "wp-clean-admin-menu",
+"installs": 2000,
+"updated": "2023-06-22",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "pen-extra-features",
+"installs": 2000,
+"updated": "2025-08-01",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "enable-vcard-upload",
+"installs": 2000,
+"updated": "2019-01-30",
+"tested": "5.0.32",
+"needs": []
+},
+{
+"slug": "export-plugin-details",
+"installs": 2000,
+"updated": "2024-07-31",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "print-bangla-news",
+"installs": 2000,
+"updated": "2023-01-18",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "automatically-paginate-posts",
+"installs": 2000,
+"updated": "2022-07-01",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "goal-tracker-ga",
+"installs": 2000,
+"updated": "2025-02-10",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "algori-image-video-slider",
+"installs": 2000,
+"updated": "2022-07-11",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "e-namad-shamed-logo-manager",
+"installs": 2000,
+"updated": "2020-08-20",
+"tested": "5.5.25",
+"needs": []
+},
+{
+"slug": "woocommerce-accepted-payment-methods",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.0.38",
+"needs": []
+},
+{
+"slug": "configurable-tag-cloud-widget",
+"installs": 2000,
+"updated": "2023-03-29",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "socials-ignited",
+"installs": 2000,
+"updated": "2025-04-25",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "faster-image-insert",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "3.5.2",
+"needs": []
+},
+{
+"slug": "responsive-full-width-background-slider",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.0.38",
+"needs": []
+},
+{
+"slug": "mt-addons-for-elementor",
+"installs": 2000,
+"updated": "2025-08-13",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "customize-twenty-seventeen",
+"installs": 2000,
+"updated": "2022-03-10",
+"tested": "5.9.21",
+"needs": []
+},
+{
+"slug": "add-descendants-as-submenu-items",
+"installs": 2000,
+"updated": "2022-09-06",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "storefront-hamburger-menu",
+"installs": 2000,
+"updated": "2020-08-27",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "gettext-override-translations",
+"installs": 2000,
+"updated": "2024-05-27",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "podlove-subscribe-button",
+"installs": 2000,
+"updated": "2025-10-12",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "hifi",
+"installs": 2000,
+"updated": "2010-12-01",
+"tested": "3.0.5",
+"needs": []
+},
+{
+"slug": "categories-in-hierarchical-order",
+"installs": 2000,
+"updated": "2020-12-10",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "eu-opt-in-compliance-for-mailchimp",
+"installs": 2000,
+"updated": "2023-10-02",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "video-thumbnails-reloaded",
+"installs": 2000,
+"updated": "2021-04-30",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "srbtranslatin",
+"installs": 2000,
+"updated": "2023-12-13",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "widget-yelp-reviews",
+"installs": 2000,
+"updated": "2025-08-28",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "video-embed-privacy",
+"installs": 2000,
+"updated": "2024-10-10",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "stylizedx",
+"installs": 2000,
+"updated": "2024-01-23",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "cf7-google-captcha-load-after-page",
+"installs": 2000,
+"updated": "2021-08-09",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "donations-for-woocommerce",
+"installs": 2000,
+"updated": "2024-09-05",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "disable-wpautop",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.4.34",
+"needs": []
+},
+{
+"slug": "feedfocal",
+"installs": 2000,
+"updated": "2025-05-20",
+"tested": "6.8.0",
+"needs": []
+},
+{
+"slug": "log-http-requests",
+"installs": 2000,
+"updated": "2025-11-11",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "webflow-pages",
+"installs": 2000,
+"updated": "2024-11-13",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "rss-image-feed",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.5.33",
+"needs": []
+},
+{
+"slug": "parallax-image",
+"installs": 2000,
+"updated": "2024-11-15",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "wp-old-post-date-remover",
+"installs": 2000,
+"updated": "2019-07-16",
+"tested": "5.2.31",
+"needs": []
+},
+{
+"slug": "bc-woo-custom-thank-you-pages",
+"installs": 2000,
+"updated": "2025-03-03",
+"tested": "6.7.1.",
+"needs": []
+},
+{
+"slug": "multicons",
+"installs": 2000,
+"updated": "2025-12-05",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "url-shortcodes",
+"installs": 2000,
+"updated": "2018-12-08",
+"tested": "5.0.32",
+"needs": []
+},
+{
+"slug": "top-level-cats",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "2.5",
+"needs": []
+},
+{
+"slug": "colorful-categories",
+"installs": 2000,
+"updated": "2025-09-30",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wistia-wordpress-oembed-plugin",
+"installs": 2000,
+"updated": "2023-03-16",
+"tested": "5.1.29",
+"needs": []
+},
+{
+"slug": "add-polylang-support-for-customizer",
+"installs": 2000,
+"updated": "2023-01-04",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "simple-ip-ban",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "ricg-responsive-images",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.4.34",
+"needs": []
+},
+{
+"slug": "fr-custom-payment-gateway-icon-for-woocommerce",
+"installs": 2000,
+"updated": "2023-07-23",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "noindex-pages",
+"installs": 2000,
+"updated": "2016-02-03",
+"tested": "4.4.34",
+"needs": []
+},
+{
+"slug": "wp-scraper",
+"installs": 2000,
+"updated": "2025-11-18",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "custom-login-page-templates",
+"installs": 2000,
+"updated": "2021-10-18",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "the-social-links",
+"installs": 2000,
+"updated": "2021-11-09",
+"tested": "5.8.20",
+"needs": []
+},
+{
+"slug": "db-cache-reloaded-fix",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "3.4.2",
+"needs": []
+},
+{
+"slug": "selection-sharer",
+"installs": 2000,
+"updated": "2016-08-08",
+"tested": "4.4.34",
+"needs": []
+},
+{
+"slug": "page-loading-effects",
+"installs": 2000,
+"updated": "2023-01-19",
+"tested": "5.4.26",
+"needs": []
+},
+{
+"slug": "lh-force-lowercase-urls",
+"installs": 2000,
+"updated": "2022-07-30",
+"tested": "6.0.19",
+"needs": []
+},
+{
+"slug": "thumbnail-crop-position",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "3.5.2",
+"needs": []
+},
+{
+"slug": "force-reinstall",
+"installs": 2000,
+"updated": "2025-12-26",
+"tested": "6.9.12",
+"needs": []
+},
+{
+"slug": "responsive-video-embeds",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "3.7.41",
+"needs": []
+},
+{
+"slug": "carousel-horizontal-posts-content-slider",
+"installs": 2000,
+"updated": "2025-08-08",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "wpglobus-for-wpbakery-visual-composer",
+"installs": 2000,
+"updated": "2022-11-18",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "wp-downloader",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.1.42",
+"needs": []
+},
+{
+"slug": "equivalent-mobile-redirect",
+"installs": 2000,
+"updated": "2021-01-02",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "disable-core-update-email",
+"installs": 2000,
+"updated": "2016-05-05",
+"tested": "4.5.33",
+"needs": []
+},
+{
+"slug": "panopress",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.7.40",
+"needs": []
+},
+{
+"slug": "custom-currency-for-woocommerce",
+"installs": 2000,
+"updated": "2023-01-04",
+"tested": "6.1.0",
+"needs": []
+},
+{
+"slug": "wp-image-borders",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.2.39",
+"needs": []
+},
+{
+"slug": "easy-post-views-count",
+"installs": 2000,
+"updated": "2024-05-09",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "wp-permalink-translator",
+"installs": 2000,
+"updated": "2019-02-16",
+"tested": "5.0.32",
+"needs": []
+},
+{
+"slug": "gradient-button-for-elementor",
+"installs": 2000,
+"updated": "2025-04-15",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "admin-category-search",
+"installs": 2000,
+"updated": "2023-05-09",
+"tested": "6.2.16",
+"needs": []
+},
+{
+"slug": "supreme-maps",
+"installs": 2000,
+"updated": "2024-11-13",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "wc-pickup-store",
+"installs": 2000,
+"updated": "2025-07-12",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "genesis-easy-columns",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "3.7.41",
+"needs": []
+},
+{
+"slug": "csp-manager",
+"installs": 2000,
+"updated": "2022-08-09",
+"tested": "6.1.17",
+"needs": []
+},
+{
+"slug": "cleaner-gallery",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": false,
+"needs": []
+},
+{
+"slug": "sql-executioner",
+"installs": 2000,
+"updated": "2016-09-28",
+"tested": "4.6.30",
+"needs": []
+},
+{
+"slug": "wp-rtl",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.5.33",
+"needs": []
+},
+{
+"slug": "easy-wp-cleaner",
+"installs": 2000,
+"updated": "2025-10-08",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "shop-feed-for-instagram-by-snapppt",
+"installs": 2000,
+"updated": "2024-11-29",
+"tested": "6.6.12",
+"needs": []
+},
+{
+"slug": "tao-schedule-update",
+"installs": 2000,
+"updated": "2018-08-17",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "prettyphoto",
+"installs": 2000,
+"updated": "2025-09-14",
+"tested": "6.8.13",
+"needs": []
+},
+{
+"slug": "seamless-donations",
+"installs": 2000,
+"updated": "2024-03-22",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "cf7-submission-id",
+"installs": 2000,
+"updated": "2021-04-01",
+"tested": "5.7.0",
+"needs": []
+},
+{
+"slug": "pardot",
+"installs": 2000,
+"updated": "2024-06-03",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "button-customizer-for-woocommerce",
+"installs": 2000,
+"updated": "2024-04-05",
+"tested": "6.5.15",
+"needs": []
+},
+{
+"slug": "stag-custom-sidebars",
+"installs": 2000,
+"updated": "2021-02-01",
+"tested": "5.6.24",
+"needs": []
+},
+{
+"slug": "linker",
+"installs": 2000,
+"updated": "2024-12-08",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "storefront-top-bar",
+"installs": 2000,
+"updated": "2024-03-19",
+"tested": "6.4.15",
+"needs": []
+},
+{
+"slug": "dashboard-welcome-for-beaver-builder",
+"installs": 2000,
+"updated": "2023-09-22",
+"tested": "6.3.15",
+"needs": []
+},
+{
+"slug": "sp-rtl-rus-to-lat",
+"installs": 2000,
+"updated": "2019-03-08",
+"tested": "4.9.36",
+"needs": []
+},
+{
+"slug": "custom-scrollbar",
+"installs": 2000,
+"updated": "2021-07-09",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "eu-cookie-law-compliance",
+"installs": 2000,
+"updated": "2019-04-27",
+"tested": "5.1.29",
+"needs": []
+},
+{
+"slug": "paw-masonry-gallery",
+"installs": 2000,
+"updated": "2025-03-22",
+"tested": "6.7.12",
+"needs": []
+},
+{
+"slug": "post-carousel-for-dv-builder",
+"installs": 2000,
+"updated": "2021-03-10",
+"tested": "5.7.22",
+"needs": []
+},
+{
+"slug": "wp-hide-dashboard",
+"installs": 2000,
+"updated": "2017-11-28",
+"tested": "4.1.0",
+"needs": []
+},
+{
+"slug": "calendar-event",
+"installs": 2000,
+"updated": "2025-07-02",
+"tested": "6.8.13",
+"needs": []
+}
+]
